@@ -1,0 +1,1610 @@
+[
+  {
+    "eventType": "COMPLETE",
+    "eventTime": "2026-12-11T01:12:18Z",
+    "producer": "https://github.com/arunkumar13621-cmd/mortgage-filing-pipeline",
+    "schemaURL": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent",
+    "run": {
+      "runId": "c5f03f9b-26ef-5742-ac88-2344ba025219",
+      "facets": {
+        "pipeline_run": {
+          "run_id": "run-20261211T011211Z-7272"
+        }
+      }
+    },
+    "job": {
+      "namespace": "mortgage-filing-pipeline",
+      "name": "verify_source"
+    },
+    "inputs": [
+      {
+        "namespace": "file",
+        "name": "hmda_2017_nj_all-records_labels.zip",
+        "facets": {
+          "checksum": {
+            "sha256": "d9b4167852345c4f8c85c9ef3057a73b6d6caab9ef47beb7199b7b78d4c9d9f2"
+          }
+        }
+      }
+    ],
+    "outputs": [
+      {
+        "namespace": "file",
+        "name": "hmda_2017_nj_all-records_labels.csv",
+        "facets": {
+          "checksum": {
+            "sha256": "8fae1ea53bc4af1bc1db107584cab3ae77e80b24db347f3e6bd549e265cf01b5",
+            "verified": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "eventType": "COMPLETE",
+    "eventTime": "2026-12-11T01:12:18Z",
+    "producer": "https://github.com/arunkumar13621-cmd/mortgage-filing-pipeline",
+    "schemaURL": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent",
+    "run": {
+      "runId": "c5f03f9b-26ef-5742-ac88-2344ba025219",
+      "facets": {
+        "pipeline_run": {
+          "run_id": "run-20261211T011211Z-7272"
+        }
+      }
+    },
+    "job": {
+      "namespace": "mortgage-filing-pipeline",
+      "name": "ingest_bronze"
+    },
+    "inputs": [
+      {
+        "namespace": "file",
+        "name": "hmda_2017_nj_all-records_labels.csv",
+        "facets": {}
+      }
+    ],
+    "outputs": [
+      {
+        "namespace": "delta://lakehouse",
+        "name": "bronze/hmda_lar",
+        "facets": {
+          "columnLineage": {
+            "fields": {
+              "as_of_year": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "as_of_year"
+                  }
+                ]
+              },
+              "respondent_id": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "respondent_id"
+                  }
+                ]
+              },
+              "agency_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "agency_name"
+                  }
+                ]
+              },
+              "agency_abbr": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "agency_abbr"
+                  }
+                ]
+              },
+              "agency_code": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "agency_code"
+                  }
+                ]
+              },
+              "loan_type_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "loan_type_name"
+                  }
+                ]
+              },
+              "loan_type": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "loan_type"
+                  }
+                ]
+              },
+              "property_type_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "property_type_name"
+                  }
+                ]
+              },
+              "property_type": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "property_type"
+                  }
+                ]
+              },
+              "loan_purpose_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "loan_purpose_name"
+                  }
+                ]
+              },
+              "loan_purpose": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "loan_purpose"
+                  }
+                ]
+              },
+              "owner_occupancy_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "owner_occupancy_name"
+                  }
+                ]
+              },
+              "owner_occupancy": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "owner_occupancy"
+                  }
+                ]
+              },
+              "loan_amount_000s": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "loan_amount_000s"
+                  }
+                ]
+              },
+              "preapproval_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "preapproval_name"
+                  }
+                ]
+              },
+              "preapproval": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "preapproval"
+                  }
+                ]
+              },
+              "action_taken_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "action_taken_name"
+                  }
+                ]
+              },
+              "action_taken": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "action_taken"
+                  }
+                ]
+              },
+              "msamd_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "msamd_name"
+                  }
+                ]
+              },
+              "msamd": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "msamd"
+                  }
+                ]
+              },
+              "state_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "state_name"
+                  }
+                ]
+              },
+              "state_abbr": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "state_abbr"
+                  }
+                ]
+              },
+              "state_code": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "state_code"
+                  }
+                ]
+              },
+              "county_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "county_name"
+                  }
+                ]
+              },
+              "county_code": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "county_code"
+                  }
+                ]
+              },
+              "census_tract_number": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "census_tract_number"
+                  }
+                ]
+              },
+              "applicant_ethnicity_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "applicant_ethnicity_name"
+                  }
+                ]
+              },
+              "applicant_ethnicity": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "applicant_ethnicity"
+                  }
+                ]
+              },
+              "co_applicant_ethnicity_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "co_applicant_ethnicity_name"
+                  }
+                ]
+              },
+              "co_applicant_ethnicity": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "co_applicant_ethnicity"
+                  }
+                ]
+              },
+              "applicant_race_name_1": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "applicant_race_name_1"
+                  }
+                ]
+              },
+              "applicant_race_1": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "applicant_race_1"
+                  }
+                ]
+              },
+              "applicant_race_name_2": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "applicant_race_name_2"
+                  }
+                ]
+              },
+              "applicant_race_2": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "applicant_race_2"
+                  }
+                ]
+              },
+              "applicant_race_name_3": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "applicant_race_name_3"
+                  }
+                ]
+              },
+              "applicant_race_3": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "applicant_race_3"
+                  }
+                ]
+              },
+              "applicant_race_name_4": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "applicant_race_name_4"
+                  }
+                ]
+              },
+              "applicant_race_4": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "applicant_race_4"
+                  }
+                ]
+              },
+              "applicant_race_name_5": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "applicant_race_name_5"
+                  }
+                ]
+              },
+              "applicant_race_5": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "applicant_race_5"
+                  }
+                ]
+              },
+              "co_applicant_race_name_1": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "co_applicant_race_name_1"
+                  }
+                ]
+              },
+              "co_applicant_race_1": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "co_applicant_race_1"
+                  }
+                ]
+              },
+              "co_applicant_race_name_2": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "co_applicant_race_name_2"
+                  }
+                ]
+              },
+              "co_applicant_race_2": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "co_applicant_race_2"
+                  }
+                ]
+              },
+              "co_applicant_race_name_3": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "co_applicant_race_name_3"
+                  }
+                ]
+              },
+              "co_applicant_race_3": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "co_applicant_race_3"
+                  }
+                ]
+              },
+              "co_applicant_race_name_4": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "co_applicant_race_name_4"
+                  }
+                ]
+              },
+              "co_applicant_race_4": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "co_applicant_race_4"
+                  }
+                ]
+              },
+              "co_applicant_race_name_5": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "co_applicant_race_name_5"
+                  }
+                ]
+              },
+              "co_applicant_race_5": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "co_applicant_race_5"
+                  }
+                ]
+              },
+              "applicant_sex_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "applicant_sex_name"
+                  }
+                ]
+              },
+              "applicant_sex": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "applicant_sex"
+                  }
+                ]
+              },
+              "co_applicant_sex_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "co_applicant_sex_name"
+                  }
+                ]
+              },
+              "co_applicant_sex": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "co_applicant_sex"
+                  }
+                ]
+              },
+              "applicant_income_000s": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "applicant_income_000s"
+                  }
+                ]
+              },
+              "purchaser_type_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "purchaser_type_name"
+                  }
+                ]
+              },
+              "purchaser_type": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "purchaser_type"
+                  }
+                ]
+              },
+              "denial_reason_name_1": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "denial_reason_name_1"
+                  }
+                ]
+              },
+              "denial_reason_1": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "denial_reason_1"
+                  }
+                ]
+              },
+              "denial_reason_name_2": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "denial_reason_name_2"
+                  }
+                ]
+              },
+              "denial_reason_2": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "denial_reason_2"
+                  }
+                ]
+              },
+              "denial_reason_name_3": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "denial_reason_name_3"
+                  }
+                ]
+              },
+              "denial_reason_3": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "denial_reason_3"
+                  }
+                ]
+              },
+              "rate_spread": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "rate_spread"
+                  }
+                ]
+              },
+              "hoepa_status_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "hoepa_status_name"
+                  }
+                ]
+              },
+              "hoepa_status": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "hoepa_status"
+                  }
+                ]
+              },
+              "lien_status_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "lien_status_name"
+                  }
+                ]
+              },
+              "lien_status": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "lien_status"
+                  }
+                ]
+              },
+              "edit_status_name": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "edit_status_name"
+                  }
+                ]
+              },
+              "edit_status": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "edit_status"
+                  }
+                ]
+              },
+              "sequence_number": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "sequence_number"
+                  }
+                ]
+              },
+              "population": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "population"
+                  }
+                ]
+              },
+              "minority_population": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "minority_population"
+                  }
+                ]
+              },
+              "hud_median_family_income": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "hud_median_family_income"
+                  }
+                ]
+              },
+              "tract_to_msamd_income": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "tract_to_msamd_income"
+                  }
+                ]
+              },
+              "number_of_owner_occupied_units": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "number_of_owner_occupied_units"
+                  }
+                ]
+              },
+              "number_of_1_to_4_family_units": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "number_of_1_to_4_family_units"
+                  }
+                ]
+              },
+              "application_date_indicator": {
+                "inputFields": [
+                  {
+                    "namespace": "file",
+                    "name": "hmda_2017_nj_all-records_labels.csv",
+                    "field": "application_date_indicator"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "eventType": "COMPLETE",
+    "eventTime": "2026-12-11T01:12:18Z",
+    "producer": "https://github.com/arunkumar13621-cmd/mortgage-filing-pipeline",
+    "schemaURL": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent",
+    "run": {
+      "runId": "c5f03f9b-26ef-5742-ac88-2344ba025219",
+      "facets": {
+        "pipeline_run": {
+          "run_id": "run-20261211T011211Z-7272"
+        }
+      }
+    },
+    "job": {
+      "namespace": "mortgage-filing-pipeline",
+      "name": "run_edits"
+    },
+    "inputs": [
+      {
+        "namespace": "delta://lakehouse",
+        "name": "bronze/hmda_lar",
+        "facets": {}
+      }
+    ],
+    "outputs": [
+      {
+        "namespace": "delta://lakehouse",
+        "name": "_dq/rule_results",
+        "facets": {}
+      },
+      {
+        "namespace": "delta://lakehouse",
+        "name": "_dq/row_failures",
+        "facets": {}
+      },
+      {
+        "namespace": "delta://lakehouse",
+        "name": "_dq/macro_results",
+        "facets": {}
+      }
+    ]
+  },
+  {
+    "eventType": "COMPLETE",
+    "eventTime": "2026-12-11T01:12:18Z",
+    "producer": "https://github.com/arunkumar13621-cmd/mortgage-filing-pipeline",
+    "schemaURL": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent",
+    "run": {
+      "runId": "c5f03f9b-26ef-5742-ac88-2344ba025219",
+      "facets": {
+        "pipeline_run": {
+          "run_id": "run-20261211T011211Z-7272"
+        }
+      }
+    },
+    "job": {
+      "namespace": "mortgage-filing-pipeline",
+      "name": "build_silver"
+    },
+    "inputs": [
+      {
+        "namespace": "delta://lakehouse",
+        "name": "bronze/hmda_lar",
+        "facets": {}
+      },
+      {
+        "namespace": "delta://lakehouse",
+        "name": "_dq/row_failures",
+        "facets": {}
+      }
+    ],
+    "outputs": [
+      {
+        "namespace": "delta://lakehouse",
+        "name": "silver/hmda_lar",
+        "facets": {
+          "columnLineage": {
+            "fields": {
+              "application_key": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "_row_id"
+                  }
+                ]
+              },
+              "source_sha256": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "_source_sha256"
+                  }
+                ]
+              },
+              "as_of_year": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "as_of_year"
+                  }
+                ]
+              },
+              "respondent_id": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "respondent_id"
+                  }
+                ]
+              },
+              "agency_code": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "agency_code"
+                  }
+                ]
+              },
+              "agency_name": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "agency_name"
+                  }
+                ]
+              },
+              "lender_key": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "respondent_id"
+                  },
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "agency_code"
+                  }
+                ]
+              },
+              "loan_type": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "loan_type"
+                  }
+                ]
+              },
+              "property_type": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "property_type"
+                  }
+                ]
+              },
+              "loan_purpose": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "loan_purpose"
+                  }
+                ]
+              },
+              "owner_occupancy": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "owner_occupancy"
+                  }
+                ]
+              },
+              "loan_amount_000s": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "loan_amount_000s"
+                  }
+                ]
+              },
+              "loan_amount_usd": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "loan_amount_000s"
+                  }
+                ]
+              },
+              "preapproval": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "preapproval"
+                  }
+                ]
+              },
+              "action_taken": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "action_taken"
+                  }
+                ]
+              },
+              "msamd": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "msamd"
+                  }
+                ]
+              },
+              "msamd_name": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "msamd_name"
+                  }
+                ]
+              },
+              "state_code": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "state_code"
+                  }
+                ]
+              },
+              "county_name": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "county_name"
+                  }
+                ]
+              },
+              "county_fips": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "state_code"
+                  },
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "county_code"
+                  }
+                ]
+              },
+              "census_tract_number": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "census_tract_number"
+                  }
+                ]
+              },
+              "tract_geoid": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "state_code"
+                  },
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "county_code"
+                  },
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "census_tract_number"
+                  }
+                ]
+              },
+              "applicant_ethnicity": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "applicant_ethnicity"
+                  }
+                ]
+              },
+              "co_applicant_ethnicity": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "co_applicant_ethnicity"
+                  }
+                ]
+              },
+              "applicant_race_1": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "applicant_race_1"
+                  }
+                ]
+              },
+              "applicant_race_2": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "applicant_race_2"
+                  }
+                ]
+              },
+              "applicant_race_3": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "applicant_race_3"
+                  }
+                ]
+              },
+              "applicant_race_4": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "applicant_race_4"
+                  }
+                ]
+              },
+              "applicant_race_5": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "applicant_race_5"
+                  }
+                ]
+              },
+              "co_applicant_race_1": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "co_applicant_race_1"
+                  }
+                ]
+              },
+              "applicant_sex": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "applicant_sex"
+                  }
+                ]
+              },
+              "co_applicant_sex": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "co_applicant_sex"
+                  }
+                ]
+              },
+              "applicant_income_000s": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "applicant_income_000s"
+                  }
+                ]
+              },
+              "applicant_income_usd": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "applicant_income_000s"
+                  }
+                ]
+              },
+              "purchaser_type": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "purchaser_type"
+                  }
+                ]
+              },
+              "denial_reason_1": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "denial_reason_1"
+                  }
+                ]
+              },
+              "denial_reason_2": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "denial_reason_2"
+                  }
+                ]
+              },
+              "denial_reason_3": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "denial_reason_3"
+                  }
+                ]
+              },
+              "rate_spread": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "rate_spread"
+                  }
+                ]
+              },
+              "hoepa_status": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "hoepa_status"
+                  }
+                ]
+              },
+              "lien_status": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "lien_status"
+                  }
+                ]
+              },
+              "tract_population": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "population"
+                  }
+                ]
+              },
+              "tract_minority_pct": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "minority_population"
+                  }
+                ]
+              },
+              "area_median_family_income": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "hud_median_family_income"
+                  }
+                ]
+              },
+              "tract_to_area_income_pct": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "tract_to_msamd_income"
+                  }
+                ]
+              },
+              "tract_owner_occupied_units": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "number_of_owner_occupied_units"
+                  }
+                ]
+              },
+              "tract_1_to_4_family_units": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "number_of_1_to_4_family_units"
+                  }
+                ]
+              },
+              "is_application": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "action_taken"
+                  }
+                ]
+              },
+              "is_decision": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "action_taken"
+                  }
+                ]
+              },
+              "is_denied": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "action_taken"
+                  }
+                ]
+              },
+              "is_originated": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "action_taken"
+                  }
+                ]
+              },
+              "is_purchased": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "action_taken"
+                  }
+                ]
+              },
+              "is_sold": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "purchaser_type"
+                  }
+                ]
+              },
+              "is_natural_person": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "applicant_sex"
+                  }
+                ]
+              },
+              "has_co_applicant": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "co_applicant_ethnicity"
+                  }
+                ]
+              },
+              "loan_to_income": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "loan_amount_000s"
+                  },
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "applicant_income_000s"
+                  }
+                ]
+              },
+              "race_ethnicity_group": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "applicant_ethnicity"
+                  },
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "applicant_race_1"
+                  },
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "bronze/hmda_lar",
+                    "field": "applicant_race_2"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "namespace": "delta://lakehouse",
+        "name": "quarantine/hmda_lar",
+        "facets": {}
+      }
+    ]
+  },
+  {
+    "eventType": "COMPLETE",
+    "eventTime": "2026-12-11T01:12:18Z",
+    "producer": "https://github.com/arunkumar13621-cmd/mortgage-filing-pipeline",
+    "schemaURL": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent",
+    "run": {
+      "runId": "c5f03f9b-26ef-5742-ac88-2344ba025219",
+      "facets": {
+        "pipeline_run": {
+          "run_id": "run-20261211T011211Z-7272"
+        }
+      }
+    },
+    "job": {
+      "namespace": "mortgage-filing-pipeline",
+      "name": "build_gold"
+    },
+    "inputs": [
+      {
+        "namespace": "delta://lakehouse",
+        "name": "silver/hmda_lar",
+        "facets": {}
+      }
+    ],
+    "outputs": [
+      {
+        "namespace": "delta://lakehouse",
+        "name": "gold/mart_lender_summary",
+        "facets": {
+          "columnLineage": {
+            "fields": {
+              "denial_rate_pct": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "silver/hmda_lar",
+                    "field": "action_taken"
+                  }
+                ]
+              },
+              "share_sold_pct": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "silver/hmda_lar",
+                    "field": "action_taken"
+                  },
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "silver/hmda_lar",
+                    "field": "purchaser_type"
+                  }
+                ]
+              },
+              "flagged_pct": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "silver/hmda_lar",
+                    "field": "dq_status"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "namespace": "delta://lakehouse",
+        "name": "gold/mart_denial_by_group",
+        "facets": {
+          "columnLineage": {
+            "fields": {
+              "denial_rate_pct": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "silver/hmda_lar",
+                    "field": "action_taken"
+                  },
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "silver/hmda_lar",
+                    "field": "race_ethnicity_group"
+                  },
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "silver/hmda_lar",
+                    "field": "loan_type"
+                  },
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "silver/hmda_lar",
+                    "field": "loan_purpose"
+                  },
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "silver/hmda_lar",
+                    "field": "lien_status"
+                  },
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "silver/hmda_lar",
+                    "field": "owner_occupancy"
+                  },
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "silver/hmda_lar",
+                    "field": "property_type"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "namespace": "delta://lakehouse",
+        "name": "gold/mart_market_summary",
+        "facets": {
+          "columnLineage": {
+            "fields": {
+              "denial_rate_pct": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "silver/hmda_lar",
+                    "field": "action_taken"
+                  },
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "silver/hmda_lar",
+                    "field": "loan_purpose"
+                  },
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "silver/hmda_lar",
+                    "field": "loan_type"
+                  }
+                ]
+              },
+              "originated_amount_000s": {
+                "inputFields": [
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "silver/hmda_lar",
+                    "field": "loan_amount_000s"
+                  },
+                  {
+                    "namespace": "delta://lakehouse",
+                    "name": "silver/hmda_lar",
+                    "field": "action_taken"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "namespace": "delta://lakehouse",
+        "name": "gold/dim_code",
+        "facets": {}
+      },
+      {
+        "namespace": "delta://lakehouse",
+        "name": "gold/dim_lender",
+        "facets": {}
+      },
+      {
+        "namespace": "delta://lakehouse",
+        "name": "gold/dim_geography",
+        "facets": {}
+      },
+      {
+        "namespace": "delta://lakehouse",
+        "name": "gold/fact_lar",
+        "facets": {}
+      },
+      {
+        "namespace": "delta://lakehouse",
+        "name": "gold/mart_county_summary",
+        "facets": {}
+      },
+      {
+        "namespace": "delta://lakehouse",
+        "name": "gold/mart_dq_followup",
+        "facets": {}
+      }
+    ]
+  }
+]

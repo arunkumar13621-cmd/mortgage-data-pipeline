@@ -1,0 +1,856 @@
+"lender_key","records","applications","originations","decisions","denials","originations_sold","flagged_rows","respondent_id","agency_code","agency_name","denial_rate_pct","share_sold_pct","flagged_pct"
+"0000451965-9",31367,20300,12205,16436,4084,7798,598,"0000451965",9,"Consumer Financial Protection Bureau",24.85,63.89,1.91
+"7197000003-7",17467,17467,11028,16045,4900,9977,343,"7197000003",7,"Department of Housing and Urban Development",30.54,90.47,1.96
+"0000852218-9",13611,7932,5167,6428,1155,3220,602,"0000852218",9,"Consumer Financial Protection Bureau",17.97,62.32,4.42
+"75-2921540-7",10311,9172,1728,3283,1490,1576,3064,"75-2921540",7,"Department of Housing and Urban Development",45.39,91.2,29.72
+"13-6131491-7",8246,5384,3710,4558,806,3683,133,"13-6131491",7,"Department of Housing and Urban Development",17.68,99.27,1.61
+"0000817824-9",7587,7581,3869,6503,2481,1221,152,"0000817824",9,"Consumer Financial Protection Bureau",38.15,31.56,2
+"0000480228-9",7202,6334,4232,5567,922,1274,473,"0000480228",9,"Consumer Financial Protection Bureau",16.56,30.1,6.57
+"0000497404-9",6854,6026,2455,5475,2975,684,1090,"0000497404",9,"Consumer Financial Protection Bureau",54.34,27.86,15.9
+"22-3039688-7",6591,4471,1989,2617,474,1816,1391,"22-3039688",7,"Department of Housing and Urban Development",18.11,91.3,21.1
+"26-4599244-7",5837,5835,3588,5246,1121,3492,219,"26-4599244",7,"Department of Housing and Urban Development",21.37,97.32,3.75
+"0004186591-9",5348,991,456,805,338,404,691,"0004186591",9,"Consumer Financial Protection Bureau",41.99,88.6,12.92
+"7811300008-7",5108,5108,3750,4406,209,3746,210,"7811300008",7,"Department of Housing and Urban Development",4.74,99.89,4.11
+"20-8921389-7",4741,3695,2315,2851,379,2142,128,"20-8921389",7,"Department of Housing and Urban Development",13.29,92.53,2.7
+"27-2389039-7",4517,4516,2809,3319,320,2613,91,"27-2389039",7,"Department of Housing and Urban Development",9.64,93.02,2.01
+"41-1795868-7",4314,3608,1224,2205,730,1171,155,"41-1795868",7,"Department of Housing and Urban Development",33.11,95.67,3.59
+"23-2769131-7",4234,4234,2904,3242,317,2688,72,"23-2769131",7,"Department of Housing and Urban Development",9.78,92.56,1.7
+"22-3157857-7",4033,4033,2757,3072,110,2757,42,"22-3157857",7,"Department of Housing and Urban Development",3.58,100,1.04
+"47-0912342-7",4027,4027,429,1752,1286,412,296,"47-0912342",7,"Department of Housing and Urban Development",73.4,96.04,7.35
+"38-2750395-7",3780,3780,2979,3258,244,2826,63,"38-2750395",7,"Department of Housing and Urban Development",7.49,94.86,1.67
+"38-2799035-7",3401,54,23,31,8,23,39,"38-2799035",7,"Department of Housing and Urban Development",25.81,100,1.15
+"80-0743699-7",3320,3320,1438,1829,279,1438,680,"80-0743699",7,"Department of Housing and Urban Development",15.25,100,20.48
+"0002735146-9",3242,1813,1055,1237,166,25,69,"0002735146",9,"Consumer Financial Protection Bureau",13.42,2.37,2.13
+"0000476810-9",3223,2513,1369,1743,329,835,249,"0000476810",9,"Consumer Financial Protection Bureau",18.88,60.99,7.73
+"3028209994-7",2804,2804,1863,2473,371,1863,4,"3028209994",7,"Department of Housing and Urban Development",15,100,0.14
+"0000035570-9",2790,2790,2306,2700,301,381,16,"0000035570",9,"Consumer Financial Protection Bureau",11.15,16.52,0.57
+"36-4327855-7",2758,2758,1936,2102,144,1936,12,"36-4327855",7,"Department of Housing and Urban Development",6.85,100,0.44
+"0000229801-9",2732,2322,1656,2136,396,868,48,"0000229801",9,"Consumer Financial Protection Bureau",18.54,52.42,1.76
+"7568300002-7",2575,2575,1991,2043,52,1989,243,"7568300002",7,"Department of Housing and Urban Development",2.55,99.9,9.44
+"0000722777-9",2490,2375,1855,2210,271,888,54,"0000722777",9,"Consumer Financial Protection Bureau",12.26,47.87,2.17
+"0000146672-9",2320,1454,1072,1443,337,929,36,"0000146672",9,"Consumer Financial Protection Bureau",23.35,86.66,1.55
+"22-3626426-7",2090,2090,1463,1690,152,1460,19,"22-3626426",7,"Department of Housing and Urban Development",8.99,99.79,0.91
+"37-1542226-7",2084,2084,636,1220,440,566,368,"37-1542226",7,"Department of Housing and Urban Development",36.07,88.99,17.66
+"2317700005-7",2059,2059,1055,1747,632,1049,0,"2317700005",7,"Department of Housing and Urban Development",36.18,99.43,0
+"1768800000-7",2037,2037,1246,1367,72,596,22,"1768800000",7,"Department of Housing and Urban Development",5.27,47.83,1.08
+"0000501105-9",2009,1392,810,1208,350,554,87,"0000501105",9,"Consumer Financial Protection Bureau",28.97,68.4,4.33
+"0000619877-9",1984,1975,979,1451,446,888,101,"0000619877",9,"Consumer Financial Protection Bureau",30.74,90.7,5.09
+"73-1577221-7",1977,1870,1301,1585,282,1041,8,"73-1577221",7,"Department of Housing and Urban Development",17.79,80.02,0.4
+"7516800003-7",1970,656,273,441,97,240,276,"7516800003",7,"Department of Housing and Urban Development",22,87.91,14.01
+"20-0378305-7",1954,1954,1457,1527,63,1336,0,"20-0378305",7,"Department of Housing and Urban Development",4.13,91.7,0
+"0003303298-9",1913,1886,1268,1600,319,541,21,"0003303298",9,"Consumer Financial Protection Bureau",19.94,42.67,1.1
+"57-1175755-7",1906,1906,1303,1535,93,1303,35,"57-1175755",7,"Department of Housing and Urban Development",6.06,100,1.84
+"27-4023565-7",1893,1893,692,878,97,645,1357,"27-4023565",7,"Department of Housing and Urban Development",11.05,93.21,71.69
+"13-3222578-9",1806,2,0,2,2,0,3,"13-3222578",9,"Consumer Financial Protection Bureau",,,0.17
+"0000702454-1",1765,1662,1146,1426,179,88,30,"0000702454",1,"Office of the Comptroller of the Currency",12.55,7.68,1.7
+"20-8745846-7",1745,1745,810,986,144,809,958,"20-8745846",7,"Department of Housing and Urban Development",14.6,99.88,54.9
+"0000675332-9",1735,1729,553,1715,1080,0,15,"0000675332",9,"Consumer Financial Protection Bureau",62.97,0,0.86
+"22-3887207-7",1712,1712,166,918,745,150,132,"22-3887207",7,"Department of Housing and Urban Development",81.15,90.36,7.71
+"3027509990-7",1703,1140,372,699,311,369,15,"3027509990",7,"Department of Housing and Urban Development",44.49,99.19,0.88
+"05-0402708-7",1683,1683,303,1085,738,303,82,"05-0402708",7,"Department of Housing and Urban Development",68.02,100,4.87
+"0000701437-1",1659,1569,1121,1514,305,15,43,"0000701437",1,"Office of the Comptroller of the Currency",20.15,1.34,2.59
+"27-3027124-7",1631,1631,366,372,0,366,59,"27-3027124",7,"Department of Housing and Urban Development",0,100,3.62
+"1164400002-7",1599,1599,1310,1475,93,1121,7,"1164400002",7,"Department of Housing and Urban Development",6.31,85.57,0.44
+"0000112837-9",1590,1475,614,994,363,365,12,"0000112837",9,"Consumer Financial Protection Bureau",36.52,59.45,0.75
+"0000504713-9",1553,622,382,518,128,230,14,"0000504713",9,"Consumer Financial Protection Bureau",24.71,60.21,0.9
+"0000617677-9",1520,1520,881,1246,359,290,13,"0000617677",9,"Consumer Financial Protection Bureau",28.81,32.92,0.86
+"22-3603829-7",1509,1509,1004,1095,84,1004,35,"22-3603829",7,"Department of Housing and Urban Development",7.67,100,2.32
+"26-0595342-7",1501,1501,896,1080,171,892,16,"26-0595342",7,"Department of Housing and Urban Development",15.83,99.55,1.07
+"76-0503625-7",1480,1480,1102,1181,73,1022,25,"76-0503625",7,"Department of Housing and Urban Development",6.18,92.74,1.69
+"54-2070914-7",1470,1470,419,485,29,370,27,"54-2070914",7,"Department of Housing and Urban Development",5.98,88.31,1.84
+"75-3170028-7",1437,736,460,675,185,418,73,"75-3170028",7,"Department of Housing and Urban Development",27.41,90.87,5.08
+"22-3554558-7",1428,1328,672,916,118,672,72,"22-3554558",7,"Department of Housing and Urban Development",12.88,100,5.04
+"0000023521-5",1399,1399,625,944,313,38,5,"0000023521",5,"National Credit Union Administration",33.16,6.08,0.36
+"7851800005-7",1362,1362,846,1030,72,846,34,"7851800005",7,"Department of Housing and Urban Development",6.99,100,2.5
+"0000012010-3",1339,1339,756,1051,263,12,26,"0000012010",3,"Federal Deposit Insurance Corporation",25.02,1.59,1.94
+"7053700008-7",1333,1333,846,1033,173,816,17,"7053700008",7,"Department of Housing and Urban Development",16.75,96.45,1.28
+"54-0259290-9",1311,192,112,153,39,105,4,"54-0259290",9,"Consumer Financial Protection Bureau",25.49,93.75,0.31
+"56-2237729-7",1238,1238,238,448,190,237,38,"56-2237729",7,"Department of Housing and Urban Development",42.41,99.58,3.07
+"20-1792214-7",1216,1216,706,824,118,645,52,"20-1792214",7,"Department of Housing and Urban Development",14.32,91.36,4.28
+"26-2261031-7",1215,1215,100,1215,209,100,151,"26-2261031",7,"Department of Housing and Urban Development",17.2,100,12.43
+"43-1965151-7",1205,1205,574,796,215,573,65,"43-1965151",7,"Department of Housing and Urban Development",27.01,99.83,5.39
+"42-1739728-7",1182,693,111,554,430,87,27,"42-1739728",7,"Department of Housing and Urban Development",77.62,78.38,2.28
+"0000002551-5",1161,1161,663,1000,336,131,6,"0000002551",5,"National Credit Union Administration",33.6,19.76,0.52
+"22-2812732-7",1160,1160,875,938,63,875,9,"22-2812732",7,"Department of Housing and Urban Development",6.72,100,0.78
+"95-4866828-7",1135,1135,613,807,41,613,36,"95-4866828",7,"Department of Housing and Urban Development",5.08,100,3.17
+"02-0594137-7",1129,1129,848,945,26,847,5,"02-0594137",7,"Department of Housing and Urban Development",2.75,99.88,0.44
+"0002712969-9",1090,118,73,102,24,35,4,"0002712969",9,"Consumer Financial Protection Bureau",23.53,47.95,0.37
+"0000000857-5",1047,1047,675,858,140,0,16,"0000000857",5,"National Credit Union Administration",16.32,0,1.53
+"26-4803398-7",1030,1030,998,1030,32,990,3,"26-4803398",7,"Department of Housing and Urban Development",3.11,99.2,0.29
+"26-0021318-7",1002,1002,329,917,582,318,15,"26-0021318",7,"Department of Housing and Urban Development",63.47,96.66,1.5
+"22-3665409-7",1000,1000,677,725,40,677,9,"22-3665409",7,"Department of Housing and Urban Development",5.52,100,0.9
+"20-8083209-7",999,999,552,610,58,501,23,"20-8083209",7,"Department of Housing and Urban Development",9.51,90.76,2.3
+"33-0941669-7",991,242,168,236,65,89,6,"33-0941669",7,"Department of Housing and Urban Development",27.54,52.98,0.61
+"2149009991-7",983,983,610,708,95,592,5,"2149009991",7,"Department of Housing and Urban Development",13.42,97.05,0.51
+"11-3412303-7",947,424,172,314,112,0,353,"11-3412303",7,"Department of Housing and Urban Development",35.67,0,37.28
+"62-1532940-7",925,345,234,333,56,216,4,"62-1532940",7,"Department of Housing and Urban Development",16.82,92.31,0.43
+"0000656733-9",914,914,640,778,127,554,13,"0000656733",9,"Consumer Financial Protection Bureau",16.32,86.56,1.42
+"7810600004-7",891,860,546,628,72,542,0,"7810600004",7,"Department of Housing and Urban Development",11.46,99.27,0
+"46-2738255-7",876,876,601,645,44,200,6,"46-2738255",7,"Department of Housing and Urban Development",6.82,33.28,0.68
+"68-0309242-7",857,289,182,245,17,145,22,"68-0309242",7,"Department of Housing and Urban Development",6.94,79.67,2.57
+"11-3073502-7",843,843,544,742,40,544,40,"11-3073502",7,"Department of Housing and Urban Development",5.39,100,4.74
+"0000177957-2",816,812,384,535,107,382,20,"0000177957",2,"Federal Reserve System",20,99.48,2.45
+"22-3747694-7",804,804,495,542,33,495,27,"22-3747694",7,"Department of Housing and Urban Development",6.09,100,3.36
+"26-2053389-7",800,800,646,721,18,646,71,"26-2053389",7,"Department of Housing and Urban Development",2.5,100,8.88
+"20-2355296-7",800,800,594,701,33,594,55,"20-2355296",7,"Department of Housing and Urban Development",4.71,100,6.88
+"0000035456-3",781,781,663,750,30,338,12,"0000035456",3,"Federal Deposit Insurance Corporation",4,50.98,1.54
+"0000030810-9",779,779,68,552,482,0,19,"0000030810",9,"Consumer Financial Protection Bureau",87.32,0,2.44
+"86-0860478-7",777,777,450,541,89,434,16,"86-0860478",7,"Department of Housing and Urban Development",16.45,96.44,2.06
+"22-3048514-7",775,775,678,692,14,678,0,"22-3048514",7,"Department of Housing and Urban Development",2.02,100,0
+"0000030076-3",769,665,494,604,96,2,5,"0000030076",3,"Federal Deposit Insurance Corporation",15.89,0.4,0.65
+"47-0873092-7",761,761,40,305,265,40,79,"47-0873092",7,"Department of Housing and Urban Development",86.89,100,10.38
+"0000027614-3",760,759,440,637,158,228,19,"0000027614",3,"Federal Deposit Insurance Corporation",24.8,51.82,2.5
+"0000019953-3",742,739,494,684,173,176,25,"0000019953",3,"Federal Deposit Insurance Corporation",25.29,35.63,3.37
+"0000003951-5",731,731,418,591,172,413,14,"0000003951",5,"National Credit Union Administration",29.1,98.8,1.92
+"36-4115595-7",729,729,564,635,39,563,5,"36-4115595",7,"Department of Housing and Urban Development",6.14,99.82,0.69
+"7505400005-7",719,625,456,567,108,438,20,"7505400005",7,"Department of Housing and Urban Development",19.05,96.05,2.78
+"23-2470039-7",711,711,356,393,23,354,13,"23-2470039",7,"Department of Housing and Urban Development",5.85,99.44,1.83
+"22-3798625-9",709,700,53,246,190,43,20,"22-3798625",9,"Consumer Financial Protection Bureau",77.24,81.13,2.82
+"0000008663-3",697,403,256,308,34,250,25,"0000008663",3,"Federal Deposit Insurance Corporation",11.04,97.66,3.59
+"27-3627801-7",695,695,511,578,47,494,4,"27-3627801",7,"Department of Housing and Urban Development",8.13,96.67,0.58
+"0000018195-5",692,692,457,642,173,97,0,"0000018195",5,"National Credit Union Administration",26.95,21.23,0
+"54-1994393-7",685,685,322,412,72,321,39,"54-1994393",7,"Department of Housing and Urban Development",17.48,99.69,5.69
+"27-1190043-3",684,684,518,580,23,487,9,"27-1190043",3,"Federal Deposit Insurance Corporation",3.97,94.02,1.32
+"33-0975529-7",678,678,498,602,101,455,5,"33-0975529",7,"Department of Housing and Urban Development",16.78,91.37,0.74
+"0000028765-3",650,650,440,550,100,83,16,"0000028765",3,"Federal Deposit Insurance Corporation",18.18,18.86,2.46
+"0000033503-3",639,639,535,581,39,204,24,"0000033503",3,"Federal Deposit Insurance Corporation",6.71,38.13,3.76
+"45-4595995-7",635,635,398,442,43,397,13,"45-4595995",7,"Department of Housing and Urban Development",9.73,99.75,2.05
+"6443809990-7",632,610,318,499,59,303,181,"6443809990",7,"Department of Housing and Urban Development",11.82,95.28,28.64
+"14-1841762-7",611,188,110,118,7,92,36,"14-1841762",7,"Department of Housing and Urban Development",5.93,83.64,5.89
+"0000413208-9",586,397,196,306,102,42,24,"0000413208",9,"Consumer Financial Protection Bureau",33.33,21.43,4.1
+"0000915878-9",582,582,367,497,118,0,37,"0000915878",9,"Consumer Financial Protection Bureau",23.74,0,6.36
+"20-1875448-7",574,574,404,465,48,404,91,"20-1875448",7,"Department of Housing and Urban Development",10.32,100,15.85
+"52-2102740-7",571,571,415,450,32,415,45,"52-2102740",7,"Department of Housing and Urban Development",7.11,100,7.88
+"0870691650-7",566,566,78,164,77,78,21,"0870691650",7,"Department of Housing and Urban Development",46.95,100,3.71
+"01-0681100-7",555,10,2,9,7,0,1,"01-0681100",7,"Department of Housing and Urban Development",,,0.18
+"0000057777-3",544,502,380,417,34,364,4,"0000057777",3,"Federal Deposit Insurance Corporation",8.15,95.79,0.74
+"3827009995-7",542,542,418,464,35,418,0,"3827009995",7,"Department of Housing and Urban Development",7.54,100,0
+"80-0233937-7",538,304,93,247,152,88,23,"80-0233937",7,"Department of Housing and Urban Development",61.54,94.62,4.28
+"7527300003-7",524,524,384,428,44,384,2,"7527300003",7,"Department of Housing and Urban Development",10.28,100,0.38
+"0002888798-2",523,523,393,457,31,376,3,"0002888798",2,"Federal Reserve System",6.78,95.67,0.57
+"0000015697-3",520,484,222,402,166,36,10,"0000015697",3,"Federal Deposit Insurance Corporation",41.29,16.22,1.92
+"20-1832276-7",518,456,263,377,61,263,47,"20-1832276",7,"Department of Housing and Urban Development",16.18,100,9.07
+"22-2470496-7",512,512,381,402,21,365,3,"22-2470496",7,"Department of Housing and Urban Development",5.22,95.8,0.59
+"22-3537421-7",508,508,379,398,19,378,6,"22-3537421",7,"Department of Housing and Urban Development",4.77,99.74,1.18
+"0000030052-3",506,506,373,455,69,0,27,"0000030052",3,"Federal Deposit Insurance Corporation",15.16,0,5.34
+"27-4541183-7",505,505,282,324,35,279,6,"27-4541183",7,"Department of Housing and Urban Development",10.8,98.94,1.19
+"0000030470-3",498,498,414,446,17,88,12,"0000030470",3,"Federal Deposit Insurance Corporation",3.81,21.26,2.41
+"01-0726495-7",492,492,124,265,116,124,65,"01-0726495",7,"Department of Housing and Urban Development",43.77,100,13.21
+"0000017429-5",491,491,314,368,35,6,6,"0000017429",5,"National Credit Union Administration",9.51,1.91,1.22
+"11-3198028-7",487,487,158,200,39,158,131,"11-3198028",7,"Department of Housing and Urban Development",19.5,100,26.9
+"0002489805-9",470,470,278,357,73,48,5,"0002489805",9,"Consumer Financial Protection Bureau",20.45,17.27,1.06
+"0000701997-1",468,364,273,312,29,0,9,"0000701997",1,"Office of the Comptroller of the Currency",9.29,0,1.92
+"0000027552-3",464,464,367,431,31,312,19,"0000027552",3,"Federal Deposit Insurance Corporation",7.19,85.01,4.09
+"7275700004-7",460,460,171,391,15,171,6,"7275700004",7,"Department of Housing and Urban Development",3.84,100,1.3
+"37-1572886-7",457,457,236,327,16,231,5,"37-1572886",7,"Department of Housing and Urban Development",4.89,97.88,1.09
+"0000852320-9",457,307,155,261,102,77,27,"0000852320",9,"Consumer Financial Protection Bureau",39.08,49.68,5.91
+"7056000000-7",450,404,338,404,53,338,5,"7056000000",7,"Department of Housing and Urban Development",13.12,100,1.11
+"0000236706-2",443,443,365,403,20,122,34,"0000236706",2,"Federal Reserve System",4.96,33.42,7.67
+"20-3708208-7",440,440,343,351,8,342,2,"20-3708208",7,"Department of Housing and Urban Development",2.28,99.71,0.45
+"47-4523507-7",439,439,296,335,34,288,3,"47-4523507",7,"Department of Housing and Urban Development",10.15,97.3,0.68
+"0000546571-9",436,359,167,237,65,80,2,"0000546571",9,"Consumer Financial Protection Bureau",27.43,47.9,0.46
+"75-2838184-7",423,423,305,360,52,304,2,"75-2838184",7,"Department of Housing and Urban Development",14.44,99.67,0.47
+"0000694904-9",409,316,259,312,20,162,5,"0000694904",9,"Consumer Financial Protection Bureau",6.41,62.55,1.22
+"20-1193192-7",408,408,214,249,30,214,181,"20-1193192",7,"Department of Housing and Urban Development",12.05,100,44.36
+"22-3753355-7",392,392,280,361,52,259,4,"22-3753355",7,"Department of Housing and Urban Development",14.4,92.5,1.02
+"1635900004-7",383,218,156,183,12,156,2,"1635900004",7,"Department of Housing and Urban Development",6.56,100,0.52
+"22-3626334-7",380,380,308,323,14,307,5,"22-3626334",7,"Department of Housing and Urban Development",4.33,99.68,1.32
+"20-5216358-7",380,380,308,323,15,308,5,"20-5216358",7,"Department of Housing and Urban Development",4.64,100,1.32
+"77-0605392-7",377,377,180,237,28,180,71,"77-0605392",7,"Department of Housing and Urban Development",11.81,100,18.83
+"90-0790926-7",368,368,104,177,69,76,2,"90-0790926",7,"Department of Housing and Urban Development",38.98,73.08,0.54
+"0002618780-9",361,0,0,0,0,0,0,"0002618780",9,"Consumer Financial Protection Bureau",,,0
+"35-2486440-7",343,343,244,276,28,49,45,"35-2486440",7,"Department of Housing and Urban Development",10.14,20.08,13.12
+"46-3528270-7",335,335,227,258,17,156,4,"46-3528270",7,"Department of Housing and Urban Development",6.59,68.72,1.19
+"14-1667104-7",323,302,43,298,255,0,6,"14-1667104",7,"Department of Housing and Urban Development",85.57,0,1.86
+"0000057919-3",322,322,292,311,12,0,5,"0000057919",3,"Federal Deposit Insurance Corporation",3.86,0,1.55
+"0000035426-3",312,312,235,276,22,132,30,"0000035426",3,"Federal Deposit Insurance Corporation",7.97,56.17,9.62
+"0000030039-3",312,312,287,304,6,0,8,"0000030039",3,"Federal Deposit Insurance Corporation",1.97,0,2.56
+"0000028818-3",309,226,178,209,17,10,25,"0000028818",3,"Federal Deposit Insurance Corporation",8.13,5.62,8.09
+"0000035541-3",308,308,248,276,17,58,1,"0000035541",3,"Federal Deposit Insurance Corporation",6.16,23.39,0.32
+"0000006665-5",305,305,219,271,49,0,3,"0000006665",5,"National Credit Union Administration",18.08,0,0.98
+"0000012311-9",301,291,226,278,52,157,0,"0000012311",9,"Consumer Financial Protection Bureau",18.71,69.47,0
+"0000595270-9",301,1,0,0,0,0,0,"0000595270",9,"Consumer Financial Protection Bureau",,,0
+"0000028778-3",299,227,142,188,41,0,1,"0000028778",3,"Federal Deposit Insurance Corporation",21.81,0,0.33
+"46-3676810-7",297,297,166,209,32,166,22,"46-3676810",7,"Department of Housing and Urban Development",15.31,100,7.41
+"16-1313078-7",294,294,188,256,50,188,1,"16-1313078",7,"Department of Housing and Urban Development",19.53,100,0.34
+"95-4623407-7",294,294,73,104,30,73,6,"95-4623407",7,"Department of Housing and Urban Development",28.85,100,2.04
+"42-1554181-7",290,290,218,246,9,176,5,"42-1554181",7,"Department of Housing and Urban Development",3.66,80.73,1.72
+"0000021122-3",289,289,72,156,82,72,12,"0000021122",3,"Federal Deposit Insurance Corporation",52.56,100,4.15
+"0000029941-3",286,168,111,152,32,0,2,"0000029941",3,"Federal Deposit Insurance Corporation",21.05,0,0.7
+"7983500003-7",284,284,147,204,21,119,7,"7983500003",7,"Department of Housing and Urban Development",10.29,80.95,2.46
+"22-2999585-7",282,282,216,261,36,215,2,"22-2999585",7,"Department of Housing and Urban Development",13.79,99.54,0.71
+"0000065597-5",282,282,151,244,75,25,0,"0000065597",5,"National Credit Union Administration",30.74,16.56,0
+"0000014240-1",278,278,203,245,42,6,13,"0000014240",1,"Office of the Comptroller of the Currency",17.14,2.96,4.68
+"0000003291-5",267,267,151,226,75,14,1,"0000003291",5,"National Credit Union Administration",33.19,9.27,0.37
+"3000809992-7",267,267,191,215,24,191,1,"3000809992",7,"Department of Housing and Urban Development",11.16,100,0.37
+"22-2745048-7",266,266,136,174,33,136,9,"22-2745048",7,"Department of Housing and Urban Development",18.97,100,3.38
+"26-3295749-7",262,262,186,226,18,177,1,"26-3295749",7,"Department of Housing and Urban Development",7.96,95.16,0.38
+"27-2056826-7",258,258,163,198,32,163,4,"27-2056826",7,"Department of Housing and Urban Development",16.16,100,1.55
+"0000029875-3",246,242,123,170,42,0,4,"0000029875",3,"Federal Deposit Insurance Corporation",24.71,0,1.63
+"0000012017-3",245,245,180,210,24,40,4,"0000012017",3,"Federal Deposit Insurance Corporation",11.43,22.22,1.63
+"06-1484285-7",240,240,132,207,66,132,14,"06-1484285",7,"Department of Housing and Urban Development",31.88,100,5.83
+"0000027332-3",238,161,99,155,46,0,0,"0000027332",3,"Federal Deposit Insurance Corporation",29.68,0,0
+"20-8006279-7",237,237,102,175,11,102,6,"20-8006279",7,"Department of Housing and Urban Development",6.29,100,2.53
+"0000712504-1",235,235,68,168,99,9,1,"0000712504",1,"Office of the Comptroller of the Currency",58.93,13.24,0.43
+"0000718063-1",234,196,107,190,76,12,2,"0000718063",1,"Office of the Comptroller of the Currency",40,11.21,0.85
+"3030909998-7",234,234,154,159,5,154,2,"3030909998",7,"Department of Housing and Urban Development",3.14,100,0.85
+"0000022592-5",232,232,143,193,44,0,18,"0000022592",5,"National Credit Union Administration",22.8,0,7.76
+"27-3049738-7",232,232,151,174,23,151,3,"27-3049738",7,"Department of Housing and Urban Development",13.22,100,1.29
+"13-3753941-7",231,231,106,148,14,101,35,"13-3753941",7,"Department of Housing and Urban Development",9.46,95.28,15.15
+"45-2969502-7",226,226,136,172,26,136,18,"45-2969502",7,"Department of Housing and Urban Development",15.12,100,7.96
+"20-3702275-7",223,223,141,173,28,141,13,"20-3702275",7,"Department of Housing and Urban Development",16.18,100,5.83
+"52-2091594-7",222,222,109,221,43,109,3,"52-2091594",7,"Department of Housing and Urban Development",19.46,100,1.35
+"0000028788-3",221,221,159,197,28,0,25,"0000028788",3,"Federal Deposit Insurance Corporation",14.21,0,11.31
+"11-3290207-7",219,219,138,161,15,138,25,"11-3290207",7,"Department of Housing and Urban Development",9.32,100,11.42
+"52-2323186-7",219,219,117,174,20,117,2,"52-2323186",7,"Department of Housing and Urban Development",11.49,100,0.91
+"0000034953-3",218,60,36,41,4,32,0,"0000034953",3,"Federal Deposit Insurance Corporation",9.76,88.89,0
+"46-2749358-7",216,216,60,160,100,60,12,"46-2749358",7,"Department of Housing and Urban Development",62.5,100,5.56
+"0000035014-3",214,214,148,182,34,143,1,"0000035014",3,"Federal Deposit Insurance Corporation",18.68,96.62,0.47
+"20-0192872-7",214,152,46,74,21,46,138,"20-0192872",7,"Department of Housing and Urban Development",28.38,100,64.49
+"0000703927-1",212,200,83,152,69,75,8,"0000703927",1,"Office of the Comptroller of the Currency",45.39,90.36,3.77
+"13-3654244-7",211,211,183,190,7,182,0,"13-3654244",7,"Department of Housing and Urban Development",3.68,99.45,0
+"0000026647-3",209,209,148,189,31,109,1,"0000026647",3,"Federal Deposit Insurance Corporation",16.4,73.65,0.48
+"0000000082-5",206,206,85,156,55,14,5,"0000000082",5,"National Credit Union Administration",35.26,16.47,2.43
+"06-1728628-7",205,205,66,113,39,0,7,"06-1728628",7,"Department of Housing and Urban Development",34.51,0,3.41
+"0000708186-1",200,200,168,187,16,159,0,"0000708186",1,"Office of the Comptroller of the Currency",8.56,94.64,0
+"62-1796508-7",197,0,0,0,0,0,0,"62-1796508",7,"Department of Housing and Urban Development",,,0
+"0000058048-3",196,196,159,181,17,75,0,"0000058048",3,"Federal Deposit Insurance Corporation",9.39,47.17,0
+"0000057776-3",192,192,54,105,40,47,3,"0000057776",3,"Federal Deposit Insurance Corporation",38.1,87.04,1.56
+"0003212149-9",190,188,120,153,30,0,2,"0003212149",9,"Consumer Financial Protection Bureau",19.61,0,1.05
+"0000005588-5",189,186,123,165,37,29,5,"0000005588",5,"National Credit Union Administration",22.42,23.58,2.65
+"0000058054-3",187,187,103,183,72,0,13,"0000058054",3,"Federal Deposit Insurance Corporation",39.34,0,6.95
+"0000034058-3",186,186,155,170,10,0,4,"0000034058",3,"Federal Deposit Insurance Corporation",5.88,0,2.15
+"13-4362989-7",184,44,16,26,2,0,39,"13-4362989",7,"Department of Housing and Urban Development",7.69,0,21.2
+"04-3212636-7",184,184,99,104,5,99,13,"04-3212636",7,"Department of Housing and Urban Development",4.81,100,7.07
+"26-4221599-7",183,183,133,146,13,130,0,"26-4221599",7,"Department of Housing and Urban Development",8.9,97.74,0
+"46-3689142-7",179,179,74,94,18,74,0,"46-3689142",7,"Department of Housing and Urban Development",19.15,100,0
+"0000030704-3",173,173,123,147,21,0,7,"0000030704",3,"Federal Deposit Insurance Corporation",14.29,0,4.05
+"0000010118-1",173,173,116,145,22,67,0,"0000010118",1,"Office of the Comptroller of the Currency",15.17,57.76,0
+"0000613307-9",172,172,140,170,12,3,3,"0000613307",9,"Consumer Financial Protection Bureau",7.06,2.14,1.74
+"0000034607-3",171,171,70,102,27,55,2,"0000034607",3,"Federal Deposit Insurance Corporation",26.47,78.57,1.17
+"0000028866-3",171,171,131,153,14,0,7,"0000028866",3,"Federal Deposit Insurance Corporation",9.15,0,4.09
+"0000018710-5",171,171,120,143,21,6,0,"0000018710",5,"National Credit Union Administration",14.69,5,0
+"42-1586715-7",171,171,104,127,19,22,1,"42-1586715",7,"Department of Housing and Urban Development",14.96,21.15,0.58
+"0000028222-3",164,164,145,158,9,0,4,"0000028222",3,"Federal Deposit Insurance Corporation",5.7,0,2.44
+"0000354310-2",159,159,123,137,14,54,9,"0000354310",2,"Federal Reserve System",10.22,43.9,5.66
+"04-2992161-7",158,158,132,141,9,130,0,"04-2992161",7,"Department of Housing and Urban Development",6.38,98.48,0
+"0000002182-5",156,156,80,129,41,0,0,"0000002182",5,"National Credit Union Administration",31.78,0,0
+"06-1016329-9",155,0,0,0,0,0,0,"06-1016329",9,"Consumer Financial Protection Bureau",,,0
+"0000028567-3",154,137,68,86,13,0,0,"0000028567",3,"Federal Deposit Insurance Corporation",15.12,0,0
+"0000034888-3",154,154,125,153,9,0,6,"0000034888",3,"Federal Deposit Insurance Corporation",5.88,0,3.9
+"26-1773722-7",154,154,112,149,34,112,0,"26-1773722",7,"Department of Housing and Urban Development",22.82,100,0
+"0000026390-3",152,152,89,122,28,0,3,"0000026390",3,"Federal Deposit Insurance Corporation",22.95,0,1.97
+"0000574079-3",151,151,116,144,27,1,0,"0000574079",3,"Federal Deposit Insurance Corporation",18.75,0.86,0
+"0000030428-3",150,107,79,99,19,0,3,"0000030428",3,"Federal Deposit Insurance Corporation",19.19,0,2
+"0000066158-5",149,105,59,85,16,33,1,"0000066158",5,"National Credit Union Administration",18.82,55.93,0.67
+"0003076248-9",149,149,137,139,2,98,0,"0003076248",9,"Consumer Financial Protection Bureau",1.44,71.53,0
+"26-3943038-7",148,148,77,135,50,77,2,"26-3943038",7,"Department of Housing and Urban Development",37.04,100,1.35
+"0000025080-1",148,59,38,48,6,6,3,"0000025080",1,"Office of the Comptroller of the Currency",12.5,15.79,2.03
+"0000018208-3",146,64,56,58,2,1,0,"0000018208",3,"Federal Deposit Insurance Corporation",3.45,1.79,0
+"0000012679-5",142,142,91,142,51,0,0,"0000012679",5,"National Credit Union Administration",35.92,0,0
+"0004114567-9",142,142,117,119,1,16,7,"0004114567",9,"Consumer Financial Protection Bureau",0.84,13.68,4.93
+"46-1046733-7",142,142,125,128,3,125,3,"46-1046733",7,"Department of Housing and Urban Development",2.34,100,2.11
+"54-1870627-7",142,142,110,121,11,110,1,"54-1870627",7,"Department of Housing and Urban Development",9.09,100,0.7
+"0000713964-1",141,141,52,113,59,3,1,"0000713964",1,"Office of the Comptroller of the Currency",52.21,5.77,0.71
+"0000013303-3",139,139,53,78,16,53,12,"0000013303",3,"Federal Deposit Insurance Corporation",20.51,100,8.63
+"59-1515932-7",139,139,10,133,114,10,16,"59-1515932",7,"Department of Housing and Urban Development",85.71,100,11.51
+"0003150447-9",138,116,101,116,15,0,1,"0003150447",9,"Consumer Financial Protection Bureau",12.93,0,0.72
+"26-0362771-7",138,117,39,71,31,39,106,"26-0362771",7,"Department of Housing and Urban Development",43.66,100,76.81
+"1227300009-7",137,137,42,66,23,42,15,"1227300009",7,"Department of Housing and Urban Development",34.85,100,10.95
+"0000005621-5",135,135,86,114,28,31,0,"0000005621",5,"National Credit Union Administration",24.56,36.05,0
+"0000707938-1",134,78,54,64,10,43,0,"0000707938",1,"Office of the Comptroller of the Currency",15.63,79.63,0
+"13-3670961-7",133,133,77,98,16,76,0,"13-3670961",7,"Department of Housing and Urban Development",16.33,98.7,0
+"0000024891-1",132,132,87,122,30,48,1,"0000024891",1,"Office of the Comptroller of the Currency",24.59,55.17,0.76
+"0000275509-2",132,132,85,117,24,0,26,"0000275509",2,"Federal Reserve System",20.51,0,19.7
+"20-4136310-3",129,129,70,82,12,65,0,"20-4136310",3,"Federal Deposit Insurance Corporation",14.63,92.86,0
+"26-1193089-7",122,96,24,61,37,24,6,"26-1193089",7,"Department of Housing and Urban Development",60.66,100,4.92
+"26-0758174-3",122,122,82,104,22,82,1,"26-0758174",3,"Federal Deposit Insurance Corporation",21.15,100,0.82
+"20-8544905-7",120,120,57,70,13,56,3,"20-8544905",7,"Department of Housing and Urban Development",18.57,98.25,2.5
+"27-1438405-7",120,11,6,11,2,3,0,"27-1438405",7,"Department of Housing and Urban Development",18.18,,0
+"0000030099-3",120,110,55,72,17,10,0,"0000030099",3,"Federal Deposit Insurance Corporation",23.61,18.18,0
+"0000020448-5",119,119,74,93,18,0,0,"0000020448",5,"National Credit Union Administration",19.35,0,0
+"20-5604550-7",119,119,97,102,5,97,0,"20-5604550",7,"Department of Housing and Urban Development",4.9,100,0
+"26-3780954-7",119,119,86,114,27,86,2,"26-3780954",7,"Department of Housing and Urban Development",23.68,100,1.68
+"46-3435079-7",119,119,71,78,7,71,113,"46-3435079",7,"Department of Housing and Urban Development",8.97,100,94.96
+"0000020214-1",116,116,83,109,24,73,3,"0000020214",1,"Office of the Comptroller of the Currency",22.02,87.95,2.59
+"0000058181-3",115,115,104,115,4,51,0,"0000058181",3,"Federal Deposit Insurance Corporation",3.48,49.04,0
+"0000060153-5",113,113,45,99,51,0,0,"0000060153",5,"National Credit Union Administration",51.52,0,0
+"0000339858-9",112,112,74,89,13,73,0,"0000339858",9,"Consumer Financial Protection Bureau",14.61,98.65,0
+"0000005754-5",111,53,41,43,1,0,2,"0000005754",5,"National Credit Union Administration",2.33,0,1.8
+"68-0151632-7",110,110,53,71,18,53,12,"68-0151632",7,"Department of Housing and Urban Development",25.35,100,10.91
+"0002590037-9",110,110,33,74,41,17,1,"0002590037",9,"Consumer Financial Protection Bureau",55.41,51.52,0.91
+"11-3217224-7",109,109,41,50,7,41,21,"11-3217224",7,"Department of Housing and Urban Development",14,100,19.27
+"0000022458-5",109,109,73,106,16,1,1,"0000022458",5,"National Credit Union Administration",15.09,1.37,0.92
+"0000014740-1",108,67,24,60,26,1,2,"0000014740",1,"Office of the Comptroller of the Currency",43.33,4.17,1.85
+"65-1078899-7",108,108,72,80,7,61,3,"65-1078899",7,"Department of Housing and Urban Development",8.75,84.72,2.78
+"7927200007-7",107,107,57,79,20,57,5,"7927200007",7,"Department of Housing and Urban Development",25.32,100,4.67
+"0000058712-3",107,107,70,95,11,0,3,"0000058712",3,"Federal Deposit Insurance Corporation",11.58,0,2.8
+"0000015733-1",105,105,82,101,19,1,1,"0000015733",1,"Office of the Comptroller of the Currency",18.81,1.22,0.95
+"22-3470404-7",104,104,82,88,6,82,64,"22-3470404",7,"Department of Housing and Urban Development",6.82,100,61.54
+"83-0368862-7",104,104,16,30,14,16,4,"83-0368862",7,"Department of Housing and Urban Development",46.67,100,3.85
+"0000004735-5",103,103,61,86,21,24,0,"0000004735",5,"National Credit Union Administration",24.42,39.34,0
+"7230000003-7",102,102,23,56,33,23,2,"7230000003",7,"Department of Housing and Urban Development",58.93,100,1.96
+"0000009807-2",100,100,82,97,7,0,1,"0000009807",2,"Federal Reserve System",7.22,0,1
+"0002736291-9",100,100,19,92,71,3,1,"0002736291",9,"Consumer Financial Protection Bureau",77.17,15.79,1
+"20-2053401-7",100,100,42,65,23,41,14,"20-2053401",7,"Department of Housing and Urban Development",35.38,97.62,14
+"46-4200240-7",99,96,39,62,23,39,12,"46-4200240",7,"Department of Housing and Urban Development",37.1,100,12.12
+"0000023216-1",98,69,39,52,4,39,4,"0000023216",1,"Office of the Comptroller of the Currency",7.69,100,4.08
+"1099800006-7",97,97,57,63,5,57,1,"1099800006",7,"Department of Housing and Urban Development",7.94,100,1.03
+"0000028963-3",96,80,50,67,16,0,2,"0000028963",3,"Federal Deposit Insurance Corporation",23.88,0,2.08
+"0000716456-1",96,95,40,71,29,29,1,"0000716456",1,"Office of the Comptroller of the Currency",40.85,72.5,1.04
+"0000002099-5",95,79,40,70,25,9,0,"0000002099",5,"National Credit Union Administration",35.71,22.5,0
+"0000704804-1",94,94,62,71,7,25,0,"0000704804",1,"Office of the Comptroller of the Currency",9.86,40.32,0
+"26-4461592-7",93,93,36,48,10,35,2,"26-4461592",7,"Department of Housing and Urban Development",20.83,97.22,2.15
+"0000028729-3",93,71,62,63,1,0,24,"0000028729",3,"Federal Deposit Insurance Corporation",1.59,0,25.81
+"20-2471369-7",92,92,17,42,24,17,23,"20-2471369",7,"Department of Housing and Urban Development",57.14,100,25
+"0000023922-1",92,92,70,91,10,67,10,"0000023922",1,"Office of the Comptroller of the Currency",10.99,95.71,10.87
+"20-0193314-3",90,90,0,74,74,0,4,"20-0193314",3,"Federal Deposit Insurance Corporation",100,,4.44
+"61-1763484-7",90,90,62,76,14,62,0,"61-1763484",7,"Department of Housing and Urban Development",18.42,100,0
+"20-4866754-7",90,90,58,72,14,58,0,"20-4866754",7,"Department of Housing and Urban Development",19.44,100,0
+"0000006707-1",86,86,58,81,18,0,2,"0000006707",1,"Office of the Comptroller of the Currency",22.22,0,2.33
+"7257500009-7",86,86,75,83,8,75,0,"7257500009",7,"Department of Housing and Urban Development",9.64,100,0
+"27-2105834-7",86,86,75,77,2,75,0,"27-2105834",7,"Department of Housing and Urban Development",2.6,100,0
+"0000015483-5",85,85,56,73,17,0,0,"0000015483",5,"National Credit Union Administration",23.29,0,0
+"0000023621-3",84,38,19,32,13,4,1,"0000023621",3,"Federal Deposit Insurance Corporation",40.63,21.05,1.19
+"0000022221-3",82,82,49,76,16,0,16,"0000022221",3,"Federal Deposit Insurance Corporation",21.05,0,19.51
+"95-4482547-7",80,80,44,53,6,0,0,"95-4482547",7,"Department of Housing and Urban Development",11.32,0,0
+"0000007238-5",80,80,34,70,34,9,2,"0000007238",5,"National Credit Union Administration",48.57,26.47,2.5
+"3031309999-7",79,79,56,60,3,54,0,"3031309999",7,"Department of Housing and Urban Development",5,96.43,0
+"11-3468642-7",79,79,27,39,12,27,5,"11-3468642",7,"Department of Housing and Urban Development",30.77,100,6.33
+"0000017587-5",78,78,37,58,21,6,1,"0000017587",5,"National Credit Union Administration",36.21,16.22,1.28
+"0000765019-2",77,77,48,66,17,37,0,"0000765019",2,"Federal Reserve System",25.76,77.08,0
+"0000005419-5",76,76,58,63,4,12,1,"0000005419",5,"National Credit Union Administration",6.35,20.69,1.32
+"0000057614-3",76,76,26,40,11,25,15,"0000057614",3,"Federal Deposit Insurance Corporation",27.5,96.15,19.74
+"0002354985-2",76,66,43,64,8,14,0,"0002354985",2,"Federal Reserve System",12.5,32.56,0
+"41-2277737-7",75,75,16,43,27,16,1,"41-2277737",7,"Department of Housing and Urban Development",62.79,100,1.33
+"7667200009-7",74,14,9,10,1,9,48,"7667200009",7,"Department of Housing and Urban Development",10,,64.86
+"81-2566626-7",73,73,66,66,0,66,3,"81-2566626",7,"Department of Housing and Urban Development",0,100,4.11
+"0000595869-9",73,71,42,62,18,0,31,"0000595869",9,"Consumer Financial Protection Bureau",29.03,0,42.47
+"0000034253-3",73,73,35,53,15,0,0,"0000034253",3,"Federal Deposit Insurance Corporation",28.3,0,0
+"39-2051009-7",72,72,51,55,4,51,1,"39-2051009",7,"Department of Housing and Urban Development",7.27,100,1.39
+"0000012854-3",72,72,34,72,7,0,0,"0000012854",3,"Federal Deposit Insurance Corporation",9.72,0,0
+"0000020042-5",72,53,38,47,9,13,0,"0000020042",5,"National Credit Union Administration",19.15,34.21,0
+"0000016218-5",71,71,47,63,15,1,1,"0000016218",5,"National Credit Union Administration",23.81,2.13,1.41
+"46-0530020-7",70,20,11,17,5,11,9,"46-0530020",7,"Department of Housing and Urban Development",29.41,100,12.86
+"0000706707-1",70,4,3,4,1,3,0,"0000706707",1,"Office of the Comptroller of the Currency",,,0
+"0000030072-3",69,64,40,53,10,0,11,"0000030072",3,"Federal Deposit Insurance Corporation",18.87,0,15.94
+"0000060275-5",68,68,44,49,5,7,3,"0000060275",5,"National Credit Union Administration",10.2,15.91,4.41
+"0000934329-9",67,67,53,60,6,0,1,"0000934329",9,"Consumer Financial Protection Bureau",10,0,1.49
+"06-0800610-7",67,67,44,51,4,0,0,"06-0800610",7,"Department of Housing and Urban Development",7.84,0,0
+"0000708183-1",66,66,35,55,17,0,1,"0000708183",1,"Office of the Comptroller of the Currency",30.91,0,1.52
+"11-3469077-7",65,65,57,64,4,57,1,"11-3469077",7,"Department of Housing and Urban Development",6.25,100,1.54
+"0000024224-1",65,65,36,45,9,36,2,"0000024224",1,"Office of the Comptroller of the Currency",20,100,3.08
+"7107600005-7",64,64,15,39,24,15,1,"7107600005",7,"Department of Housing and Urban Development",61.54,100,1.56
+"22-3617992-3",64,64,47,52,1,0,2,"22-3617992",3,"Federal Deposit Insurance Corporation",1.92,0,3.13
+"1222400008-7",64,64,40,46,6,40,2,"1222400008",7,"Department of Housing and Urban Development",13.04,100,3.13
+"0000311845-9",63,63,27,40,12,23,5,"0000311845",9,"Consumer Financial Protection Bureau",30,85.19,7.94
+"13-3432069-3",62,62,29,44,13,29,1,"13-3432069",3,"Federal Deposit Insurance Corporation",29.55,100,1.61
+"0000000624-5",62,62,53,58,5,0,0,"0000000624",5,"National Credit Union Administration",8.62,0,0
+"0000012013-3",62,52,45,49,3,0,1,"0000012013",3,"Federal Deposit Insurance Corporation",6.12,0,1.61
+"0000030103-3",62,62,52,56,4,0,1,"0000030103",3,"Federal Deposit Insurance Corporation",7.14,0,1.61
+"0000022637-5",61,61,40,58,16,5,2,"0000022637",5,"National Credit Union Administration",27.59,12.5,3.28
+"0000030367-3",60,60,49,56,7,0,3,"0000030367",3,"Federal Deposit Insurance Corporation",12.5,0,5
+"14-1770243-7",59,59,44,49,5,43,0,"14-1770243",7,"Department of Housing and Urban Development",10.2,97.73,0
+"0000000477-5",59,59,30,42,12,7,0,"0000000477",5,"National Credit Union Administration",28.57,23.33,0
+"0002771694-2",59,59,30,36,6,30,7,"0002771694",2,"Federal Reserve System",16.67,100,11.86
+"46-2886385-3",58,58,31,35,4,29,0,"46-2886385",3,"Federal Deposit Insurance Corporation",11.43,93.55,0
+"0000068187-5",58,58,31,55,5,31,4,"0000068187",5,"National Credit Union Administration",9.09,100,6.9
+"0000000861-5",57,57,35,39,4,13,0,"0000000861",5,"National Credit Union Administration",10.26,37.14,0
+"0000023850-1",57,57,27,36,4,27,2,"0000023850",1,"Office of the Comptroller of the Currency",11.11,100,3.51
+"0000002574-5",57,57,35,49,14,34,0,"0000002574",5,"National Credit Union Administration",28.57,97.14,0
+"0000705489-1",57,57,43,51,7,1,2,"0000705489",1,"Office of the Comptroller of the Currency",13.73,2.33,3.51
+"38-3365241-7",56,56,39,46,3,39,15,"38-3365241",7,"Department of Housing and Urban Development",6.52,100,26.79
+"0000067955-5",55,47,26,34,8,7,0,"0000067955",5,"National Credit Union Administration",23.53,26.92,0
+"0000030401-3",54,46,38,43,5,2,13,"0000030401",3,"Federal Deposit Insurance Corporation",11.63,5.26,24.07
+"0000030464-3",54,36,30,31,0,24,0,"0000030464",3,"Federal Deposit Insurance Corporation",0,80,0
+"47-3705377-7",53,53,26,39,5,22,2,"47-3705377",7,"Department of Housing and Urban Development",12.82,84.62,3.77
+"0000013126-1",53,53,41,50,3,0,0,"0000013126",1,"Office of the Comptroller of the Currency",6,0,0
+"0000058464-3",53,53,43,50,5,24,2,"0000058464",3,"Federal Deposit Insurance Corporation",10,55.81,3.77
+"0000003541-5",52,52,33,49,16,32,0,"0000003541",5,"National Credit Union Administration",32.65,96.97,0
+"0000028191-3",52,52,32,44,11,3,14,"0000028191",3,"Federal Deposit Insurance Corporation",25,9.38,26.92
+"75-2695327-7",51,51,30,41,11,30,0,"75-2695327",7,"Department of Housing and Urban Development",26.83,100,0
+"26-1589507-7",51,51,33,33,0,33,7,"26-1589507",7,"Department of Housing and Urban Development",0,100,13.73
+"0000028151-3",50,50,40,41,0,39,1,"0000028151",3,"Federal Deposit Insurance Corporation",0,97.5,2
+"47-1853960-7",48,48,11,18,2,11,12,"47-1853960",7,"Department of Housing and Urban Development",11.11,100,25
+"01-0464609-7",48,48,27,36,8,25,0,"01-0464609",7,"Department of Housing and Urban Development",22.22,92.59,0
+"76-0573460-7",47,47,35,36,1,35,2,"76-0573460",7,"Department of Housing and Urban Development",2.78,100,4.26
+"0003938186-9",47,1,0,1,0,0,0,"0003938186",9,"Consumer Financial Protection Bureau",,,0
+"0000706809-1",47,41,18,27,9,16,1,"0000706809",1,"Office of the Comptroller of the Currency",33.33,88.89,2.13
+"41-1726353-7",46,46,32,38,6,32,0,"41-1726353",7,"Department of Housing and Urban Development",15.79,100,0
+"33-0750812-7",46,46,2,8,6,2,12,"33-0750812",7,"Department of Housing and Urban Development",,,26.09
+"0000008120-3",46,46,10,23,13,9,1,"0000008120",3,"Federal Deposit Insurance Corporation",56.52,90,2.17
+"34-1719615-7",46,46,31,45,2,30,1,"34-1719615",7,"Department of Housing and Urban Development",4.44,96.77,2.17
+"11-2637419-7",45,42,19,28,8,19,4,"11-2637419",7,"Department of Housing and Urban Development",28.57,100,8.89
+"0000019976-5",44,44,24,30,1,2,0,"0000019976",5,"National Credit Union Administration",3.33,8.33,0
+"7442300004-7",44,44,36,37,1,36,0,"7442300004",7,"Department of Housing and Urban Development",2.7,100,0
+"0000019899-3",44,44,20,26,6,19,2,"0000019899",3,"Federal Deposit Insurance Corporation",23.08,95,4.55
+"26-1242154-7",44,44,17,26,8,17,0,"26-1242154",7,"Department of Housing and Urban Development",30.77,100,0
+"0000058513-3",44,17,7,15,7,0,0,"0000058513",3,"Federal Deposit Insurance Corporation",46.67,,0
+"0000030022-3",43,43,31,40,9,0,4,"0000030022",3,"Federal Deposit Insurance Corporation",22.5,0,9.3
+"0002193616-9",43,40,34,38,4,3,1,"0002193616",9,"Consumer Financial Protection Bureau",10.53,8.82,2.33
+"95-4762204-7",43,43,8,17,5,7,2,"95-4762204",7,"Department of Housing and Urban Development",29.41,,4.65
+"26-2195788-7",43,43,43,43,0,43,0,"26-2195788",7,"Department of Housing and Urban Development",0,100,0
+"0000023049-1",43,43,22,28,4,22,35,"0000023049",1,"Office of the Comptroller of the Currency",14.29,100,81.4
+"0000058481-3",43,43,39,42,0,9,1,"0000058481",3,"Federal Deposit Insurance Corporation",0,23.08,2.33
+"1746800001-7",43,43,31,31,0,28,0,"1746800001",7,"Department of Housing and Urban Development",0,90.32,0
+"26-0707492-7",42,42,8,20,10,7,3,"26-0707492",7,"Department of Housing and Urban Development",50,,7.14
+"22-2894356-7",42,42,24,34,10,24,2,"22-2894356",7,"Department of Housing and Urban Development",29.41,100,4.76
+"85-0260899-7",41,41,12,23,11,7,29,"85-0260899",7,"Department of Housing and Urban Development",47.83,58.33,70.73
+"0000028708-3",41,41,32,38,4,0,2,"0000028708",3,"Federal Deposit Insurance Corporation",10.53,0,4.88
+"0000024920-3",41,41,23,28,3,0,13,"0000024920",3,"Federal Deposit Insurance Corporation",10.71,0,31.71
+"7079100007-7",41,41,35,39,4,34,0,"7079100007",7,"Department of Housing and Urban Development",10.26,97.14,0
+"0000007875-5",40,40,36,40,4,3,9,"0000007875",5,"National Credit Union Administration",10,8.33,22.5
+"0000057055-3",40,40,29,40,8,0,0,"0000057055",3,"Federal Deposit Insurance Corporation",20,0,0
+"0000058574-3",40,40,35,39,0,0,0,"0000058574",3,"Federal Deposit Insurance Corporation",0,0,0
+"0000009237-5",40,40,20,24,4,7,0,"0000009237",5,"National Credit Union Administration",16.67,35,0
+"0000024150-5",40,40,38,38,0,6,0,"0000024150",5,"National Credit Union Administration",0,15.79,0
+"52-2276553-7",39,39,12,13,1,12,14,"52-2276553",7,"Department of Housing and Urban Development",7.69,100,35.9
+"33-0816610-7",39,39,17,22,3,17,0,"33-0816610",7,"Department of Housing and Urban Development",13.64,100,0
+"38-2434249-7",39,37,12,19,5,12,17,"38-2434249",7,"Department of Housing and Urban Development",26.32,100,43.59
+"0000055130-3",39,39,3,5,2,0,18,"0000055130",3,"Federal Deposit Insurance Corporation",,,46.15
+"0000024671-1",38,38,14,25,1,14,1,"0000024671",1,"Office of the Comptroller of the Currency",4,100,2.63
+"23-2438194-7",38,38,20,22,2,20,1,"23-2438194",7,"Department of Housing and Urban Development",9.09,100,2.63
+"84-1564935-7",38,38,21,29,4,21,1,"84-1564935",7,"Department of Housing and Urban Development",13.79,100,2.63
+"20-2752826-7",37,37,25,32,3,25,2,"20-2752826",7,"Department of Housing and Urban Development",9.38,100,5.41
+"20-0137049-7",37,37,22,29,6,22,1,"20-0137049",7,"Department of Housing and Urban Development",20.69,100,2.7
+"0026341647-7",36,36,4,26,22,4,0,"0026341647",7,"Department of Housing and Urban Development",84.62,,0
+"0000024268-1",36,36,28,33,4,0,1,"0000024268",1,"Office of the Comptroller of the Currency",12.12,0,2.78
+"0000717528-1",36,36,23,29,6,19,4,"0000717528",1,"Office of the Comptroller of the Currency",20.69,82.61,11.11
+"0002182786-9",35,35,23,28,2,0,17,"0002182786",9,"Consumer Financial Protection Bureau",7.14,0,48.57
+"0000715018-1",35,31,19,25,6,17,0,"0000715018",1,"Office of the Comptroller of the Currency",24,89.47,0
+"0000012969-3",34,34,10,15,5,10,4,"0000012969",3,"Federal Deposit Insurance Corporation",33.33,100,11.76
+"0000063069-9",34,34,27,33,3,0,1,"0000063069",9,"Consumer Financial Protection Bureau",9.09,0,2.94
+"7734800004-7",33,33,32,32,0,32,0,"7734800004",7,"Department of Housing and Urban Development",0,100,0
+"0000701993-1",32,32,27,31,3,0,0,"0000701993",1,"Office of the Comptroller of the Currency",9.68,0,0
+"81-5294275-7",32,32,15,15,0,15,0,"81-5294275",7,"Department of Housing and Urban Development",0,100,0
+"95-4830207-7",32,32,22,25,3,12,0,"95-4830207",7,"Department of Housing and Urban Development",12,54.55,0
+"81-2156653-7",31,31,4,8,4,4,1,"81-2156653",7,"Department of Housing and Urban Development",,,3.23
+"46-5671661-7",31,31,12,25,13,12,6,"46-5671661",7,"Department of Housing and Urban Development",52,100,19.35
+"0000020068-5",31,31,11,23,11,11,2,"0000020068",5,"National Credit Union Administration",47.83,100,6.45
+"20-8803449-7",31,31,7,27,18,7,31,"20-8803449",7,"Department of Housing and Urban Development",66.67,,100
+"37-1493496-7",31,31,20,31,7,20,0,"37-1493496",7,"Department of Housing and Urban Development",22.58,100,0
+"0000023957-5",30,30,14,21,7,0,0,"0000023957",5,"National Credit Union Administration",33.33,0,0
+"0000013944-5",30,30,24,27,2,0,0,"0000013944",5,"National Credit Union Administration",7.41,0,0
+"0000002285-5",30,30,26,29,1,25,0,"0000002285",5,"National Credit Union Administration",3.45,96.15,0
+"0000021244-5",30,30,16,26,8,3,1,"0000021244",5,"National Credit Union Administration",30.77,18.75,3.33
+"3418909997-7",30,30,18,22,4,17,5,"3418909997",7,"Department of Housing and Urban Development",18.18,94.44,16.67
+"0000013439-5",30,30,28,29,1,0,0,"0000013439",5,"National Credit Union Administration",3.45,0,0
+"52-2304304-7",30,30,17,18,1,16,20,"52-2304304",7,"Department of Housing and Urban Development",5.56,94.12,66.67
+"0000005500-5",30,30,15,22,7,1,0,"0000005500",5,"National Credit Union Administration",31.82,6.67,0
+"0000125471-9",30,25,24,25,1,11,5,"0000125471",9,"Consumer Financial Protection Bureau",4,45.83,16.67
+"0000027244-3",29,29,25,27,0,1,0,"0000027244",3,"Federal Deposit Insurance Corporation",0,4,0
+"0000016785-5",29,29,19,26,6,19,0,"0000016785",5,"National Credit Union Administration",23.08,100,0
+"11-3019327-7",28,28,18,25,6,18,4,"11-3019327",7,"Department of Housing and Urban Development",24,100,14.29
+"0000028836-3",28,28,18,22,3,2,1,"0000028836",3,"Federal Deposit Insurance Corporation",13.64,11.11,3.57
+"44-0607186-7",27,27,16,21,2,16,11,"44-0607186",7,"Department of Housing and Urban Development",9.52,100,40.74
+"0000000622-3",27,23,17,19,0,0,0,"0000000622",3,"Federal Deposit Insurance Corporation",0,0,0
+"0000075633-9",27,5,4,4,0,0,1,"0000075633",9,"Consumer Financial Protection Bureau",,,3.7
+"45-5510883-7",27,27,19,21,2,19,27,"45-5510883",7,"Department of Housing and Urban Development",9.52,100,100
+"0000090196-3",27,0,0,0,0,0,0,"0000090196",3,"Federal Deposit Insurance Corporation",,,0
+"0000717974-1",26,26,18,25,6,13,0,"0000717974",1,"Office of the Comptroller of the Currency",24,72.22,0
+"0000017107-5",26,26,22,24,2,0,0,"0000017107",5,"National Credit Union Administration",8.33,0,0
+"0000033188-3",26,26,20,21,1,0,8,"0000033188",3,"Federal Deposit Insurance Corporation",4.76,0,30.77
+"0000022769-5",26,26,22,26,2,15,0,"0000022769",5,"National Credit Union Administration",7.69,68.18,0
+"84-1594306-7",26,26,5,13,6,5,2,"84-1594306",7,"Department of Housing and Urban Development",46.15,,7.69
+"47-3632618-7",25,25,8,25,17,8,0,"47-3632618",7,"Department of Housing and Urban Development",68,,0
+"0000592448-2",25,25,18,25,2,18,1,"0000592448",2,"Federal Reserve System",8,100,4
+"20-8279218-7",25,25,16,20,2,16,3,"20-8279218",7,"Department of Housing and Urban Development",10,100,12
+"0002942690-9",25,25,25,25,0,0,0,"0002942690",9,"Consumer Financial Protection Bureau",0,0,0
+"0000015732-5",25,25,2,21,13,0,0,"0000015732",5,"National Credit Union Administration",61.9,,0
+"0000061387-5",24,24,18,21,2,1,0,"0000061387",5,"National Credit Union Administration",9.52,5.56,0
+"0000000151-5",24,24,12,14,0,2,3,"0000000151",5,"National Credit Union Administration",0,16.67,12.5
+"39-2001010-3",24,24,18,20,1,16,0,"39-2001010",3,"Federal Deposit Insurance Corporation",5,88.89,0
+"20-8802502-7",23,23,12,12,0,12,1,"20-8802502",7,"Department of Housing and Urban Development",0,100,4.35
+"23-2711801-7",23,23,20,20,0,20,0,"23-2711801",7,"Department of Housing and Urban Development",0,100,0
+"0000006160-5",23,23,16,21,5,0,0,"0000006160",5,"National Credit Union Administration",23.81,0,0
+"20-5238443-7",22,22,10,14,4,10,12,"20-5238443",7,"Department of Housing and Urban Development",28.57,100,54.55
+"0000708059-1",22,22,15,19,4,5,0,"0000708059",1,"Office of the Comptroller of the Currency",21.05,33.33,0
+"11-2975713-7",22,22,12,14,2,11,0,"11-2975713",7,"Department of Housing and Urban Development",14.29,91.67,0
+"22-1487101-5",22,22,8,15,3,8,0,"22-1487101",5,"National Credit Union Administration",20,,0
+"00-0015095-5",21,21,7,16,9,0,0,"00-0015095",5,"National Credit Union Administration",56.25,,0
+"54-1094297-7",21,21,10,14,4,10,21,"54-1094297",7,"Department of Housing and Urban Development",28.57,100,100
+"74-3061159-7",21,21,2,7,5,2,1,"74-3061159",7,"Department of Housing and Urban Development",,,4.76
+"0000058092-3",21,13,13,13,0,0,0,"0000058092",3,"Federal Deposit Insurance Corporation",0,0,0
+"95-4196389-7",21,21,10,20,1,10,2,"95-4196389",7,"Department of Housing and Urban Development",5,100,9.52
+"0000058175-3",20,20,20,20,0,0,2,"0000058175",3,"Federal Deposit Insurance Corporation",0,0,10
+"51-0370645-7",20,20,18,19,1,18,0,"51-0370645",7,"Department of Housing and Urban Development",5.26,100,0
+"23-2689725-7",20,20,13,15,1,13,1,"23-2689725",7,"Department of Housing and Urban Development",6.67,100,5
+"80-0860209-7",20,16,7,12,2,7,0,"80-0860209",7,"Department of Housing and Urban Development",16.67,,0
+"59-3378746-7",20,20,12,16,4,12,0,"59-3378746",7,"Department of Housing and Urban Development",25,100,0
+"0003616309-2",20,20,20,20,0,0,0,"0003616309",2,"Federal Reserve System",0,0,0
+"0000702825-1",20,20,11,14,3,6,0,"0000702825",1,"Office of the Comptroller of the Currency",21.43,54.55,0
+"0000009146-5",19,19,10,15,5,0,0,"0000009146",5,"National Credit Union Administration",33.33,0,0
+"0000009669-1",19,2,1,2,1,0,0,"0000009669",1,"Office of the Comptroller of the Currency",,,0
+"0000025093-3",19,19,19,19,0,0,2,"0000025093",3,"Federal Deposit Insurance Corporation",0,0,10.53
+"0000714970-1",19,5,3,5,2,3,0,"0000714970",1,"Office of the Comptroller of the Currency",,,0
+"0000001021-5",19,19,12,19,7,0,0,"0000001021",5,"National Credit Union Administration",36.84,0,0
+"0000068564-5",18,18,12,17,5,0,1,"0000068564",5,"National Credit Union Administration",29.41,0,5.56
+"0000707635-1",18,18,8,17,8,0,0,"0000707635",1,"Office of the Comptroller of the Currency",47.06,,0
+"11-3399725-9",17,17,14,16,1,14,0,"11-3399725",9,"Consumer Financial Protection Bureau",6.25,100,0
+"20-0304793-7",17,13,13,13,0,10,2,"20-0304793",7,"Department of Housing and Urban Development",0,76.92,11.76
+"38-3799175-7",17,17,12,14,2,12,0,"38-3799175",7,"Department of Housing and Urban Development",14.29,100,0
+"0000012219-3",17,17,13,15,2,11,0,"0000012219",3,"Federal Deposit Insurance Corporation",13.33,84.62,0
+"0000035286-3",17,16,8,12,1,0,1,"0000035286",3,"Federal Deposit Insurance Corporation",8.33,,5.88
+"30-0092197-7",17,7,0,3,3,0,0,"30-0092197",7,"Department of Housing and Urban Development",,,0
+"20-4255880-7",17,17,15,16,1,15,0,"20-4255880",7,"Department of Housing and Urban Development",6.25,100,0
+"20-0142846-7",16,14,7,14,7,7,3,"20-0142846",7,"Department of Housing and Urban Development",50,,18.75
+"1151100005-7",16,16,15,15,0,15,0,"1151100005",7,"Department of Housing and Urban Development",0,100,0
+"0000007217-5",16,16,13,16,2,0,0,"0000007217",5,"National Credit Union Administration",12.5,0,0
+"30-0142226-7",16,16,11,15,4,11,0,"30-0142226",7,"Department of Housing and Urban Development",26.67,100,0
+"47-5349678-7",15,15,5,15,10,2,4,"47-5349678",7,"Department of Housing and Urban Development",66.67,,26.67
+"26-2593704-7",15,15,13,15,0,5,0,"26-2593704",7,"Department of Housing and Urban Development",0,38.46,0
+"0000003738-5",15,15,9,15,3,6,0,"0000003738",5,"National Credit Union Administration",20,,0
+"0000706081-1",15,5,3,4,1,3,0,"0000706081",1,"Office of the Comptroller of the Currency",,,0
+"0000000430-5",15,15,11,11,0,0,0,"0000000430",5,"National Credit Union Administration",0,0,0
+"20-1255434-7",15,10,5,7,0,5,4,"20-1255434",7,"Department of Housing and Urban Development",,,26.67
+"0000000661-1",15,15,9,14,5,2,1,"0000000661",1,"Office of the Comptroller of the Currency",35.71,,6.67
+"0000009366-3",14,14,6,11,4,5,0,"0000009366",3,"Federal Deposit Insurance Corporation",36.36,,0
+"0000066594-5",14,14,0,14,5,0,0,"0000066594",5,"National Credit Union Administration",35.71,,0
+"0000058564-3",14,14,5,13,8,0,1,"0000058564",3,"Federal Deposit Insurance Corporation",61.54,,7.14
+"0000027799-3",14,14,12,14,2,1,0,"0000027799",3,"Federal Deposit Insurance Corporation",14.29,8.33,0
+"45-4767165-7",14,14,8,8,0,7,1,"45-4767165",7,"Department of Housing and Urban Development",,,7.14
+"0003138146-9",13,0,0,0,0,0,0,"0003138146",9,"Consumer Financial Protection Bureau",,,0
+"0000024802-5",13,0,0,0,0,0,0,"0000024802",5,"National Credit Union Administration",,,0
+"45-3508295-7",13,13,0,0,0,0,2,"45-3508295",7,"Department of Housing and Urban Development",,,15.38
+"1031600004-7",13,13,10,11,0,10,0,"1031600004",7,"Department of Housing and Urban Development",0,100,0
+"0000025093-1",13,13,7,8,1,1,0,"0000025093",1,"Office of the Comptroller of the Currency",,,0
+"54-1822116-7",13,13,9,10,1,9,0,"54-1822116",7,"Department of Housing and Urban Development",10,,0
+"04-3568208-7",12,12,3,12,9,3,1,"04-3568208",7,"Department of Housing and Urban Development",75,,8.33
+"0000007346-5",12,12,7,10,3,0,0,"0000007346",5,"National Credit Union Administration",30,,0
+"11-2961751-7",12,12,7,8,1,7,0,"11-2961751",7,"Department of Housing and Urban Development",,,0
+"52-7005081-9",12,0,0,0,0,0,0,"52-7005081",9,"Consumer Financial Protection Bureau",,,0
+"0000024077-5",12,12,10,12,2,0,0,"0000024077",5,"National Credit Union Administration",16.67,0,0
+"0000761806-9",12,12,5,10,5,2,0,"0000761806",9,"Consumer Financial Protection Bureau",50,,0
+"0000018203-3",12,5,3,3,0,1,0,"0000018203",3,"Federal Deposit Insurance Corporation",,,0
+"7272800006-7",12,9,7,7,0,7,5,"7272800006",7,"Department of Housing and Urban Development",,,41.67
+"0000018200-3",12,0,0,0,0,0,0,"0000018200",3,"Federal Deposit Insurance Corporation",,,0
+"61-1306242-7",12,12,10,11,1,10,1,"61-1306242",7,"Department of Housing and Urban Development",9.09,100,8.33
+"33-0962918-7",11,11,3,6,3,3,3,"33-0962918",7,"Department of Housing and Urban Development",,,27.27
+"0000057463-3",11,11,6,8,1,1,0,"0000057463",3,"Federal Deposit Insurance Corporation",,,0
+"45-3143795-7",11,11,7,8,1,7,0,"45-3143795",7,"Department of Housing and Urban Development",,,0
+"0000029281-3",11,11,7,9,1,0,0,"0000029281",3,"Federal Deposit Insurance Corporation",,,0
+"0000701904-1",11,0,0,0,0,0,0,"0000701904",1,"Office of the Comptroller of the Currency",,,0
+"0003041974-9",11,11,3,11,8,0,0,"0003041974",9,"Consumer Financial Protection Bureau",72.73,,0
+"52-2075704-7",11,11,7,9,2,7,0,"52-2075704",7,"Department of Housing and Urban Development",,,0
+"23-3102701-7",11,11,8,10,2,6,0,"23-3102701",7,"Department of Housing and Urban Development",20,,0
+"0000280110-9",11,11,3,7,4,1,0,"0000280110",9,"Consumer Financial Protection Bureau",,,0
+"0000005582-5",11,11,6,7,1,0,0,"0000005582",5,"National Credit Union Administration",,,0
+"0002652092-2",11,11,8,10,2,8,0,"0002652092",2,"Federal Reserve System",20,,0
+"20-2485875-7",10,10,6,9,3,6,1,"20-2485875",7,"Department of Housing and Urban Development",,,10
+"38-3564305-7",10,10,0,1,1,0,0,"38-3564305",7,"Department of Housing and Urban Development",,,0
+"20-2409656-7",10,10,0,1,1,0,0,"20-2409656",7,"Department of Housing and Urban Development",,,0
+"0000000053-5",10,10,9,9,0,4,0,"0000000053",5,"National Credit Union Administration",,,0
+"13-3442065-7",10,10,3,6,3,3,0,"13-3442065",7,"Department of Housing and Urban Development",,,0
+"0000008333-5",9,9,4,7,3,3,0,"0000008333",5,"National Credit Union Administration",,,0
+"0000004968-5",9,9,4,6,2,1,0,"0000004968",5,"National Credit Union Administration",,,0
+"0000024849-5",9,9,2,9,3,0,0,"0000024849",5,"National Credit Union Administration",,,0
+"0000035186-3",9,9,5,7,2,3,2,"0000035186",3,"Federal Deposit Insurance Corporation",,,22.22
+"62-0997810-7",9,0,0,0,0,0,0,"62-0997810",7,"Department of Housing and Urban Development",,,0
+"0000006574-5",9,9,7,9,2,0,1,"0000006574",5,"National Credit Union Administration",,,11.11
+"0003783948-9",9,9,6,8,2,0,1,"0003783948",9,"Consumer Financial Protection Bureau",,,11.11
+"48-1148159-7",9,9,5,5,0,5,0,"48-1148159",7,"Department of Housing and Urban Development",,,0
+"0000671464-9",9,8,7,7,0,1,0,"0000671464",9,"Consumer Financial Protection Bureau",,,0
+"36-4771976-7",9,9,6,8,2,6,0,"36-4771976",7,"Department of Housing and Urban Development",,,0
+"0000009095-5",8,8,2,2,0,1,0,"0000009095",5,"National Credit Union Administration",,,0
+"0000708146-1",8,3,3,3,0,0,0,"0000708146",1,"Office of the Comptroller of the Currency",,,0
+"38-1620418-1",8,0,0,0,0,0,0,"38-1620418",1,"Office of the Comptroller of the Currency",,,0
+"0000000435-5",8,8,6,7,1,0,0,"0000000435",5,"National Credit Union Administration",,,0
+"7635500004-7",8,8,5,8,3,5,0,"7635500004",7,"Department of Housing and Urban Development",,,0
+"0000000324-1",8,8,6,7,1,0,0,"0000000324",1,"Office of the Comptroller of the Currency",,,0
+"0000068448-5",8,8,5,5,0,0,0,"0000068448",5,"National Credit Union Administration",,,0
+"0000007514-3",8,8,8,8,0,1,0,"0000007514",3,"Federal Deposit Insurance Corporation",,,0
+"0000058502-3",8,8,7,7,0,0,0,"0000058502",3,"Federal Deposit Insurance Corporation",,,0
+"80-0312140-7",7,7,6,6,0,6,1,"80-0312140",7,"Department of Housing and Urban Development",,,14.29
+"0000023880-1",7,7,2,4,2,1,1,"0000023880",1,"Office of the Comptroller of the Currency",,,14.29
+"0000773247-2",7,7,5,6,1,1,0,"0000773247",2,"Federal Reserve System",,,0
+"0000700416-1",7,7,7,7,0,0,1,"0000700416",1,"Office of the Comptroller of the Currency",,,14.29
+"0000009607-5",7,7,3,6,3,0,0,"0000009607",5,"National Credit Union Administration",,,0
+"0000802866-9",7,7,7,7,0,0,3,"0000802866",9,"Consumer Financial Protection Bureau",,,42.86
+"0000029147-3",7,7,7,7,0,0,0,"0000029147",3,"Federal Deposit Insurance Corporation",,,0
+"0000057542-3",7,7,5,7,1,0,0,"0000057542",3,"Federal Deposit Insurance Corporation",,,0
+"0000031286-3",7,7,5,5,0,5,0,"0000031286",3,"Federal Deposit Insurance Corporation",,,0
+"0001216826-2",7,6,6,6,0,3,0,"0001216826",2,"Federal Reserve System",,,0
+"0000061447-5",7,7,1,7,2,0,0,"0000061447",5,"National Credit Union Administration",,,0
+"0000022444-3",7,7,3,5,2,3,1,"0000022444",3,"Federal Deposit Insurance Corporation",,,14.29
+"0000008796-1",7,7,0,4,4,0,0,"0000008796",1,"Office of the Comptroller of the Currency",,,0
+"0000001644-5",7,7,6,7,0,0,0,"0000001644",5,"National Credit Union Administration",,,0
+"0000001759-5",6,6,2,5,3,0,0,"0000001759",5,"National Credit Union Administration",,,0
+"41-1592297-7",6,6,3,3,0,3,0,"41-1592297",7,"Department of Housing and Urban Development",,,0
+"0000379920-9",6,6,4,5,1,1,0,"0000379920",9,"Consumer Financial Protection Bureau",,,0
+"0000700670-1",6,6,6,6,0,0,0,"0000700670",1,"Office of the Comptroller of the Currency",,,0
+"0000062715-5",6,6,0,4,4,0,0,"0000062715",5,"National Credit Union Administration",,,0
+"0000140018-2",6,6,6,6,0,2,0,"0000140018",2,"Federal Reserve System",,,0
+"0000024080-1",6,6,3,6,0,3,0,"0000024080",1,"Office of the Comptroller of the Currency",,,0
+"0003918898-9",6,6,2,4,1,0,0,"0003918898",9,"Consumer Financial Protection Bureau",,,0
+"0000016360-5",6,6,5,5,0,0,1,"0000016360",5,"National Credit Union Administration",,,16.67
+"0000019628-3",6,6,2,3,0,2,0,"0000019628",3,"Federal Deposit Insurance Corporation",,,0
+"0000058410-3",6,6,1,6,2,1,1,"0000058410",3,"Federal Deposit Insurance Corporation",,,16.67
+"0000029209-3",6,4,3,3,0,3,0,"0000029209",3,"Federal Deposit Insurance Corporation",,,0
+"81-0611149-7",6,6,3,3,0,3,1,"81-0611149",7,"Department of Housing and Urban Development",,,16.67
+"0000067389-5",6,6,3,6,3,0,0,"0000067389",5,"National Credit Union Administration",,,0
+"0000024438-5",6,6,4,5,1,1,0,"0000024438",5,"National Credit Union Administration",,,0
+"0000024326-5",6,6,4,5,1,0,0,"0000024326",5,"National Credit Union Administration",,,0
+"26-0084919-7",6,6,5,5,0,4,0,"26-0084919",7,"Department of Housing and Urban Development",,,0
+"0000068536-5",6,6,5,6,1,0,0,"0000068536",5,"National Credit Union Administration",,,0
+"13-3465439-3",6,6,5,6,1,0,0,"13-3465439",3,"Federal Deposit Insurance Corporation",,,0
+"80-0832417-7",5,5,3,3,0,3,0,"80-0832417",7,"Department of Housing and Urban Development",,,0
+"0000708007-1",5,5,2,3,1,0,1,"0000708007",1,"Office of the Comptroller of the Currency",,,20
+"04-3694338-7",5,5,2,2,0,2,0,"04-3694338",7,"Department of Housing and Urban Development",,,0
+"0000068215-5",5,5,1,4,3,0,0,"0000068215",5,"National Credit Union Administration",,,0
+"26-2637667-7",5,5,3,5,1,3,0,"26-2637667",7,"Department of Housing and Urban Development",,,0
+"0000068663-5",5,5,5,5,0,1,0,"0000068663",5,"National Credit Union Administration",,,0
+"34-1716542-7",5,1,0,0,0,0,0,"34-1716542",7,"Department of Housing and Urban Development",,,0
+"0001007846-9",5,0,0,0,0,0,0,"0001007846",9,"Consumer Financial Protection Bureau",,,0
+"0000004480-5",5,5,2,2,0,1,0,"0000004480",5,"National Credit Union Administration",,,0
+"03-0488052-7",5,5,4,5,1,4,0,"03-0488052",7,"Department of Housing and Urban Development",,,0
+"0000002141-5",5,5,5,5,0,5,0,"0000002141",5,"National Credit Union Administration",,,0
+"0000068601-5",5,5,4,5,0,0,0,"0000068601",5,"National Credit Union Administration",,,0
+"0000011124-3",5,5,1,4,2,1,0,"0000011124",3,"Federal Deposit Insurance Corporation",,,0
+"0000058615-3",5,5,3,5,0,2,0,"0000058615",3,"Federal Deposit Insurance Corporation",,,0
+"0000030011-3",5,5,3,4,1,0,0,"0000030011",3,"Federal Deposit Insurance Corporation",,,0
+"26-4771220-7",5,5,3,3,0,3,0,"26-4771220",7,"Department of Housing and Urban Development",,,0
+"38-3024363-3",5,5,0,4,3,0,0,"38-3024363",3,"Federal Deposit Insurance Corporation",,,0
+"0000058457-3",5,5,4,5,0,0,0,"0000058457",3,"Federal Deposit Insurance Corporation",,,0
+"0000057071-3",5,5,2,3,1,2,0,"0000057071",3,"Federal Deposit Insurance Corporation",,,0
+"0004004574-9",5,5,0,2,2,0,3,"0004004574",9,"Consumer Financial Protection Bureau",,,60
+"0000021630-5",5,5,4,5,1,0,0,"0000021630",5,"National Credit Union Administration",,,0
+"0000708028-1",5,5,3,5,2,0,0,"0000708028",1,"Office of the Comptroller of the Currency",,,0
+"0000000150-5",4,4,1,3,2,0,3,"0000000150",5,"National Credit Union Administration",,,75
+"0000024029-5",4,4,3,3,0,0,0,"0000024029",5,"National Credit Union Administration",,,0
+"0000012517-3",4,4,0,1,1,0,1,"0000012517",3,"Federal Deposit Insurance Corporation",,,25
+"63-1052225-7",4,0,0,0,0,0,0,"63-1052225",7,"Department of Housing and Urban Development",,,0
+"0000024497-1",4,4,3,4,1,3,0,"0000024497",1,"Office of the Comptroller of the Currency",,,0
+"0000015358-5",4,4,4,4,0,0,0,"0000015358",5,"National Credit Union Administration",,,0
+"0461607493-7",4,4,4,4,0,4,1,"0461607493",7,"Department of Housing and Urban Development",,,25
+"16-1686740-3",4,4,2,3,1,2,0,"16-1686740",3,"Federal Deposit Insurance Corporation",,,0
+"0000021751-5",4,4,2,3,1,0,0,"0000021751",5,"National Credit Union Administration",,,0
+"0000706509-1",4,3,0,0,0,0,0,"0000706509",1,"Office of the Comptroller of the Currency",,,0
+"0000708190-1",4,4,3,4,1,3,0,"0000708190",1,"Office of the Comptroller of the Currency",,,0
+"52-2084053-7",4,4,2,3,0,2,0,"52-2084053",7,"Department of Housing and Urban Development",,,0
+"0000000619-5",4,4,3,4,1,1,0,"0000000619",5,"National Credit Union Administration",,,0
+"0000008797-5",4,4,3,4,0,2,0,"0000008797",5,"National Credit Union Administration",,,0
+"0000935111-2",4,4,4,4,0,1,0,"0000935111",2,"Federal Reserve System",,,0
+"0000021717-1",4,4,3,4,1,3,0,"0000021717",1,"Office of the Comptroller of the Currency",,,0
+"0000003657-3",4,4,0,2,2,0,0,"0000003657",3,"Federal Deposit Insurance Corporation",,,0
+"0000708043-1",4,4,3,4,0,0,0,"0000708043",1,"Office of the Comptroller of the Currency",,,0
+"0000365325-2",4,4,1,4,3,0,0,"0000365325",2,"Federal Reserve System",,,0
+"0000703136-1",4,4,4,4,0,0,0,"0000703136",1,"Office of the Comptroller of the Currency",,,0
+"0000009007-5",3,3,1,2,1,0,0,"0000009007",5,"National Credit Union Administration",,,0
+"0000012303-3",3,3,3,3,0,0,0,"0000012303",3,"Federal Deposit Insurance Corporation",,,0
+"0000542649-9",3,3,2,2,0,1,0,"0000542649",9,"Consumer Financial Protection Bureau",,,0
+"0000020061-5",3,3,3,3,0,1,0,"0000020061",5,"National Credit Union Administration",,,0
+"0000005216-3",3,0,0,0,0,0,2,"0000005216",3,"Federal Deposit Insurance Corporation",,,66.67
+"0000024516-3",3,3,1,3,0,0,0,"0000024516",3,"Federal Deposit Insurance Corporation",,,0
+"0000028793-3",3,3,3,3,0,0,0,"0000028793",3,"Federal Deposit Insurance Corporation",,,0
+"0000028262-3",3,3,3,3,0,0,0,"0000028262",3,"Federal Deposit Insurance Corporation",,,0
+"7162800002-7",3,3,0,1,1,0,2,"7162800002",7,"Department of Housing and Urban Development",,,66.67
+"20-3492069-7",3,3,1,1,0,1,0,"20-3492069",7,"Department of Housing and Urban Development",,,0
+"52-1075143-9",3,3,3,3,0,3,0,"52-1075143",9,"Consumer Financial Protection Bureau",,,0
+"0000063799-5",3,3,2,3,0,0,0,"0000063799",5,"National Credit Union Administration",,,0
+"04-3508773-7",3,3,1,1,0,1,0,"04-3508773",7,"Department of Housing and Urban Development",,,0
+"0000186717-2",3,3,3,3,0,0,0,"0000186717",2,"Federal Reserve System",,,0
+"95-4539084-7",3,3,2,3,1,2,0,"95-4539084",7,"Department of Housing and Urban Development",,,0
+"0000022545-1",3,1,0,1,1,0,0,"0000022545",1,"Office of the Comptroller of the Currency",,,0
+"0000012765-5",3,3,3,3,0,0,0,"0000012765",5,"National Credit Union Administration",,,0
+"0002954330-9",3,3,1,1,0,1,0,"0002954330",9,"Consumer Financial Protection Bureau",,,0
+"0000024360-5",3,3,2,3,1,0,0,"0000024360",5,"National Credit Union Administration",,,0
+"0000058641-3",3,3,3,3,0,0,0,"0000058641",3,"Federal Deposit Insurance Corporation",,,0
+"62-1859487-7",3,3,1,1,0,1,0,"62-1859487",7,"Department of Housing and Urban Development",,,0
+"0000018273-5",3,3,2,3,0,0,0,"0000018273",5,"National Credit Union Administration",,,0
+"0000024131-1",3,3,3,3,0,3,0,"0000024131",1,"Office of the Comptroller of the Currency",,,0
+"0001842065-9",3,3,3,3,0,2,0,"0001842065",9,"Consumer Financial Protection Bureau",,,0
+"0002785477-2",3,3,2,3,0,0,0,"0002785477",2,"Federal Reserve System",,,0
+"87-0788512-7",3,3,3,3,0,3,0,"87-0788512",7,"Department of Housing and Urban Development",,,0
+"0000003830-5",3,3,3,3,0,0,0,"0000003830",5,"National Credit Union Administration",,,0
+"1461700004-7",3,3,1,1,0,1,0,"1461700004",7,"Department of Housing and Urban Development",,,0
+"0000019307-5",3,3,2,2,0,1,0,"0000019307",5,"National Credit Union Administration",,,0
+"0000485559-9",3,3,3,3,0,0,0,"0000485559",9,"Consumer Financial Protection Bureau",,,0
+"0000068598-5",3,3,3,3,0,0,0,"0000068598",5,"National Credit Union Administration",,,0
+"0000007748-3",3,3,3,3,0,0,0,"0000007748",3,"Federal Deposit Insurance Corporation",,,0
+"0003395293-2",2,2,2,2,0,0,0,"0003395293",2,"Federal Reserve System",,,0
+"20-5239910-7",2,2,0,2,1,0,0,"20-5239910",7,"Department of Housing and Urban Development",,,0
+"41-2181683-3",2,0,0,0,0,0,0,"41-2181683",3,"Federal Deposit Insurance Corporation",,,0
+"0000057033-3",2,2,0,1,1,0,0,"0000057033",3,"Federal Deposit Insurance Corporation",,,0
+"0000059049-3",2,1,1,1,0,1,0,"0000059049",3,"Federal Deposit Insurance Corporation",,,0
+"0000057967-3",2,2,2,2,0,0,0,"0000057967",3,"Federal Deposit Insurance Corporation",,,0
+"0000210434-9",2,2,1,2,1,0,1,"0000210434",9,"Consumer Financial Protection Bureau",,,50
+"0000034969-3",2,2,0,2,1,0,0,"0000034969",3,"Federal Deposit Insurance Corporation",,,0
+"0000008680-5",2,2,0,1,1,0,0,"0000008680",5,"National Credit Union Administration",,,0
+"0000007461-3",2,2,1,2,1,0,0,"0000007461",3,"Federal Deposit Insurance Corporation",,,0
+"87-0675992-7",2,2,1,2,1,1,2,"87-0675992",7,"Department of Housing and Urban Development",,,100
+"0000008056-3",2,0,0,0,0,0,0,"0000008056",3,"Federal Deposit Insurance Corporation",,,0
+"77-0717225-7",2,2,2,2,0,2,0,"77-0717225",7,"Department of Housing and Urban Development",,,0
+"30-0583815-7",2,2,2,2,0,2,0,"30-0583815",7,"Department of Housing and Urban Development",,,0
+"0000016450-3",2,2,2,2,0,2,0,"0000016450",3,"Federal Deposit Insurance Corporation",,,0
+"94-3159818-7",2,2,2,2,0,2,0,"94-3159818",7,"Department of Housing and Urban Development",,,0
+"0000013876-3",2,2,2,2,0,0,0,"0000013876",3,"Federal Deposit Insurance Corporation",,,0
+"46-1728831-7",2,2,2,2,0,2,2,"46-1728831",7,"Department of Housing and Urban Development",,,100
+"0000068654-5",2,2,0,1,1,0,0,"0000068654",5,"National Credit Union Administration",,,0
+"27-0812934-7",2,2,2,2,0,2,0,"27-0812934",7,"Department of Housing and Urban Development",,,0
+"0000062750-5",2,2,0,2,2,0,0,"0000062750",5,"National Credit Union Administration",,,0
+"0000058652-3",2,2,2,2,0,0,0,"0000058652",3,"Federal Deposit Insurance Corporation",,,0
+"13-5581829-7",2,2,2,2,0,0,1,"13-5581829",7,"Department of Housing and Urban Development",,,50
+"0000000320-5",2,2,2,2,0,0,0,"0000000320",5,"National Credit Union Administration",,,0
+"0004728786-2",2,2,0,1,0,0,0,"0004728786",2,"Federal Reserve System",,,0
+"0000019416-3",2,2,1,2,1,0,0,"0000019416",3,"Federal Deposit Insurance Corporation",,,0
+"38-3616059-7",2,2,2,2,0,1,0,"38-3616059",7,"Department of Housing and Urban Development",,,0
+"0000007404-3",2,2,2,2,0,0,0,"0000007404",3,"Federal Deposit Insurance Corporation",,,0
+"54-2024584-2",2,2,0,0,0,0,0,"54-2024584",2,"Federal Reserve System",,,0
+"0003437166-2",2,2,2,2,0,2,0,"0003437166",2,"Federal Reserve System",,,0
+"0000000078-5",2,2,1,2,1,0,0,"0000000078",5,"National Credit Union Administration",,,0
+"0000060238-5",2,2,1,1,0,1,0,"0000060238",5,"National Credit Union Administration",,,0
+"0000006694-5",2,2,0,2,2,0,0,"0000006694",5,"National Credit Union Administration",,,0
+"0000718024-1",2,0,0,0,0,0,0,"0000718024",1,"Office of the Comptroller of the Currency",,,0
+"0000062005-5",2,2,2,2,0,0,0,"0000062005",5,"National Credit Union Administration",,,0
+"0000058257-3",2,2,1,2,1,0,1,"0000058257",3,"Federal Deposit Insurance Corporation",,,50
+"0000004365-3",2,2,1,2,0,0,0,"0000004365",3,"Federal Deposit Insurance Corporation",,,0
+"0000015995-3",2,1,1,1,0,0,0,"0000015995",3,"Federal Deposit Insurance Corporation",,,0
+"0000068383-5",2,2,0,1,1,0,0,"0000068383",5,"National Credit Union Administration",,,0
+"0000029995-3",2,2,2,2,0,0,0,"0000029995",3,"Federal Deposit Insurance Corporation",,,0
+"0000003962-5",2,2,2,2,0,2,0,"0000003962",5,"National Credit Union Administration",,,0
+"0000018716-5",2,2,1,1,0,0,0,"0000018716",5,"National Credit Union Administration",,,0
+"0000013790-1",2,2,1,2,1,1,0,"0000013790",1,"Office of the Comptroller of the Currency",,,0
+"0000064884-5",2,2,2,2,0,2,0,"0000064884",5,"National Credit Union Administration",,,0
+"46-4215283-3",2,2,1,1,0,1,0,"46-4215283",3,"Federal Deposit Insurance Corporation",,,0
+"0000003140-5",2,2,0,2,2,0,0,"0000003140",5,"National Credit Union Administration",,,0
+"0000708003-1",2,2,2,2,0,0,0,"0000708003",1,"Office of the Comptroller of the Currency",,,0
+"0000023038-1",2,2,1,2,0,1,0,"0000023038",1,"Office of the Comptroller of the Currency",,,0
+"46-3331326-7",2,2,0,1,0,0,0,"46-3331326",7,"Department of Housing and Urban Development",,,0
+"04-2802284-3",2,2,1,1,0,1,0,"04-2802284",3,"Federal Deposit Insurance Corporation",,,0
+"0000009888-3",2,2,1,1,0,0,1,"0000009888",3,"Federal Deposit Insurance Corporation",,,50
+"0000023623-3",2,2,0,1,1,0,0,"0000023623",3,"Federal Deposit Insurance Corporation",,,0
+"0000013242-5",1,1,1,1,0,0,0,"0000013242",5,"National Credit Union Administration",,,0
+"0000002658-5",1,1,1,1,0,0,0,"0000002658",5,"National Credit Union Administration",,,0
+"26-0423240-7",1,1,0,0,0,0,0,"26-0423240",7,"Department of Housing and Urban Development",,,0
+"0000009508-5",1,1,1,1,0,0,0,"0000009508",5,"National Credit Union Administration",,,0
+"0000008218-5",1,1,1,1,0,0,0,"0000008218",5,"National Credit Union Administration",,,0
+"0000015802-5",1,1,0,0,0,0,0,"0000015802",5,"National Credit Union Administration",,,0
+"0000026967-3",1,0,0,0,0,0,0,"0000026967",3,"Federal Deposit Insurance Corporation",,,0
+"0000782306-2",1,1,1,1,0,0,0,"0000782306",2,"Federal Reserve System",,,0
+"0000035095-3",1,1,1,1,0,0,1,"0000035095",3,"Federal Deposit Insurance Corporation",,,100
+"0000456045-2",1,1,1,1,0,1,0,"0000456045",2,"Federal Reserve System",,,0
+"0000068256-5",1,1,0,1,1,0,0,"0000068256",5,"National Credit Union Administration",,,0
+"0000000319-5",1,1,1,1,0,0,0,"0000000319",5,"National Credit Union Administration",,,0
+"0000006248-5",1,1,1,1,0,0,0,"0000006248",5,"National Credit Union Administration",,,0
+"0000001354-1",1,1,0,1,1,0,0,"0000001354",1,"Office of the Comptroller of the Currency",,,0
+"0000018190-3",1,1,0,1,0,0,0,"0000018190",3,"Federal Deposit Insurance Corporation",,,0
+"0000854454-2",1,1,0,1,0,0,0,"0000854454",2,"Federal Reserve System",,,0
+"0000016402-5",1,1,1,1,0,0,0,"0000016402",5,"National Credit Union Administration",,,0
+"0000853952-2",1,1,1,1,0,1,0,"0000853952",2,"Federal Reserve System",,,0
+"0000065788-5",1,1,0,1,1,0,0,"0000065788",5,"National Credit Union Administration",,,0
+"0000017943-3",1,1,0,0,0,0,0,"0000017943",3,"Federal Deposit Insurance Corporation",,,0
+"46-0429381-1",1,1,1,1,0,1,0,"46-0429381",1,"Office of the Comptroller of the Currency",,,0
+"0000717935-1",1,1,0,1,1,0,0,"0000717935",1,"Office of the Comptroller of the Currency",,,0
+"0000017484-3",1,1,0,1,1,0,0,"0000017484",3,"Federal Deposit Insurance Corporation",,,0
+"0000033539-3",1,1,1,1,0,0,0,"0000033539",3,"Federal Deposit Insurance Corporation",,,0
+"0000066538-5",1,1,0,1,0,0,0,"0000066538",5,"National Credit Union Administration",,,0
+"0000000233-5",1,1,1,1,0,1,0,"0000000233",5,"National Credit Union Administration",,,0
+"0000013392-5",1,1,0,0,0,0,0,"0000013392",5,"National Credit Union Administration",,,0
+"0000024369-1",1,1,1,1,0,1,0,"0000024369",1,"Office of the Comptroller of the Currency",,,0
+"0000014587-3",1,1,1,1,0,0,0,"0000014587",3,"Federal Deposit Insurance Corporation",,,0
+"0000214807-9",1,1,1,1,0,0,0,"0000214807",9,"Consumer Financial Protection Bureau",,,0
+"0000001733-5",1,1,1,1,0,0,0,"0000001733",5,"National Credit Union Administration",,,0
+"0000015614-3",1,1,1,1,0,0,1,"0000015614",3,"Federal Deposit Insurance Corporation",,,100
+"0003277241-2",1,1,1,1,0,0,0,"0003277241",2,"Federal Reserve System",,,0
+"0000012267-1",1,1,0,0,0,0,0,"0000012267",1,"Office of the Comptroller of the Currency",,,0
+"51-0654034-7",1,1,0,1,0,0,1,"51-0654034",7,"Department of Housing and Urban Development",,,100
+"0000011578-3",1,1,1,1,0,0,0,"0000011578",3,"Federal Deposit Insurance Corporation",,,0
+"0000013879-1",1,1,1,1,0,1,0,"0000013879",1,"Office of the Comptroller of the Currency",,,0
+"31-1690008-5",1,0,0,0,0,0,0,"31-1690008",5,"National Credit Union Administration",,,0
+"80-0803847-7",1,1,1,1,0,0,0,"80-0803847",7,"Department of Housing and Urban Development",,,0
+"0000057870-3",1,1,0,1,0,0,0,"0000057870",3,"Federal Deposit Insurance Corporation",,,0
+"0000016804-1",1,1,1,1,0,0,0,"0000016804",1,"Office of the Comptroller of the Currency",,,0
+"0000007714-3",1,1,1,1,0,0,0,"0000007714",3,"Federal Deposit Insurance Corporation",,,0
+"52-1845409-7",1,1,0,0,0,0,0,"52-1845409",7,"Department of Housing and Urban Development",,,0
+"0000011868-3",1,1,1,1,0,0,1,"0000011868",3,"Federal Deposit Insurance Corporation",,,100
+"0000009889-3",1,1,1,1,0,0,0,"0000009889",3,"Federal Deposit Insurance Corporation",,,0
+"0000025103-3",1,1,0,0,0,0,0,"0000025103",3,"Federal Deposit Insurance Corporation",,,0
+"0001015560-9",1,1,0,1,0,0,0,"0001015560",9,"Consumer Financial Protection Bureau",,,0
+"0000398350-2",1,1,1,1,0,0,0,"0000398350",2,"Federal Reserve System",,,0
+"0000060143-9",1,1,1,1,0,0,0,"0000060143",9,"Consumer Financial Protection Bureau",,,0
+"0000019608-3",1,1,1,1,0,1,0,"0000019608",3,"Federal Deposit Insurance Corporation",,,0
+"0000431172-2",1,1,0,1,1,0,0,"0000431172",2,"Federal Reserve System",,,0
+"0000777375-3",1,1,1,1,0,0,0,"0000777375",3,"Federal Deposit Insurance Corporation",,,0
+"0002895152-2",1,1,0,0,0,0,0,"0002895152",2,"Federal Reserve System",,,0
+"0000068297-5",1,1,1,1,0,1,0,"0000068297",5,"National Credit Union Administration",,,0
+"0003374412-2",1,1,1,1,0,1,0,"0003374412",2,"Federal Reserve System",,,0
+"0000035067-3",1,1,0,1,0,0,0,"0000035067",3,"Federal Deposit Insurance Corporation",,,0
+"0000080061-1",1,1,1,1,0,0,0,"0000080061",1,"Office of the Comptroller of the Currency",,,0
+"26-2916887-7",1,0,0,0,0,0,0,"26-2916887",7,"Department of Housing and Urban Development",,,0
+"0000003947-5",1,1,1,1,0,0,0,"0000003947",5,"National Credit Union Administration",,,0
+"0000000464-5",1,1,1,1,0,1,0,"0000000464",5,"National Credit Union Administration",,,0
+"0000018213-3",1,1,1,1,0,1,0,"0000018213",3,"Federal Deposit Insurance Corporation",,,0
+"0000596848-2",1,1,1,1,0,1,0,"0000596848",2,"Federal Reserve System",,,0
+"0000068505-5",1,1,0,1,1,0,0,"0000068505",5,"National Credit Union Administration",,,0
+"0000003130-5",1,1,1,1,0,1,0,"0000003130",5,"National Credit Union Administration",,,0
+"0000002311-1",1,1,1,1,0,1,0,"0000002311",1,"Office of the Comptroller of the Currency",,,0
+"0000019690-3",1,0,0,0,0,0,0,"0000019690",3,"Federal Deposit Insurance Corporation",,,0
+"0000064418-5",1,1,0,1,1,0,0,"0000064418",5,"National Credit Union Administration",,,0
+"0000646453-2",1,1,1,1,0,1,0,"0000646453",2,"Federal Reserve System",,,0
+"0002963547-2",1,1,1,1,0,0,0,"0002963547",2,"Federal Reserve System",,,0
+"0000058424-3",1,1,1,1,0,0,0,"0000058424",3,"Federal Deposit Insurance Corporation",,,0
+"20-1129884-5",1,1,1,1,0,0,0,"20-1129884",5,"National Credit Union Administration",,,0
+"0000001027-1",1,1,1,1,0,0,0,"0000001027",1,"Office of the Comptroller of the Currency",,,0
+"0000196800-2",1,1,1,1,0,0,0,"0000196800",2,"Federal Reserve System",,,0
+"0000013898-5",1,1,0,0,0,0,0,"0000013898",5,"National Credit Union Administration",,,0
+"76-0735903-7",1,1,0,1,1,0,0,"76-0735903",7,"Department of Housing and Urban Development",,,0
+"26-4193875-7",1,1,1,1,0,1,0,"26-4193875",7,"Department of Housing and Urban Development",,,0
+"0000005098-5",1,1,1,1,0,0,0,"0000005098",5,"National Credit Union Administration",,,0
+"0000701330-1",1,1,1,1,0,1,0,"0000701330",1,"Office of the Comptroller of the Currency",,,0
+"0000702889-1",1,1,1,1,0,1,0,"0000702889",1,"Office of the Comptroller of the Currency",,,0
+"0000002187-5",1,1,1,1,0,0,0,"0000002187",5,"National Credit Union Administration",,,0
+"0000718140-1",1,1,0,1,1,0,0,"0000718140",1,"Office of the Comptroller of the Currency",,,0
+"0000718043-1",1,0,0,0,0,0,0,"0000718043",1,"Office of the Comptroller of the Currency",,,0
+"0000019263-5",1,1,0,1,1,0,0,"0000019263",5,"National Credit Union Administration",,,0
+"95-3990375-7",1,1,0,1,1,0,0,"95-3990375",7,"Department of Housing and Urban Development",,,0
+"0000061792-5",1,1,1,1,0,0,0,"0000061792",5,"National Credit Union Administration",,,0
+"0000024694-5",1,1,0,1,1,0,0,"0000024694",5,"National Credit Union Administration",,,0
+"0000023279-5",1,1,1,1,0,0,1,"0000023279",5,"National Credit Union Administration",,,100
+"0000035497-3",1,1,0,1,0,0,0,"0000035497",3,"Federal Deposit Insurance Corporation",,,0
+"0000212465-9",1,1,1,1,0,0,0,"0000212465",9,"Consumer Financial Protection Bureau",,,0
+"0000020341-5",1,1,1,1,0,0,0,"0000020341",5,"National Credit Union Administration",,,0
+"0000057804-3",1,1,1,1,0,1,0,"0000057804",3,"Federal Deposit Insurance Corporation",,,0
+"0000107244-9",1,1,1,1,0,0,0,"0000107244",9,"Consumer Financial Protection Bureau",,,0
+"0000027237-3",1,1,1,1,0,1,0,"0000027237",3,"Federal Deposit Insurance Corporation",,,0
+"0000026467-3",1,1,1,1,0,1,0,"0000026467",3,"Federal Deposit Insurance Corporation",,,0
+"0000020078-1",1,1,0,0,0,0,0,"0000020078",1,"Office of the Comptroller of the Currency",,,0
+"0000058377-3",1,1,0,1,0,0,1,"0000058377",3,"Federal Deposit Insurance Corporation",,,100
+"0000001622-5",1,1,1,1,0,0,0,"0000001622",5,"National Credit Union Administration",,,0
+"65-0763054-7",1,1,1,1,0,1,0,"65-0763054",7,"Department of Housing and Urban Development",,,0
+"13-4127143-7",1,1,0,0,0,0,0,"13-4127143",7,"Department of Housing and Urban Development",,,0
+"0000004745-5",1,1,1,1,0,0,1,"0000004745",5,"National Credit Union Administration",,,100
+"95-4769926-7",1,1,1,1,0,0,0,"95-4769926",7,"Department of Housing and Urban Development",,,0
+"0000001074-5",1,1,1,1,0,0,0,"0000001074",5,"National Credit Union Administration",,,0
+"06-1297784-7",1,1,0,0,0,0,0,"06-1297784",7,"Department of Housing and Urban Development",,,0
+"0000702528-1",1,1,1,1,0,0,0,"0000702528",1,"Office of the Comptroller of the Currency",,,0
+"0000016892-1",1,1,0,1,1,0,0,"0000016892",1,"Office of the Comptroller of the Currency",,,0
+"0000065063-5",1,1,0,1,1,0,0,"0000065063",5,"National Credit Union Administration",,,0
+"0000012955-1",1,1,1,1,0,1,0,"0000012955",1,"Office of the Comptroller of the Currency",,,0
+"0000068375-5",1,1,1,1,0,0,0,"0000068375",5,"National Credit Union Administration",,,0
+"0000010677-3",1,1,0,1,0,0,0,"0000010677",3,"Federal Deposit Insurance Corporation",,,0
+"0000018765-5",1,1,1,1,0,0,0,"0000018765",5,"National Credit Union Administration",,,0
+"0000176101-2",1,1,1,1,0,0,0,"0000176101",2,"Federal Reserve System",,,0
+"0000701158-1",1,1,0,0,0,0,0,"0000701158",1,"Office of the Comptroller of the Currency",,,0
+"0000024034-5",1,1,1,1,0,1,0,"0000024034",5,"National Credit Union Administration",,,0
+"0000058640-3",1,1,1,1,0,0,0,"0000058640",3,"Federal Deposit Insurance Corporation",,,0
+"0000010933-5",1,1,1,1,0,0,0,"0000010933",5,"National Credit Union Administration",,,0
+"0000021686-5",1,1,1,1,0,0,0,"0000021686",5,"National Credit Union Administration",,,0
+"03-0527286-7",1,1,1,1,0,1,0,"03-0527286",7,"Department of Housing and Urban Development",,,0
+"0000004705-3",1,1,1,1,0,1,0,"0000004705",3,"Federal Deposit Insurance Corporation",,,0
+"0000004043-5",1,1,1,1,0,1,0,"0000004043",5,"National Credit Union Administration",,,0
+"0000004239-3",1,1,1,1,0,1,0,"0000004239",3,"Federal Deposit Insurance Corporation",,,0
+"0000057135-3",1,0,0,0,0,0,0,"0000057135",3,"Federal Deposit Insurance Corporation",,,0
+"0000015426-5",1,1,1,1,0,1,0,"0000015426",5,"National Credit Union Administration",,,0
+"0000001787-5",1,1,1,1,0,0,0,"0000001787",5,"National Credit Union Administration",,,0
+"31-1712553-7",1,1,0,1,1,0,0,"31-1712553",7,"Department of Housing and Urban Development",,,0
+"0000342410-2",1,1,1,1,0,0,0,"0000342410",2,"Federal Reserve System",,,0
+"0000030260-3",1,1,1,1,0,0,0,"0000030260",3,"Federal Deposit Insurance Corporation",,,0
+"0000005571-5",1,1,0,1,1,0,0,"0000005571",5,"National Credit Union Administration",,,0
+"0000029878-3",1,1,1,1,0,0,0,"0000029878",3,"Federal Deposit Insurance Corporation",,,0
+"0000000911-5",1,1,1,1,0,0,0,"0000000911",5,"National Credit Union Administration",,,0
+"0000030903-3",1,1,1,1,0,0,0,"0000030903",3,"Federal Deposit Insurance Corporation",,,0
+"0000018012-3",1,1,0,1,1,0,0,"0000018012",3,"Federal Deposit Insurance Corporation",,,0
+"0000022128-5",1,1,1,1,0,0,0,"0000022128",5,"National Credit Union Administration",,,0
+"0000013879-3",1,1,1,1,0,0,0,"0000013879",3,"Federal Deposit Insurance Corporation",,,0
+"0000068485-5",1,1,1,1,0,1,0,"0000068485",5,"National Credit Union Administration",,,0
+"0000090270-3",1,1,1,1,0,1,0,"0000090270",3,"Federal Deposit Insurance Corporation",,,0

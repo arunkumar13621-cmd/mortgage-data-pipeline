@@ -1,0 +1,21 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Check every rule file parses and every rule cites a known source
+        run: python -c "import yaml; e=yaml.safe_load(open('config/edits.yaml')); assert all(r['source'] in e['sources'] for r in e['row_rules'] + e['macro_rules'])"
+      - name: Test (33 tests on a 2,811-row real sample, including dbt build)
+        run: python -m pytest -v

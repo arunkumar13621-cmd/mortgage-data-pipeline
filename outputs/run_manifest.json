@@ -1,0 +1,287 @@
+{
+  "run_id": "run-20261211T011211Z-7272",
+  "pipeline": "mortgage-filing-pipeline",
+  "pipeline_version": "1.0.0",
+  "status": "succeeded",
+  "error": null,
+  "finished_at": "2026-12-11T01:12:18Z",
+  "config_sha256": {
+    "config/pipeline.yaml": "889d7ea794154c2ef52f920d82c12ee6c049dce0c73b9d7fe6a67c24c59400b3",
+    "config/schema.yaml": "3761898f895acc43839025997329bee48fbe4f0c57b71089e67aeb1dd4c66c1d",
+    "config/edits.yaml": "84fcb335c3200a35944d79ae99ff88680c76584737a2f18cc508358e460af02c",
+    "sql/gold.sql": "c3dae2a1284c42e8756f2869639d2aaa34a459f0ac883d77ade096e620e8b940"
+  },
+  "tasks": [
+    {
+      "task": "verify_source",
+      "status": "ok",
+      "seconds": 0.21
+    },
+    {
+      "task": "check_schema",
+      "status": "ok",
+      "seconds": 0.0
+    },
+    {
+      "task": "ingest_bronze",
+      "status": "ok",
+      "seconds": 0.05
+    },
+    {
+      "task": "load_bronze",
+      "status": "ok",
+      "seconds": 0.5
+    },
+    {
+      "task": "run_edits",
+      "status": "ok",
+      "seconds": 2.74
+    },
+    {
+      "task": "build_silver",
+      "status": "ok",
+      "seconds": 1.15
+    },
+    {
+      "task": "monitor_thresholds",
+      "status": "ok",
+      "seconds": 0.0
+    },
+    {
+      "task": "reconcile_silver",
+      "status": "ok",
+      "seconds": 0.09
+    },
+    {
+      "task": "build_gold",
+      "status": "ok",
+      "seconds": 0.63
+    },
+    {
+      "task": "reconcile_gold",
+      "status": "ok",
+      "seconds": 0.11
+    },
+    {
+      "task": "apply_governance",
+      "status": "ok",
+      "seconds": 0.49
+    },
+    {
+      "task": "run_analysis",
+      "status": "ok",
+      "seconds": 0.8
+    },
+    {
+      "task": "write_lineage",
+      "status": "ok",
+      "seconds": 0.0
+    }
+  ],
+  "source": {
+    "zip_path": "data/raw/hmda_2017_nj_all-records_labels.zip",
+    "zip_sha256": "d9b4167852345c4f8c85c9ef3057a73b6d6caab9ef47beb7199b7b78d4c9d9f2",
+    "csv_path": "data/raw/hmda_2017_nj_all-records_labels.csv",
+    "csv_sha256": "8fae1ea53bc4af1bc1db107584cab3ae77e80b24db347f3e6bd549e265cf01b5",
+    "csv_bytes": 278834016,
+    "checksum_verified": true
+  },
+  "schema_check": {
+    "expected_columns": 78,
+    "found_columns": 78,
+    "missing": [],
+    "extra": [],
+    "order_matches": true
+  },
+  "bronze": {
+    "skipped": true,
+    "reason": "same file already ingested (idempotent re-run)"
+  },
+  "edits": {
+    "rules_run": 102,
+    "macro_rules_run": 1,
+    "error_rows": 154,
+    "quality_flagged_rows": 19914,
+    "rules_with_failures": 11,
+    "macro_failures": 3,
+    "delta_versions": {
+      "rule_results": 1,
+      "row_failures": 1,
+      "macro_results": 1
+    }
+  },
+  "silver": {
+    "silver_rows": 349409,
+    "quarantine_rows": 154,
+    "pass_rows": 329561,
+    "flagged_rows": 19848,
+    "delta_versions": {
+      "silver": 1,
+      "quarantine": 1
+    }
+  },
+  "monitoring": {
+    "error_rate": 0.000441,
+    "quality_flag_rate": 0.056779,
+    "max_error_rate": 0.01,
+    "max_quality_flag_rate": 0.25,
+    "error_threshold_ok": true,
+    "quality_threshold_ok": true
+  },
+  "reconciliation": {
+    "checks": [
+      {
+        "check": "bronze rows = expected row count",
+        "expected": "349563",
+        "actual": "349563",
+        "passed": true,
+        "detail": "control total recorded for the source file"
+      },
+      {
+        "check": "bronze rows = silver rows + quarantined rows",
+        "expected": "349563",
+        "actual": "349563",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "rows by action taken preserved",
+        "expected": "{'1': 169196, '2': 9586, '3': 49214, '4': 48680, '5': 17940, '6': 54938, '7': 5, '8': 4}",
+        "actual": "{'1': 169196, '2': 9586, '3': 49214, '4': 48680, '5': 17940, '6': 54938, '7': 5, '8': 4}",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "total loan amount ($000s) preserved",
+        "expected": "104797050",
+        "actual": "104797050",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "lenders preserved",
+        "expected": "856",
+        "actual": "856",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "application_key unique in silver",
+        "expected": "True",
+        "actual": "True",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "gold fact rows = silver rows",
+        "expected": "349409",
+        "actual": "349409",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "market summary records = silver rows",
+        "expected": "349409",
+        "actual": "349409",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "lender summary records = silver rows",
+        "expected": "349409",
+        "actual": "349409",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "all_passed": true
+  },
+  "gold_counts": {
+    "fact_rows": 349409,
+    "market_summary_records": 349409,
+    "lender_summary_records": 349409,
+    "tables": {
+      "dim_code": 99,
+      "dim_lender": 855,
+      "dim_geography": 1993,
+      "fact_lar": 349409,
+      "mart_market_summary": 12,
+      "mart_lender_summary": 855,
+      "mart_county_summary": 21,
+      "mart_denial_by_group": 7,
+      "mart_dq_followup": 759
+    }
+  },
+  "gold": {
+    "delta_versions": {
+      "dim_code": 1,
+      "dim_lender": 1,
+      "dim_geography": 1,
+      "fact_lar": 1,
+      "mart_market_summary": 1,
+      "mart_lender_summary": 1,
+      "mart_county_summary": 1,
+      "mart_denial_by_group": 1,
+      "mart_dq_followup": 1
+    },
+    "warehouse": "lakehouse/warehouse.duckdb",
+    "fact_rows": 349409,
+    "market_summary_records": 349409,
+    "lender_summary_records": 349409,
+    "tables": {
+      "dim_code": 99,
+      "dim_lender": 855,
+      "dim_geography": 1993,
+      "fact_lar": 349409,
+      "mart_market_summary": 12,
+      "mart_lender_summary": 855,
+      "mart_county_summary": 21,
+      "mart_denial_by_group": 7,
+      "mart_dq_followup": 759
+    }
+  },
+  "governance": {
+    "silver_columns_by_classification": {
+      "public": 43,
+      "quasi_identifier": 2,
+      "sensitive_demographic": 11,
+      "confidential_financial": 3
+    },
+    "role_views": {
+      "market_analyst": 43,
+      "fair_lending_analyst": 59
+    },
+    "market_analyst_hidden": [
+      "applicant_ethnicity",
+      "applicant_income_000s",
+      "applicant_income_usd",
+      "applicant_race_1",
+      "applicant_race_2",
+      "applicant_race_3",
+      "applicant_race_4",
+      "applicant_race_5",
+      "applicant_sex",
+      "census_tract_number",
+      "co_applicant_ethnicity",
+      "co_applicant_race_1",
+      "co_applicant_sex",
+      "loan_to_income",
+      "race_ethnicity_group",
+      "tract_geoid"
+    ]
+  },
+  "analysis": {
+    "charts": [
+      "outputs/charts/1_row_outcomes.png",
+      "outputs/charts/2_checks_fired.png",
+      "outputs/charts/3_denial_gaps.png"
+    ],
+    "missing_income_first_lien_purchase_pct": 3.12,
+    "screen_n": 59719
+  },
+  "lineage": {
+    "events": 5,
+    "file": "docs/lineage_events.json",
+    "silver_columns_traced": 59
+  }
+}

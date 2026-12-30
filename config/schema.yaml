@@ -1,0 +1,120 @@
+# Expected layout of the filing (78 columns, in this order), taken from the
+# 2017 HMDA LAR record format and code sheet in docs/source/.
+#   type:            id | code | geo | int | decimal | text | year
+#   max_len:         maximum field length from the 2017 record format
+#   classification:  public | quasi_identifier | confidential_financial | sensitive_demographic
+#   code_set:        valid values, listed under code_sets below
+
+code_sets:
+  agency: {1: "OCC", 2: "Federal Reserve System", 3: "FDIC", 5: "NCUA", 7: "HUD", 9: "CFPB"}
+  loan_type: {1: "Conventional", 2: "FHA-insured", 3: "VA-guaranteed", 4: "FSA/RHS"}
+  property_type: {1: "One to four-family", 2: "Manufactured housing", 3: "Multifamily"}
+  loan_purpose: {1: "Home purchase", 2: "Home improvement", 3: "Refinancing"}
+  owner_occupancy: {1: "Owner-occupied as a principal dwelling", 2: "Not owner-occupied", 3: "Not applicable"}
+  preapproval: {1: "Preapproval was requested", 2: "Preapproval was not requested", 3: "Not applicable"}
+  action_taken: {1: "Loan originated", 2: "Application approved but not accepted", 3: "Application denied",
+                 4: "Application withdrawn by applicant", 5: "File closed for incompleteness",
+                 6: "Loan purchased by the institution", 7: "Preapproval request denied",
+                 8: "Preapproval request approved but not accepted"}
+  applicant_ethnicity: {1: "Hispanic or Latino", 2: "Not Hispanic or Latino", 3: "Information not provided", 4: "Not applicable"}
+  co_applicant_ethnicity: {1: "Hispanic or Latino", 2: "Not Hispanic or Latino", 3: "Information not provided", 4: "Not applicable", 5: "No co-applicant"}
+  applicant_race: {1: "American Indian or Alaska Native", 2: "Asian", 3: "Black or African American",
+                   4: "Native Hawaiian or Other Pacific Islander", 5: "White", 6: "Information not provided", 7: "Not applicable"}
+  co_applicant_race: {1: "American Indian or Alaska Native", 2: "Asian", 3: "Black or African American",
+                      4: "Native Hawaiian or Other Pacific Islander", 5: "White", 6: "Information not provided",
+                      7: "Not applicable", 8: "No co-applicant"}
+  race_additional: {1: "American Indian or Alaska Native", 2: "Asian", 3: "Black or African American",
+                    4: "Native Hawaiian or Other Pacific Islander", 5: "White"}
+  applicant_sex: {1: "Male", 2: "Female", 3: "Information not provided", 4: "Not applicable"}
+  co_applicant_sex: {1: "Male", 2: "Female", 3: "Information not provided", 4: "Not applicable", 5: "No co-applicant"}
+  purchaser_type: {0: "Not originated or not sold in the year", 1: "Fannie Mae", 2: "Ginnie Mae", 3: "Freddie Mac",
+                   4: "Farmer Mac", 5: "Private securitization", 6: "Commercial bank, savings bank or savings association",
+                   7: "Life insurance company, credit union, mortgage bank or finance company", 8: "Affiliate institution",
+                   9: "Other type of purchaser"}
+  denial_reason: {1: "Debt-to-income ratio", 2: "Employment history", 3: "Credit history", 4: "Collateral",
+                  5: "Insufficient cash", 6: "Unverifiable information", 7: "Credit application incomplete",
+                  8: "Mortgage insurance denied", 9: "Other"}
+  hoepa_status: {1: "HOEPA loan", 2: "Not a HOEPA loan"}
+  lien_status: {1: "Secured by a first lien", 2: "Secured by a subordinate lien", 3: "Not secured by a lien", 4: "Not applicable (purchased loan)"}
+  edit_status: {5: "Validity edit failure only", 6: "Quality edit failure only", 7: "Validity and quality edit failures"}
+  application_date_indicator: {0: "Application date on or after 2004-01-01", 1: "Application date before 2004-01-01", 2: "Not available"}
+
+columns:
+  - {name: as_of_year, type: year, max_len: 4, classification: public, required: true, description: "Activity year of the filing"}
+  - {name: respondent_id, type: id, max_len: 10, classification: public, required: true, description: "Lender (respondent) identifier"}
+  - {name: agency_name, type: text, classification: public, description: "Supervisory agency name"}
+  - {name: agency_abbr, type: text, classification: public, description: "Supervisory agency abbreviation"}
+  - {name: agency_code, type: code, max_len: 1, code_set: agency, classification: public, required: true, description: "Supervisory agency code"}
+  - {name: loan_type_name, type: text, classification: public, description: "Loan type label"}
+  - {name: loan_type, type: code, max_len: 1, code_set: loan_type, classification: public, required: true, description: "Loan type"}
+  - {name: property_type_name, type: text, classification: public, description: "Property type label"}
+  - {name: property_type, type: code, max_len: 1, code_set: property_type, classification: public, required: true, description: "Property type"}
+  - {name: loan_purpose_name, type: text, classification: public, description: "Loan purpose label"}
+  - {name: loan_purpose, type: code, max_len: 1, code_set: loan_purpose, classification: public, required: true, description: "Loan purpose"}
+  - {name: owner_occupancy_name, type: text, classification: public, description: "Owner-occupancy label"}
+  - {name: owner_occupancy, type: code, max_len: 1, code_set: owner_occupancy, classification: public, required: true, description: "Owner-occupancy"}
+  - {name: loan_amount_000s, type: int, max_len: 5, classification: public, description: "Loan amount in thousands of dollars"}
+  - {name: preapproval_name, type: text, classification: public, description: "Preapproval label"}
+  - {name: preapproval, type: code, max_len: 1, code_set: preapproval, classification: public, required: true, description: "Preapproval"}
+  - {name: action_taken_name, type: text, classification: public, description: "Action taken label"}
+  - {name: action_taken, type: code, max_len: 1, code_set: action_taken, classification: public, required: true, description: "Action taken on the application"}
+  - {name: msamd_name, type: text, classification: public, description: "Metropolitan area / division name"}
+  - {name: msamd, type: geo, max_len: 5, classification: public, description: "Metropolitan area / division code"}
+  - {name: state_name, type: text, classification: public, description: "State name"}
+  - {name: state_abbr, type: text, classification: public, description: "State abbreviation"}
+  - {name: state_code, type: geo, max_len: 2, classification: public, required: true, description: "Two-digit FIPS state code"}
+  - {name: county_name, type: text, classification: public, description: "County name"}
+  - {name: county_code, type: geo, max_len: 3, classification: public, description: "Three-digit FIPS county code"}
+  - {name: census_tract_number, type: geo, max_len: 7, classification: quasi_identifier, description: "Census tract number (NNNN.NN)"}
+  - {name: applicant_ethnicity_name, type: text, classification: sensitive_demographic, description: "Applicant ethnicity label"}
+  - {name: applicant_ethnicity, type: code, max_len: 1, code_set: applicant_ethnicity, classification: sensitive_demographic, required: true, description: "Applicant ethnicity"}
+  - {name: co_applicant_ethnicity_name, type: text, classification: sensitive_demographic, description: "Co-applicant ethnicity label"}
+  - {name: co_applicant_ethnicity, type: code, max_len: 1, code_set: co_applicant_ethnicity, classification: sensitive_demographic, required: true, description: "Co-applicant ethnicity"}
+  - {name: applicant_race_name_1, type: text, classification: sensitive_demographic, description: "Applicant race 1 label"}
+  - {name: applicant_race_1, type: code, max_len: 1, code_set: applicant_race, classification: sensitive_demographic, required: true, description: "Applicant race 1"}
+  - {name: applicant_race_name_2, type: text, classification: sensitive_demographic, description: "Applicant race 2 label"}
+  - {name: applicant_race_2, type: code, max_len: 1, code_set: race_additional, classification: sensitive_demographic, description: "Applicant race 2 (optional)"}
+  - {name: applicant_race_name_3, type: text, classification: sensitive_demographic, description: "Applicant race 3 label"}
+  - {name: applicant_race_3, type: code, max_len: 1, code_set: race_additional, classification: sensitive_demographic, description: "Applicant race 3 (optional)"}
+  - {name: applicant_race_name_4, type: text, classification: sensitive_demographic, description: "Applicant race 4 label"}
+  - {name: applicant_race_4, type: code, max_len: 1, code_set: race_additional, classification: sensitive_demographic, description: "Applicant race 4 (optional)"}
+  - {name: applicant_race_name_5, type: text, classification: sensitive_demographic, description: "Applicant race 5 label"}
+  - {name: applicant_race_5, type: code, max_len: 1, code_set: race_additional, classification: sensitive_demographic, description: "Applicant race 5 (optional)"}
+  - {name: co_applicant_race_name_1, type: text, classification: sensitive_demographic, description: "Co-applicant race 1 label"}
+  - {name: co_applicant_race_1, type: code, max_len: 1, code_set: co_applicant_race, classification: sensitive_demographic, required: true, description: "Co-applicant race 1"}
+  - {name: co_applicant_race_name_2, type: text, classification: sensitive_demographic, description: "Co-applicant race 2 label"}
+  - {name: co_applicant_race_2, type: code, max_len: 1, code_set: race_additional, classification: sensitive_demographic, description: "Co-applicant race 2 (optional)"}
+  - {name: co_applicant_race_name_3, type: text, classification: sensitive_demographic, description: "Co-applicant race 3 label"}
+  - {name: co_applicant_race_3, type: code, max_len: 1, code_set: race_additional, classification: sensitive_demographic, description: "Co-applicant race 3 (optional)"}
+  - {name: co_applicant_race_name_4, type: text, classification: sensitive_demographic, description: "Co-applicant race 4 label"}
+  - {name: co_applicant_race_4, type: code, max_len: 1, code_set: race_additional, classification: sensitive_demographic, description: "Co-applicant race 4 (optional)"}
+  - {name: co_applicant_race_name_5, type: text, classification: sensitive_demographic, description: "Co-applicant race 5 label"}
+  - {name: co_applicant_race_5, type: code, max_len: 1, code_set: race_additional, classification: sensitive_demographic, description: "Co-applicant race 5 (optional)"}
+  - {name: applicant_sex_name, type: text, classification: sensitive_demographic, description: "Applicant sex label"}
+  - {name: applicant_sex, type: code, max_len: 1, code_set: applicant_sex, classification: sensitive_demographic, required: true, description: "Applicant sex"}
+  - {name: co_applicant_sex_name, type: text, classification: sensitive_demographic, description: "Co-applicant sex label"}
+  - {name: co_applicant_sex, type: code, max_len: 1, code_set: co_applicant_sex, classification: sensitive_demographic, required: true, description: "Co-applicant sex"}
+  - {name: applicant_income_000s, type: int, max_len: 4, classification: confidential_financial, description: "Gross annual income relied on, in thousands of dollars"}
+  - {name: purchaser_type_name, type: text, classification: public, description: "Purchaser type label"}
+  - {name: purchaser_type, type: code, max_len: 1, code_set: purchaser_type, classification: public, required: true, description: "Type of purchaser"}
+  - {name: denial_reason_name_1, type: text, classification: public, description: "Denial reason 1 label"}
+  - {name: denial_reason_1, type: code, max_len: 1, code_set: denial_reason, classification: public, description: "Denial reason 1 (optional)"}
+  - {name: denial_reason_name_2, type: text, classification: public, description: "Denial reason 2 label"}
+  - {name: denial_reason_2, type: code, max_len: 1, code_set: denial_reason, classification: public, description: "Denial reason 2 (optional)"}
+  - {name: denial_reason_name_3, type: text, classification: public, description: "Denial reason 3 label"}
+  - {name: denial_reason_3, type: code, max_len: 1, code_set: denial_reason, classification: public, description: "Denial reason 3 (optional)"}
+  - {name: rate_spread, type: decimal, max_len: 5, classification: public, description: "Rate spread over the average prime offer rate (higher-priced loans only)"}
+  - {name: hoepa_status_name, type: text, classification: public, description: "HOEPA status label"}
+  - {name: hoepa_status, type: code, max_len: 1, code_set: hoepa_status, classification: public, required: true, description: "HOEPA status"}
+  - {name: lien_status_name, type: text, classification: public, description: "Lien status label"}
+  - {name: lien_status, type: code, max_len: 1, code_set: lien_status, classification: public, required: true, description: "Lien status"}
+  - {name: edit_status_name, type: text, classification: public, description: "Edit status label"}
+  - {name: edit_status, type: code, max_len: 1, code_set: edit_status, classification: public, description: "Edit status (blank = no edit failures)"}
+  - {name: sequence_number, type: id, max_len: 7, classification: public, description: "Sequence number (withheld in the public file)"}
+  - {name: population, type: int, max_len: 8, classification: public, description: "Tract population"}
+  - {name: minority_population, type: decimal, max_len: 6, classification: public, description: "Tract minority population, percent"}
+  - {name: hud_median_family_income, type: int, max_len: 8, classification: public, description: "FFIEC median family income for the area, dollars"}
+  - {name: tract_to_msamd_income, type: decimal, max_len: 6, classification: public, description: "Tract median family income as a percent of the area median"}
+  - {name: number_of_owner_occupied_units, type: int, max_len: 8, classification: public, description: "Owner-occupied units in the tract"}
+  - {name: number_of_1_to_4_family_units, type: int, max_len: 8, classification: public, description: "One-to-four family units in the tract"}
+  - {name: application_date_indicator, type: code, max_len: 1, code_set: application_date_indicator, classification: public, description: "Application date indicator (withheld in the public file)"}

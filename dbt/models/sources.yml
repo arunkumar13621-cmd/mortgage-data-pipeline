@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: lakehouse
+    description: Tables the Python pipeline publishes to the DuckDB warehouse.
+    schema: main
+    tables:
+      - name: silver_lar
+        description: Typed, validated HMDA 2017 records (rows that failed an error-level check are in quarantine, not here).
+        columns:
+          - name: application_key
+            data_tests: [unique, not_null]

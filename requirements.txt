@@ -1,0 +1,11 @@
+deltalake==1.7.0
+duckdb==2.0.1
+pyarrow==26.0.1
+pandas==3.0.5
+numpy==2.5.3
+statsmodels==0.15.0
+matplotlib==3.11.2
+PyYAML==6.0.3
+pytest==9.1.1
+dbt-core==1.12.8
+dbt-duckdb==1.11.1

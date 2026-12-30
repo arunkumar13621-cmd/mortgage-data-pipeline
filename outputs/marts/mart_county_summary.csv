@@ -1,0 +1,22 @@
+"county_fips","county_name","applications","originations","denial_rate_pct","median_originated_amount_000s","median_income_000s"
+"34003","Bergen County",27751,16359,20.08,344,132
+"34029","Ocean County",26220,15745,19.87,228,96
+"34025","Monmouth County",25370,15271,19.27,299,125
+"34023","Middlesex County",25040,14195,21.61,255,105
+"34013","Essex County",20403,10766,24.59,301,123
+"34027","Morris County",17478,10721,17.04,319,132
+"34005","Burlington County",17354,9869,22.77,186,92
+"34007","Camden County",17014,9334,25.74,155,81
+"34039","Union County",16375,9184,21.85,278,110
+"34017","Hudson County",16358,9182,21.32,336,130
+"34031","Passaic County",12783,7118,22.24,256,98
+"34015","Gloucester County",11550,6673,22.38,165,87
+"34035","Somerset County",11328,6844,18.5,290,126
+"34021","Mercer County",10313,5940,22.74,214,109
+"34001","Atlantic County",9539,5182,25.83,161,85.5
+"34009","Cape May County",7770,4993,18.54,258,151
+"34037","Sussex County",6691,3691,22.25,194,90
+"34019","Hunterdon County",4849,2946,19.21,287,126
+"34011","Cumberland County",3799,1893,32.41,133,64
+"34041","Warren County",3771,2087,24.48,188,87
+"34033","Salem County",2031,1066,28.42,138,78

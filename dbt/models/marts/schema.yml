@@ -1,0 +1,55 @@
+version: 2
+
+models:
+  - name: stg_applications
+    description: Validated applications from the silver layer, with the columns the marts need.
+    columns:
+      - name: application_key
+        data_tests: [unique, not_null]
+      - name: lender_key
+        data_tests: [not_null]
+      - name: action_taken
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [1, 2, 3, 4, 5, 6, 7, 8]
+      - name: loan_amount_usd
+        data_tests: [not_null]
+      - name: dq_status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['pass', 'flagged']
+
+  - name: dim_lender
+    columns:
+      - name: lender_key
+        data_tests: [unique, not_null]
+
+  - name: dim_geography
+    columns:
+      - name: tract_geoid
+        data_tests: [unique, not_null]
+
+  - name: fct_applications
+    columns:
+      - name: application_key
+        data_tests: [unique, not_null]
+      - name: lender_key
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_lender')
+                field: lender_key
+      - name: tract_geoid
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_geography')
+                field: tract_geoid
+
+  - name: mart_lender_summary
+    columns:
+      - name: lender_key
+        data_tests: [unique, not_null]

@@ -1,0 +1,760 @@
+"lender_key","agency_name","severity","rule_id","rows_affected"
+"0000001015-5","National Credit Union Administration","error","C01",154
+"75-2921540-7","Department of Housing and Urban Development","quality","W03",2914
+"27-4023565-7","Department of Housing and Urban Development","quality","W03",1333
+"22-3039688-7","Department of Housing and Urban Development","quality","W03",1331
+"0000497404-9","Consumer Financial Protection Bureau","quality","W03",1041
+"20-8745846-7","Department of Housing and Urban Development","quality","W03",954
+"0000852218-9","Consumer Financial Protection Bureau","quality","W03",544
+"0004186591-9","Consumer Financial Protection Bureau","quality","W03",540
+"80-0743699-7","Department of Housing and Urban Development","quality","W06",537
+"0000451965-9","Consumer Financial Protection Bureau","quality","W03",486
+"0000480228-9","Consumer Financial Protection Bureau","quality","W03",429
+"11-3412303-7","Department of Housing and Urban Development","quality","W03",352
+"7197000003-7","Department of Housing and Urban Development","quality","W03",340
+"37-1542226-7","Department of Housing and Urban Development","quality","W03",275
+"7516800003-7","Department of Housing and Urban Development","quality","W03",265
+"7568300002-7","Department of Housing and Urban Development","quality","W03",236
+"0000476810-9","Consumer Financial Protection Bureau","quality","W03",229
+"80-0743699-7","Department of Housing and Urban Development","quality","W03",216
+"26-4599244-7","Department of Housing and Urban Development","quality","W03",193
+"20-1193192-7","Department of Housing and Urban Development","quality","W03",181
+"6443809990-7","Department of Housing and Urban Development","quality","W03",177
+"7811300008-7","Department of Housing and Urban Development","quality","W03",171
+"0004186591-9","Consumer Financial Protection Bureau","quality","W08",150
+"20-0192872-7","Department of Housing and Urban Development","quality","W03",138
+"47-0912342-7","Department of Housing and Urban Development","quality","W03",136
+"11-3198028-7","Department of Housing and Urban Development","quality","W03",127
+"75-2921540-7","Department of Housing and Urban Development","quality","W04",122
+"20-8921389-7","Department of Housing and Urban Development","quality","W03",119
+"0000817824-9","Consumer Financial Protection Bureau","quality","W03",117
+"46-3435079-7","Department of Housing and Urban Development","quality","W03",109
+"41-1795868-7","Department of Housing and Urban Development","quality","W04",104
+"47-0912342-7","Department of Housing and Urban Development","quality","W04",97
+"0000619877-9","Consumer Financial Protection Bureau","quality","W03",94
+"20-1875448-7","Department of Housing and Urban Development","quality","W03",89
+"22-3039688-7","Department of Housing and Urban Development","quality","W08",83
+"0000451965-9","Consumer Financial Protection Bureau","quality","W04",82
+"0000501105-9","Consumer Financial Protection Bureau","quality","W03",82
+"13-6131491-7","Department of Housing and Urban Development","quality","W03",79
+"26-2261031-7","Department of Housing and Urban Development","quality","W03",73
+"27-4023565-7","Department of Housing and Urban Development","quality","W08",71
+"75-3170028-7","Department of Housing and Urban Development","quality","W03",70
+"77-0605392-7","Department of Housing and Urban Development","quality","W03",70
+"75-2921540-7","Department of Housing and Urban Development","quality","W08",69
+"26-0362771-7","Department of Housing and Urban Development","quality","W04",68
+"47-0912342-7","Department of Housing and Urban Development","quality","W08",65
+"47-0873092-7","Department of Housing and Urban Development","quality","W04",65
+"26-2053389-7","Department of Housing and Urban Development","quality","W03",64
+"22-3470404-7","Department of Housing and Urban Development","quality","W03",63
+"37-1542226-7","Department of Housing and Urban Development","quality","W04",62
+"27-2389039-7","Department of Housing and Urban Development","quality","W03",61
+"01-0726495-7","Department of Housing and Urban Development","quality","W03",60
+"26-2261031-7","Department of Housing and Urban Development","quality","W08",59
+"80-0743699-7","Department of Housing and Urban Development","quality","W08",59
+"22-3887207-7","Department of Housing and Urban Development","quality","W03",55
+"22-3554558-7","Department of Housing and Urban Development","quality","W03",55
+"20-2355296-7","Department of Housing and Urban Development","quality","W03",54
+"23-2769131-7","Department of Housing and Urban Development","quality","W03",53
+"0000852218-9","Consumer Financial Protection Bureau","quality","W04",52
+"0002735146-9","Consumer Financial Protection Bureau","quality","W03",52
+"22-3887207-7","Department of Housing and Urban Development","quality","W04",51
+"0000722777-9","Consumer Financial Protection Bureau","quality","W03",50
+"05-0402708-7","Department of Housing and Urban Development","quality","W03",49
+"7667200009-7","Department of Housing and Urban Development","quality","W05",48
+"38-2750395-7","Department of Housing and Urban Development","quality","W03",48
+"43-1965151-7","Department of Housing and Urban Development","quality","W03",46
+"0000497404-9","Consumer Financial Protection Bureau","quality","W04",44
+"52-2102740-7","Department of Housing and Urban Development","quality","W03",43
+"0000229801-9","Consumer Financial Protection Bureau","quality","W03",41
+"13-6131491-7","Department of Housing and Urban Development","quality","W08",39
+"11-3073502-7","Department of Housing and Urban Development","quality","W03",39
+"27-3027124-7","Department of Housing and Urban Development","quality","W04",39
+"41-1795868-7","Department of Housing and Urban Development","quality","W03",38
+"13-4362989-7","Department of Housing and Urban Development","quality","W03",38
+"54-1994393-7","Department of Housing and Urban Development","quality","W03",38
+"26-0362771-7","Department of Housing and Urban Development","quality","W03",37
+"0000701437-1","Office of the Comptroller of the Currency","quality","W03",36
+"57-1175755-7","Department of Housing and Urban Development","quality","W03",35
+"0000023049-1","Office of the Comptroller of the Currency","quality","W03",35
+"22-3603829-7","Department of Housing and Urban Development","quality","W04",35
+"0000915878-9","Consumer Financial Protection Bureau","quality","W03",35
+"0000236706-2","Federal Reserve System","quality","W03",34
+"37-1542226-7","Department of Housing and Urban Development","quality","W08",34
+"46-3435079-7","Department of Housing and Urban Development","quality","W06",33
+"0000146672-9","Consumer Financial Protection Bureau","quality","W03",33
+"38-2799035-7","Department of Housing and Urban Development","quality","W08",32
+"20-8803449-7","Department of Housing and Urban Development","quality","W03",31
+"0000035426-3","Federal Deposit Insurance Corporation","quality","W03",30
+"0000451965-9","Consumer Financial Protection Bureau","quality","W08",30
+"0000480228-9","Consumer Financial Protection Bureau","quality","W04",29
+"20-1832276-7","Department of Housing and Urban Development","quality","W04",29
+"13-3753941-7","Department of Housing and Urban Development","quality","W03",29
+"85-0260899-7","Department of Housing and Urban Development","quality","W03",28
+"95-4866828-7","Department of Housing and Urban Development","quality","W03",27
+"45-5510883-7","Department of Housing and Urban Development","quality","W03",27
+"0000595869-9","Consumer Financial Protection Bureau","quality","W03",27
+"35-2486440-7","Department of Housing and Urban Development","quality","W03",26
+"20-1792214-7","Department of Housing and Urban Development","quality","W03",26
+"22-3157857-7","Department of Housing and Urban Development","quality","W08",26
+"0000852320-9","Consumer Financial Protection Bureau","quality","W03",26
+"22-3887207-7","Department of Housing and Urban Development","quality","W08",26
+"27-2389039-7","Department of Housing and Urban Development","quality","W08",25
+"0000702454-1","Office of the Comptroller of the Currency","quality","W03",25
+"7811300008-7","Department of Housing and Urban Development","quality","W07",24
+"7851800005-7","Department of Housing and Urban Development","quality","W03",24
+"0000028788-3","Federal Deposit Insurance Corporation","quality","W03",24
+"0000028818-3","Federal Deposit Insurance Corporation","quality","W03",24
+"0000275509-2","Federal Reserve System","quality","W03",24
+"20-2471369-7","Department of Housing and Urban Development","quality","W03",23
+"26-2261031-7","Department of Housing and Urban Development","quality","W04",23
+"05-0402708-7","Department of Housing and Urban Development","quality","W04",23
+"0000413208-9","Consumer Financial Protection Bureau","quality","W03",23
+"27-3027124-7","Department of Housing and Urban Development","quality","W08",22
+"56-2237729-7","Department of Housing and Urban Development","quality","W06",22
+"0000028729-3","Federal Deposit Insurance Corporation","quality","W05",22
+"0000030052-3","Federal Deposit Insurance Corporation","quality","W03",22
+"26-4599244-7","Department of Housing and Urban Development","quality","W04",22
+"20-8745846-7","Department of Housing and Urban Development","quality","W08",22
+"11-3290207-7","Department of Housing and Urban Development","quality","W03",22
+"46-3676810-7","Department of Housing and Urban Development","quality","W08",21
+"80-0233937-7","Department of Housing and Urban Development","quality","W03",21
+"0000008663-3","Federal Deposit Insurance Corporation","quality","W04",21
+"54-1094297-7","Department of Housing and Urban Development","quality","W06",21
+"14-1841762-7","Department of Housing and Urban Development","quality","W03",21
+"76-0503625-7","Department of Housing and Urban Development","quality","W03",20
+"11-3217224-7","Department of Housing and Urban Development","quality","W03",20
+"52-2304304-7","Department of Housing and Urban Development","quality","W03",20
+"0000012010-3","Federal Deposit Insurance Corporation","quality","W03",19
+"0000027552-3","Federal Deposit Insurance Corporation","quality","W03",19
+"7505400005-7","Department of Housing and Urban Development","quality","W03",19
+"0000817824-9","Consumer Financial Protection Bureau","quality","W04",19
+"35-2486440-7","Department of Housing and Urban Development","quality","W08",19
+"27-4023565-7","Department of Housing and Urban Development","quality","W04",18
+"0000055130-3","Federal Deposit Insurance Corporation","quality","W03",18
+"13-6131491-7","Department of Housing and Urban Development","quality","W04",17
+"0002182786-9","Consumer Financial Protection Bureau","quality","W03",17
+"0000817824-9","Consumer Financial Protection Bureau","quality","W08",16
+"0000033503-3","Federal Deposit Insurance Corporation","quality","W04",16
+"0000028765-3","Federal Deposit Insurance Corporation","quality","W03",16
+"0003303298-9","Consumer Financial Protection Bureau","quality","W03",16
+"45-2969502-7","Department of Housing and Urban Development","quality","W03",15
+"68-0309242-7","Department of Housing and Urban Development","quality","W03",15
+"0000022221-3","Federal Deposit Insurance Corporation","quality","W03",15
+"22-3798625-9","Consumer Financial Protection Bureau","quality","W03",15
+"0870691650-7","Department of Housing and Urban Development","quality","W08",15
+"0000177957-2","Federal Reserve System","quality","W03",15
+"14-1841762-7","Department of Housing and Urban Development","quality","W06",15
+"0000480228-9","Consumer Financial Protection Bureau","quality","W08",15
+"1227300009-7","Department of Housing and Urban Development","quality","W03",14
+"0000057614-3","Federal Deposit Insurance Corporation","quality","W03",14
+"7811300008-7","Department of Housing and Urban Development","quality","W08",14
+"0000019953-3","Federal Deposit Insurance Corporation","quality","W08",14
+"52-2276553-7","Department of Housing and Urban Development","quality","W03",14
+"20-2053401-7","Department of Housing and Urban Development","quality","W03",14
+"22-3157857-7","Department of Housing and Urban Development","quality","W03",14
+"54-2070914-7","Department of Housing and Urban Development","quality","W03",14
+"47-0873092-7","Department of Housing and Urban Development","quality","W08",14
+"0000497404-9","Consumer Financial Protection Bureau","quality","W08",14
+"38-3365241-7","Department of Housing and Urban Development","quality","W04",14
+"20-1832276-7","Department of Housing and Urban Development","quality","W03",14
+"42-1739728-7","Department of Housing and Urban Development","quality","W08",14
+"38-2434249-7","Department of Housing and Urban Development","quality","W06",14
+"23-2769131-7","Department of Housing and Urban Development","quality","W08",14
+"0000030810-9","Consumer Financial Protection Bureau","quality","W08",13
+"80-0743699-7","Department of Housing and Urban Development","quality","W04",13
+"0000027614-3","Federal Deposit Insurance Corporation","quality","W03",13
+"22-3554558-7","Department of Housing and Urban Development","quality","W04",13
+"41-1795868-7","Department of Housing and Urban Development","quality","W08",13
+"0000024920-3","Federal Deposit Insurance Corporation","quality","W03",13
+"20-3702275-7","Department of Housing and Urban Development","quality","W03",13
+"43-1965151-7","Department of Housing and Urban Development","quality","W08",12
+"0000028191-3","Federal Deposit Insurance Corporation","quality","W03",12
+"7516800003-7","Department of Housing and Urban Development","quality","W08",12
+"20-8083209-7","Department of Housing and Urban Development","quality","W03",12
+"0000013303-3","Federal Deposit Insurance Corporation","quality","W03",12
+"38-2750395-7","Department of Housing and Urban Development","quality","W08",12
+"22-3747694-7","Department of Housing and Urban Development","quality","W03",12
+"0000022592-5","National Credit Union Administration","quality","W03",12
+"26-0595342-7","Department of Housing and Urban Development","quality","W08",12
+"0000030401-3","Federal Deposit Insurance Corporation","quality","W08",12
+"0000000857-5","National Credit Union Administration","quality","W03",11
+"44-0607186-7","Department of Housing and Urban Development","quality","W03",11
+"20-8083209-7","Department of Housing and Urban Development","quality","W08",11
+"0000030072-3","Federal Deposit Insurance Corporation","quality","W03",11
+"0000476810-9","Consumer Financial Protection Bureau","quality","W04",11
+"46-2749358-7","Department of Housing and Urban Development","quality","W03",11
+"20-1792214-7","Department of Housing and Urban Development","quality","W04",10
+"0002735146-9","Consumer Financial Protection Bureau","quality","W08",10
+"0000058054-3","Federal Deposit Insurance Corporation","quality","W08",10
+"22-3626426-7","Department of Housing and Urban Development","quality","W03",10
+"56-2237729-7","Department of Housing and Urban Development","quality","W03",10
+"68-0151632-7","Department of Housing and Urban Development","quality","W03",10
+"05-0402708-7","Department of Housing and Urban Development","quality","W08",10
+"1768800000-7","Department of Housing and Urban Development","quality","W08",10
+"0000675332-9","Consumer Financial Protection Bureau","quality","W08",10
+"45-4595995-7","Department of Housing and Urban Development","quality","W08",10
+"0000023922-1","Office of the Comptroller of the Currency","quality","W03",10
+"7053700008-7","Department of Housing and Urban Development","quality","W08",10
+"04-3212636-7","Department of Housing and Urban Development","quality","W03",10
+"0000504713-9","Consumer Financial Protection Bureau","quality","W03",10
+"20-1792214-7","Department of Housing and Urban Development","quality","Q039",9
+"0000476810-9","Consumer Financial Protection Bureau","quality","W08",9
+"86-0860478-7","Department of Housing and Urban Development","quality","W03",9
+"06-1484285-7","Department of Housing and Urban Development","quality","W03",9
+"0000014240-1","Office of the Comptroller of the Currency","quality","W03",9
+"0000015697-3","Federal Deposit Insurance Corporation","quality","W03",9
+"1768800000-7","Department of Housing and Urban Development","quality","W03",9
+"22-2745048-7","Department of Housing and Urban Development","quality","W08",9
+"36-4327855-7","Department of Housing and Urban Development","quality","W04",9
+"80-0743699-7","Department of Housing and Urban Development","quality","W05",9
+"0000003951-5","National Credit Union Administration","quality","W05",8
+"42-1739728-7","Department of Housing and Urban Development","quality","W04",8
+"0000030470-3","Federal Deposit Insurance Corporation","quality","W03",8
+"47-1853960-7","Department of Housing and Urban Development","quality","W04",8
+"22-3747694-7","Department of Housing and Urban Development","quality","W08",8
+"20-5238443-7","Department of Housing and Urban Development","quality","W03",8
+"0000035456-3","Federal Deposit Insurance Corporation","quality","W08",8
+"20-1193192-7","Department of Housing and Urban Development","quality","W08",8
+"26-0021318-7","Department of Housing and Urban Development","quality","W04",8
+"46-0530020-7","Department of Housing and Urban Development","quality","W04",8
+"95-4866828-7","Department of Housing and Urban Development","quality","W08",8
+"0000701997-1","Office of the Comptroller of the Currency","quality","W08",8
+"3027509990-7","Department of Housing and Urban Development","quality","W04",8
+"0000030039-3","Federal Deposit Insurance Corporation","quality","W03",8
+"33-0750812-7","Department of Housing and Urban Development","quality","W03",8
+"27-1190043-3","Federal Deposit Insurance Corporation","quality","W03",8
+"0000033188-3","Federal Deposit Insurance Corporation","quality","W03",8
+"59-1515932-7","Department of Housing and Urban Development","quality","W08",8
+"46-4200240-7","Department of Housing and Urban Development","quality","W03",8
+"0000021122-3","Federal Deposit Insurance Corporation","quality","W03",8
+"54-2070914-7","Department of Housing and Urban Development","quality","W04",7
+"0000030704-3","Federal Deposit Insurance Corporation","quality","W03",7
+"23-2769131-7","Department of Housing and Urban Development","quality","W04",7
+"26-1589507-7","Department of Housing and Urban Development","quality","W03",7
+"1164400002-7","Department of Housing and Urban Development","quality","W03",7
+"38-2799035-7","Department of Housing and Urban Development","quality","W03",7
+"0000619877-9","Consumer Financial Protection Bureau","quality","W04",7
+"0002735146-9","Consumer Financial Protection Bureau","quality","W04",7
+"0000354310-2","Federal Reserve System","quality","W03",7
+"0000656733-9","Consumer Financial Protection Bureau","quality","W03",7
+"7983500003-7","Department of Housing and Urban Development","quality","W03",7
+"0000019953-3","Federal Deposit Insurance Corporation","quality","W03",7
+"43-1965151-7","Department of Housing and Urban Development","quality","W04",7
+"0000112837-9","Consumer Financial Protection Bureau","quality","W04",7
+"0000229801-9","Consumer Financial Protection Bureau","quality","W04",6
+"7053700008-7","Department of Housing and Urban Development","quality","W03",6
+"22-3039688-7","Department of Housing and Urban Development","quality","W04",6
+"0002771694-2","Federal Reserve System","quality","W03",6
+"23-2470039-7","Department of Housing and Urban Development","quality","W08",6
+"46-5671661-7","Department of Housing and Urban Development","quality","W03",6
+"59-1515932-7","Department of Housing and Urban Development","quality","W06",6
+"0000003951-5","National Credit Union Administration","quality","W08",6
+"26-0021318-7","Department of Housing and Urban Development","quality","W08",6
+"0000002551-5","National Credit Union Administration","quality","W08",6
+"0000852218-9","Consumer Financial Protection Bureau","quality","W08",6
+"0000617677-9","Consumer Financial Protection Bureau","quality","W08",6
+"06-1728628-7","Department of Housing and Urban Development","quality","W06",6
+"22-3665409-7","Department of Housing and Urban Development","quality","W03",6
+"0000034888-3","Federal Deposit Insurance Corporation","quality","W08",6
+"0004114567-9","Consumer Financial Protection Bureau","quality","W03",6
+"7851800005-7","Department of Housing and Urban Development","quality","W08",6
+"86-0860478-7","Department of Housing and Urban Development","quality","W08",6
+"13-3753941-7","Department of Housing and Urban Development","quality","W04",6
+"22-2812732-7","Department of Housing and Urban Development","quality","Q039",6
+"54-2070914-7","Department of Housing and Urban Development","quality","W08",6
+"20-1792214-7","Department of Housing and Urban Development","quality","W08",6
+"7927200007-7","Department of Housing and Urban Development","quality","W03",5
+"68-0309242-7","Department of Housing and Urban Development","quality","W04",5
+"0000012010-3","Federal Deposit Insurance Corporation","quality","W04",5
+"0000703927-1","Office of the Comptroller of the Currency","quality","W08",5
+"42-1739728-7","Department of Housing and Urban Development","quality","W03",5
+"20-8921389-7","Department of Housing and Urban Development","quality","W04",5
+"0000675332-9","Consumer Financial Protection Bureau","quality","W03",5
+"0000000857-5","National Credit Union Administration","quality","W04",5
+"0000035570-9","Consumer Financial Protection Bureau","quality","W03",5
+"22-3470404-7","Department of Housing and Urban Development","quality","W06",5
+"7272800006-7","Department of Housing and Urban Development","quality","W03",5
+"11-3468642-7","Department of Housing and Urban Development","quality","W03",5
+"0000033503-3","Federal Deposit Insurance Corporation","quality","W08",5
+"27-2389039-7","Department of Housing and Urban Development","quality","W04",5
+"0000007875-5","National Credit Union Administration","quality","W08",5
+"0000035570-9","Consumer Financial Protection Bureau","quality","W04",5
+"26-1193089-7","Department of Housing and Urban Development","quality","W03",5
+"0000027552-3","Federal Deposit Insurance Corporation","quality","W08",5
+"01-0726495-7","Department of Housing and Urban Development","quality","W04",5
+"0002489805-9","Consumer Financial Protection Bureau","quality","W04",4
+"0000022592-5","National Credit Union Administration","quality","W08",4
+"11-2637419-7","Department of Housing and Urban Development","quality","W03",4
+"56-2237729-7","Department of Housing and Urban Development","quality","W04",4
+"02-0594137-7","Department of Housing and Urban Development","quality","W08",4
+"20-1255434-7","Department of Housing and Urban Development","quality","W04",4
+"0000034058-3","Federal Deposit Insurance Corporation","quality","W08",4
+"73-1577221-7","Department of Housing and Urban Development","quality","W08",4
+"0000125471-9","Consumer Financial Protection Bureau","quality","W08",4
+"0000057777-3","Federal Deposit Insurance Corporation","quality","W03",4
+"0000035426-3","Federal Deposit Insurance Corporation","quality","W08",4
+"20-5238443-7","Department of Housing and Urban Development","quality","W04",4
+"0000007875-5","National Credit Union Administration","quality","W03",4
+"0000701437-1","Office of the Comptroller of the Currency","quality","W08",4
+"22-3626334-7","Department of Housing and Urban Development","quality","W03",4
+"0000112837-9","Consumer Financial Protection Bureau","quality","W08",4
+"33-0750812-7","Department of Housing and Urban Development","quality","W05",4
+"3027509990-7","Department of Housing and Urban Development","quality","W08",4
+"22-3626426-7","Department of Housing and Urban Development","quality","W04",4
+"0000028866-3","Federal Deposit Insurance Corporation","quality","W03",4
+"27-2056826-7","Department of Housing and Urban Development","quality","W08",4
+"0000035570-9","Consumer Financial Protection Bureau","quality","W08",4
+"26-2053389-7","Department of Housing and Urban Development","quality","Q039",4
+"3028209994-7","Department of Housing and Urban Development","quality","W04",4
+"06-1484285-7","Department of Housing and Urban Development","quality","W06",4
+"6443809990-7","Department of Housing and Urban Development","quality","W04",4
+"0000023216-1","Office of the Comptroller of the Currency","quality","W08",4
+"26-4599244-7","Department of Housing and Urban Development","quality","W08",4
+"0000057919-3","Federal Deposit Insurance Corporation","quality","W08",4
+"7851800005-7","Department of Housing and Urban Development","quality","W06",4
+"95-4623407-7","Department of Housing and Urban Development","quality","W08",4
+"3418909997-7","Department of Housing and Urban Development","quality","W03",4
+"20-1832276-7","Department of Housing and Urban Development","quality","W05",4
+"33-0975529-7","Department of Housing and Urban Development","quality","W03",4
+"0000501105-9","Consumer Financial Protection Bureau","quality","W08",4
+"2149009991-7","Department of Housing and Urban Development","quality","W08",4
+"7275700004-7","Department of Housing and Urban Development","quality","W08",4
+"68-0151632-7","Department of Housing and Urban Development","quality","W08",4
+"0000504713-9","Consumer Financial Protection Bureau","quality","W04",4
+"20-8921389-7","Department of Housing and Urban Development","quality","W08",4
+"22-3554558-7","Department of Housing and Urban Development","quality","W08",4
+"76-0503625-7","Department of Housing and Urban Development","quality","W08",4
+"22-3537421-7","Department of Housing and Urban Development","quality","W08",4
+"47-5349678-7","Department of Housing and Urban Development","quality","W03",4
+"7568300002-7","Department of Housing and Urban Development","quality","W08",4
+"0002712969-9","Consumer Financial Protection Bureau","quality","W08",4
+"0000019953-3","Federal Deposit Insurance Corporation","quality","W04",4
+"0000617677-9","Consumer Financial Protection Bureau","quality","W03",4
+"0000030052-3","Federal Deposit Insurance Corporation","quality","W08",4
+"0000027614-3","Federal Deposit Insurance Corporation","quality","W08",4
+"0000030810-9","Consumer Financial Protection Bureau","quality","W04",4
+"56-2237729-7","Department of Housing and Urban Development","quality","W08",4
+"0000008663-3","Federal Deposit Insurance Corporation","quality","W08",4
+"0000722777-9","Consumer Financial Protection Bureau","quality","W04",4
+"22-3798625-9","Consumer Financial Protection Bureau","quality","W08",4
+"0000656733-9","Consumer Financial Protection Bureau","quality","W04",4
+"20-8803449-7","Department of Housing and Urban Development","quality","W08",4
+"0000717528-1","Office of the Comptroller of the Currency","quality","W03",4
+"0000028866-3","Federal Deposit Insurance Corporation","quality","W08",4
+"23-2470039-7","Department of Housing and Urban Development","quality","W03",4
+"0000030022-3","Federal Deposit Insurance Corporation","quality","W03",4
+"14-1667104-7","Department of Housing and Urban Development","quality","W04",4
+"0000311845-9","Consumer Financial Protection Bureau","quality","W04",3
+"46-4200240-7","Department of Housing and Urban Development","quality","W05",3
+"95-4866828-7","Department of Housing and Urban Development","quality","W04",3
+"26-0595342-7","Department of Housing and Urban Development","quality","W03",3
+"0870691650-7","Department of Housing and Urban Development","quality","W04",3
+"0000802866-9","Consumer Financial Protection Bureau","quality","W03",3
+"20-0193314-3","Federal Deposit Insurance Corporation","quality","W03",3
+"54-0259290-9","Consumer Financial Protection Bureau","quality","W03",3
+"0000000151-5","National Credit Union Administration","quality","W08",3
+"7056000000-7","Department of Housing and Urban Development","quality","W04",3
+"81-2566626-7","Department of Housing and Urban Development","quality","W08",3
+"0000020214-1","Office of the Comptroller of the Currency","quality","W03",3
+"0000030470-3","Federal Deposit Insurance Corporation","quality","W04",3
+"22-3626426-7","Department of Housing and Urban Development","quality","W06",3
+"0000060275-5","National Credit Union Administration","quality","W04",3
+"20-8279218-7","Department of Housing and Urban Development","quality","W03",3
+"33-0941669-7","Department of Housing and Urban Development","quality","W04",3
+"0000033503-3","Federal Deposit Insurance Corporation","quality","W03",3
+"0000025080-1","Office of the Comptroller of the Currency","quality","W03",3
+"0000005588-5","National Credit Union Administration","quality","W03",3
+"27-4541183-7","Department of Housing and Urban Development","quality","W03",3
+"26-2053389-7","Department of Housing and Urban Development","quality","W06",3
+"27-4541183-7","Department of Housing and Urban Development","quality","W04",3
+"33-0962918-7","Department of Housing and Urban Development","quality","W03",3
+"0000058712-3","Federal Deposit Insurance Corporation","quality","W03",3
+"59-1515932-7","Department of Housing and Urban Development","quality","W03",3
+"0002888798-2","Federal Reserve System","quality","W03",3
+"0000694904-9","Consumer Financial Protection Bureau","quality","W03",3
+"0000058054-3","Federal Deposit Insurance Corporation","quality","W03",3
+"42-1554181-7","Department of Housing and Urban Development","quality","W04",3
+"22-3753355-7","Department of Housing and Urban Development","quality","W03",3
+"22-3747694-7","Department of Housing and Urban Development","quality","Q039",3
+"38-2750395-7","Department of Housing and Urban Development","quality","W04",3
+"36-4115595-7","Department of Housing and Urban Development","quality","W08",3
+"0000177957-2","Federal Reserve System","quality","W04",3
+"0000701437-1","Office of the Comptroller of the Currency","quality","W04",3
+"0000026390-3","Federal Deposit Insurance Corporation","quality","W03",3
+"0000000150-5","National Credit Union Administration","quality","W02",3
+"0003303298-9","Consumer Financial Protection Bureau","quality","W04",3
+"0004004574-9","Consumer Financial Protection Bureau","quality","W01",3
+"3027509990-7","Department of Housing and Urban Development","quality","W03",3
+"27-3049738-7","Department of Housing and Urban Development","quality","W03",3
+"0000703927-1","Office of the Comptroller of the Currency","quality","W03",3
+"0000030076-3","Federal Deposit Insurance Corporation","quality","W04",3
+"11-3019327-7","Department of Housing and Urban Development","quality","W03",3
+"1768800000-7","Department of Housing and Urban Development","quality","W04",3
+"0000030428-3","Federal Deposit Insurance Corporation","quality","W03",3
+"0000617677-9","Consumer Financial Protection Bureau","quality","W04",3
+"0000035456-3","Federal Deposit Insurance Corporation","quality","W03",3
+"73-1577221-7","Department of Housing and Urban Development","quality","W03",3
+"0000702454-1","Office of the Comptroller of the Currency","quality","W08",2
+"0000028963-3","Federal Deposit Insurance Corporation","quality","W08",2
+"11-3198028-7","Department of Housing and Urban Development","quality","W04",2
+"0002771694-2","Federal Reserve System","quality","W06",2
+"26-4803398-7","Department of Housing and Urban Development","quality","W08",2
+"0000024224-1","Office of the Comptroller of the Currency","quality","W03",2
+"14-1667104-7","Department of Housing and Urban Development","quality","W08",2
+"04-3212636-7","Department of Housing and Urban Development","quality","W08",2
+"75-3170028-7","Department of Housing and Urban Development","quality","W08",2
+"0000915878-9","Consumer Financial Protection Bureau","quality","W08",2
+"83-0368862-7","Department of Housing and Urban Development","quality","W04",2
+"22-3665409-7","Department of Housing and Urban Development","quality","W08",2
+"42-1554181-7","Department of Housing and Urban Development","quality","W08",2
+"06-1484285-7","Department of Housing and Urban Development","quality","W04",2
+"36-4115595-7","Department of Housing and Urban Development","quality","W03",2
+"0000014740-1","Office of the Comptroller of the Currency","quality","W08",2
+"20-1875448-7","Department of Housing and Urban Development","quality","W04",2
+"45-4595995-7","Department of Housing and Urban Development","quality","W03",2
+"0003212149-9","Consumer Financial Protection Bureau","quality","W08",2
+"52-2091594-7","Department of Housing and Urban Development","quality","W08",2
+"7056000000-7","Department of Housing and Urban Development","quality","W03",2
+"37-1572886-7","Department of Housing and Urban Development","quality","W08",2
+"0000023521-5","National Credit Union Administration","quality","W03",2
+"0000068187-5","National Credit Union Administration","quality","W03",2
+"0000311845-9","Consumer Financial Protection Bureau","quality","W03",2
+"20-8006279-7","Department of Housing and Urban Development","quality","W08",2
+"27-3627801-7","Department of Housing and Urban Development","quality","W08",2
+"38-2434249-7","Department of Housing and Urban Development","quality","W05",2
+"0000012969-3","Federal Deposit Insurance Corporation","quality","W04",2
+"95-4762204-7","Department of Housing and Urban Development","quality","W08",2
+"20-5216358-7","Department of Housing and Urban Development","quality","W04",2
+"0870691650-7","Department of Housing and Urban Development","quality","W03",2
+"62-1532940-7","Department of Housing and Urban Development","quality","W03",2
+"0000017429-5","National Credit Union Administration","quality","W08",2
+"75-2838184-7","Department of Housing and Urban Development","quality","W08",2
+"20-0142846-7","Department of Housing and Urban Development","quality","W04",2
+"0003303298-9","Consumer Financial Protection Bureau","quality","W08",2
+"0000029875-3","Federal Deposit Insurance Corporation","quality","W03",2
+"20-8544905-7","Department of Housing and Urban Development","quality","W04",2
+"0000000082-5","National Credit Union Administration","quality","W08",2
+"7275700004-7","Department of Housing and Urban Development","quality","W03",2
+"0000035570-9","Consumer Financial Protection Bureau","quality","W05",2
+"11-3290207-7","Department of Housing and Urban Development","quality","W05",2
+"0000705489-1","Office of the Comptroller of the Currency","quality","W08",2
+"7811300008-7","Department of Housing and Urban Development","quality","W05",2
+"95-4196389-7","Department of Housing and Urban Development","quality","W06",2
+"65-1078899-7","Department of Housing and Urban Development","quality","W04",2
+"0000029941-3","Federal Deposit Insurance Corporation","quality","W08",2
+"0000275509-2","Federal Reserve System","quality","W08",2
+"0000177957-2","Federal Reserve System","quality","W08",2
+"0000595869-9","Consumer Financial Protection Bureau","quality","W04",2
+"0000027614-3","Federal Deposit Insurance Corporation","quality","W04",2
+"0000028222-3","Federal Deposit Insurance Corporation","quality","W03",2
+"0000014240-1","Office of the Comptroller of the Currency","quality","W04",2
+"36-4327855-7","Department of Housing and Urban Development","quality","W08",2
+"22-3747694-7","Department of Housing and Urban Development","quality","W05",2
+"46-3528270-7","Department of Housing and Urban Development","quality","W08",2
+"7230000003-7","Department of Housing and Urban Development","quality","W08",2
+"0000146672-9","Consumer Financial Protection Bureau","quality","W08",2
+"0000354310-2","Federal Reserve System","quality","W08",2
+"1222400008-7","Department of Housing and Urban Development","quality","W03",2
+"0000030076-3","Federal Deposit Insurance Corporation","quality","W08",2
+"46-2738255-7","Department of Housing and Urban Development","quality","W04",2
+"0000012017-3","Federal Deposit Insurance Corporation","quality","W08",2
+"0000023850-1","Office of the Comptroller of the Currency","quality","W03",2
+"0000057776-3","Federal Deposit Insurance Corporation","quality","W08",2
+"0000030367-3","Federal Deposit Insurance Corporation","quality","W08",2
+"45-3508295-7","Department of Housing and Urban Development","quality","W01",2
+"87-0675992-7","Department of Housing and Urban Development","quality","W03",2
+"0000005216-3","Federal Deposit Insurance Corporation","quality","W08",2
+"7162800002-7","Department of Housing and Urban Development","quality","W06",2
+"0000021122-3","Federal Deposit Insurance Corporation","quality","W08",2
+"22-3157857-7","Department of Housing and Urban Development","quality","W04",2
+"0000029875-3","Federal Deposit Insurance Corporation","quality","W04",2
+"14-1841762-7","Department of Housing and Urban Development","quality","W08",2
+"0000028708-3","Federal Deposit Insurance Corporation","quality","W05",2
+"0000656733-9","Consumer Financial Protection Bureau","quality","W08",2
+"0000694904-9","Consumer Financial Protection Bureau","quality","W08",2
+"0000718063-1","Office of the Comptroller of the Currency","quality","W08",2
+"0000005754-5","National Credit Union Administration","quality","W08",2
+"7197000003-7","Department of Housing and Urban Development","quality","W08",2
+"75-2921540-7","Department of Housing and Urban Development","quality","W02",2
+"46-2738255-7","Department of Housing and Urban Development","quality","W05",2
+"0000012969-3","Federal Deposit Insurance Corporation","quality","W08",2
+"0000068187-5","National Credit Union Administration","quality","W08",2
+"46-1046733-7","Department of Housing and Urban Development","quality","W03",2
+"0000012017-3","Federal Deposit Insurance Corporation","quality","W03",2
+"20-3708208-7","Department of Housing and Urban Development","quality","W03",2
+"0000017429-5","National Credit Union Administration","quality","W03",2
+"23-2470039-7","Department of Housing and Urban Development","quality","W04",2
+"0000023521-5","National Credit Union Administration","quality","W08",2
+"13-3222578-9","Consumer Financial Protection Bureau","quality","W08",2
+"0000613307-9","Consumer Financial Protection Bureau","quality","W08",2
+"7811300008-7","Department of Housing and Urban Development","quality","W04",2
+"76-0573460-7","Department of Housing and Urban Development","quality","W06",2
+"26-3780954-7","Department of Housing and Urban Development","quality","W08",2
+"0000006665-5","National Credit Union Administration","quality","W03",2
+"11-3198028-7","Department of Housing and Urban Development","quality","W08",2
+"47-1853960-7","Department of Housing and Urban Development","quality","W08",2
+"83-0368862-7","Department of Housing and Urban Development","quality","W08",2
+"0000025093-3","Federal Deposit Insurance Corporation","quality","W08",2
+"0000005588-5","National Credit Union Administration","quality","W08",2
+"20-5216358-7","Department of Housing and Urban Development","quality","W08",2
+"0000595869-9","Consumer Financial Protection Bureau","quality","W08",2
+"0000012010-3","Federal Deposit Insurance Corporation","quality","W08",2
+"0000017429-5","National Credit Union Administration","quality","W04",2
+"20-8006279-7","Department of Housing and Urban Development","quality","W03",2
+"26-4461592-7","Department of Housing and Urban Development","quality","W08",2
+"0000028222-3","Federal Deposit Insurance Corporation","quality","W08",2
+"1635900004-7","Department of Housing and Urban Development","quality","W03",2
+"7568300002-7","Department of Housing and Urban Development","quality","W05",2
+"46-3528270-7","Department of Housing and Urban Development","quality","W03",2
+"22-3626426-7","Department of Housing and Urban Development","quality","W08",2
+"90-0790926-7","Department of Housing and Urban Development","quality","W04",2
+"0000058464-3","Federal Deposit Insurance Corporation","quality","W03",2
+"37-1572886-7","Department of Housing and Urban Development","quality","W04",2
+"22-3747694-7","Department of Housing and Urban Development","quality","W06",2
+"22-2470496-7","Department of Housing and Urban Development","quality","W08",2
+"3030909998-7","Department of Housing and Urban Development","quality","W04",2
+"0000702454-1","Office of the Comptroller of the Currency","quality","W04",2
+"20-8006279-7","Department of Housing and Urban Development","quality","W04",2
+"33-0941669-7","Department of Housing and Urban Development","quality","W08",2
+"0000030810-9","Consumer Financial Protection Bureau","quality","W03",2
+"26-3943038-7","Department of Housing and Urban Development","quality","W04",2
+"68-0309242-7","Department of Housing and Urban Development","quality","W08",2
+"0000021122-3","Federal Deposit Insurance Corporation","quality","W04",2
+"22-3617992-3","Federal Deposit Insurance Corporation","quality","W08",2
+"20-0304793-7","Department of Housing and Urban Development","quality","W04",2
+"52-2323186-7","Department of Housing and Urban Development","quality","W08",2
+"0000020068-5","National Credit Union Administration","quality","W04",2
+"20-2752826-7","Department of Housing and Urban Development","quality","W04",2
+"27-3627801-7","Department of Housing and Urban Development","quality","W04",2
+"0000546571-9","Consumer Financial Protection Bureau","quality","W04",2
+"62-1532940-7","Department of Housing and Urban Development","quality","W08",2
+"46-2738255-7","Department of Housing and Urban Development","quality","W08",2
+"46-1728831-7","Department of Housing and Urban Development","quality","W03",2
+"0000028191-3","Federal Deposit Insurance Corporation","quality","W08",2
+"80-0233937-7","Department of Housing and Urban Development","quality","W08",2
+"26-0707492-7","Department of Housing and Urban Development","quality","W03",2
+"0000000082-5","National Credit Union Administration","quality","W03",2
+"0000022592-5","National Credit Union Administration","quality","W04",2
+"45-2969502-7","Department of Housing and Urban Development","quality","W08",2
+"0000028729-3","Federal Deposit Insurance Corporation","quality","W03",2
+"0000014240-1","Office of the Comptroller of the Currency","quality","W08",2
+"0000035186-3","Federal Deposit Insurance Corporation","quality","W08",2
+"0000058175-3","Federal Deposit Insurance Corporation","quality","W08",2
+"20-5238443-7","Department of Housing and Urban Development","quality","W08",2
+"84-1594306-7","Department of Housing and Urban Development","quality","W03",1
+"0004186591-9","Consumer Financial Protection Bureau","quality","W04",1
+"0000012013-3","Federal Deposit Insurance Corporation","quality","W03",1
+"0000006707-1","Office of the Comptroller of the Currency","quality","W03",1
+"0000012517-3","Federal Deposit Insurance Corporation","quality","W03",1
+"0000007238-5","National Credit Union Administration","quality","W04",1
+"0000712504-1","Office of the Comptroller of the Currency","quality","W03",1
+"0000016360-5","National Credit Union Administration","quality","Q066",1
+"0000015614-3","Federal Deposit Insurance Corporation","quality","W03",1
+"0000024891-1","Office of the Comptroller of the Currency","quality","W03",1
+"20-0137049-7","Department of Housing and Urban Development","quality","W06",1
+"0000708007-1","Office of the Comptroller of the Currency","quality","W04",1
+"0000005419-5","National Credit Union Administration","quality","W03",1
+"13-5581829-7","Department of Housing and Urban Development","quality","W01",1
+"0000009807-2","Federal Reserve System","quality","W03",1
+"22-3537421-7","Department of Housing and Urban Development","quality","W04",1
+"51-0654034-7","Department of Housing and Urban Development","quality","W06",1
+"20-8544905-7","Department of Housing and Urban Development","quality","W03",1
+"20-0142846-7","Department of Housing and Urban Development","quality","W03",1
+"84-1594306-7","Department of Housing and Urban Development","quality","W04",1
+"20-2485875-7","Department of Housing and Urban Development","quality","W03",1
+"0000708183-1","Office of the Comptroller of the Currency","quality","W03",1
+"54-0259290-9","Consumer Financial Protection Bureau","quality","W04",1
+"0000008120-3","Federal Deposit Insurance Corporation","quality","W04",1
+"23-2438194-7","Department of Housing and Urban Development","quality","W04",1
+"0000700416-1","Office of the Comptroller of the Currency","quality","W05",1
+"0000058481-3","Federal Deposit Insurance Corporation","quality","W03",1
+"22-2999585-7","Department of Housing and Urban Development","quality","W04",1
+"22-3626334-7","Department of Housing and Urban Development","quality","W04",1
+"04-3568208-7","Department of Housing and Urban Development","quality","W04",1
+"13-3432069-3","Federal Deposit Insurance Corporation","quality","W03",1
+"11-3217224-7","Department of Housing and Urban Development","quality","W04",1
+"0000019899-3","Federal Deposit Insurance Corporation","quality","W04",1
+"52-2102740-7","Department of Housing and Urban Development","quality","W04",1
+"0000023521-5","National Credit Union Administration","quality","W04",1
+"0000034607-3","Federal Deposit Insurance Corporation","quality","W03",1
+"22-2470496-7","Department of Housing and Urban Development","quality","W03",1
+"0000022458-5","National Credit Union Administration","quality","W03",1
+"0002193616-9","Consumer Financial Protection Bureau","quality","W03",1
+"0000701997-1","Office of the Comptroller of the Currency","quality","W03",1
+"0000034607-3","Federal Deposit Insurance Corporation","quality","W04",1
+"0002736291-9","Consumer Financial Protection Bureau","quality","W03",1
+"41-2277737-7","Department of Housing and Urban Development","quality","W03",1
+"74-3061159-7","Department of Housing and Urban Development","quality","W04",1
+"65-1078899-7","Department of Housing and Urban Development","quality","W03",1
+"0000022637-5","National Credit Union Administration","quality","W03",1
+"0000006707-1","Office of the Comptroller of the Currency","quality","W04",1
+"47-4523507-7","Department of Housing and Urban Development","quality","W03",1
+"16-1313078-7","Department of Housing and Urban Development","quality","W04",1
+"0000028778-3","Federal Deposit Insurance Corporation","quality","W04",1
+"0000030103-3","Federal Deposit Insurance Corporation","quality","W03",1
+"47-4523507-7","Department of Housing and Urban Development","quality","W06",1
+"46-0530020-7","Department of Housing and Urban Development","quality","W07",1
+"0000004745-5","National Credit Union Administration","quality","W07",1
+"22-2812732-7","Department of Housing and Urban Development","quality","W05",1
+"3418909997-7","Department of Housing and Urban Development","quality","W04",1
+"0002489805-9","Consumer Financial Protection Bureau","quality","W03",1
+"22-2999585-7","Department of Housing and Urban Development","quality","W03",1
+"22-2894356-7","Department of Housing and Urban Development","quality","W04",1
+"0000035541-3","Federal Deposit Insurance Corporation","quality","W03",1
+"0000035286-3","Federal Deposit Insurance Corporation","quality","W03",1
+"26-3295749-7","Department of Housing and Urban Development","quality","W04",1
+"01-0681100-7","Department of Housing and Urban Development","quality","W04",1
+"33-0941669-7","Department of Housing and Urban Development","quality","W03",1
+"11-3469077-7","Department of Housing and Urban Development","quality","W03",1
+"0000009888-3","Federal Deposit Insurance Corporation","quality","W03",1
+"0000063069-9","Consumer Financial Protection Bureau","quality","W03",1
+"85-0260899-7","Department of Housing and Urban Development","quality","W04",1
+"47-1853960-7","Department of Housing and Urban Development","quality","W06",1
+"0000021244-5","National Credit Union Administration","quality","W03",1
+"0000022637-5","National Credit Union Administration","quality","W04",1
+"0870691650-7","Department of Housing and Urban Development","quality","W02",1
+"0000026647-3","Federal Deposit Insurance Corporation","quality","W03",1
+"0000058410-3","Federal Deposit Insurance Corporation","quality","W03",1
+"0000022221-3","Federal Deposit Insurance Corporation","quality","W04",1
+"0000000661-1","Office of the Comptroller of the Currency","quality","W03",1
+"0000006574-5","National Credit Union Administration","quality","W07",1
+"45-4767165-7","Department of Housing and Urban Development","quality","W03",1
+"0000058257-3","Federal Deposit Insurance Corporation","quality","W04",1
+"7197000003-7","Department of Housing and Urban Development","quality","W04",1
+"7568300002-7","Department of Housing and Urban Development","quality","W04",1
+"45-4595995-7","Department of Housing and Urban Development","quality","W04",1
+"0000030401-3","Federal Deposit Insurance Corporation","quality","W03",1
+"0000058377-3","Federal Deposit Insurance Corporation","quality","W03",1
+"22-3798625-9","Consumer Financial Protection Bureau","quality","W04",1
+"0000057614-3","Federal Deposit Insurance Corporation","quality","W04",1
+"26-0595342-7","Department of Housing and Urban Development","quality","W04",1
+"0000613307-9","Consumer Financial Protection Bureau","quality","W04",1
+"20-1792214-7","Department of Housing and Urban Development","quality","W06",1
+"11-3073502-7","Department of Housing and Urban Development","quality","W04",1
+"86-0860478-7","Department of Housing and Urban Development","quality","W04",1
+"0000028788-3","Federal Deposit Insurance Corporation","quality","W04",1
+"7527300003-7","Department of Housing and Urban Development","quality","W04",1
+"7053700008-7","Department of Housing and Urban Development","quality","W04",1
+"45-2969502-7","Department of Housing and Urban Development","quality","W04",1
+"76-0503625-7","Department of Housing and Urban Development","quality","W04",1
+"52-2102740-7","Department of Housing and Urban Development","quality","W06",1
+"22-3537421-7","Department of Housing and Urban Development","quality","W03",1
+"33-0975529-7","Department of Housing and Urban Development","quality","W04",1
+"20-0193314-3","Federal Deposit Insurance Corporation","quality","W04",1
+"46-4200240-7","Department of Housing and Urban Development","quality","W07",1
+"0000702454-1","Office of the Comptroller of the Currency","quality","W05",1
+"13-3222578-9","Consumer Financial Protection Bureau","quality","W03",1
+"0000229801-9","Consumer Financial Protection Bureau","quality","W02",1
+"22-2894356-7","Department of Housing and Urban Development","quality","W03",1
+"0000497404-9","Consumer Financial Protection Bureau","quality","W02",1
+"26-0362771-7","Department of Housing and Urban Development","quality","W06",1
+"0000019899-3","Federal Deposit Insurance Corporation","quality","W03",1
+"7527300003-7","Department of Housing and Urban Development","quality","W03",1
+"34-1719615-7","Department of Housing and Urban Development","quality","W03",1
+"47-1853960-7","Department of Housing and Urban Development","quality","W03",1
+"54-1870627-7","Department of Housing and Urban Development","quality","W03",1
+"0000501105-9","Consumer Financial Protection Bureau","quality","W04",1
+"36-4327855-7","Department of Housing and Urban Development","quality","W03",1
+"26-0758174-3","Federal Deposit Insurance Corporation","quality","W04",1
+"0000016218-5","National Credit Union Administration","quality","W05",1
+"0000017587-5","National Credit Union Administration","quality","W04",1
+"0000706809-1","Office of the Comptroller of the Currency","quality","W03",1
+"0000011868-3","Federal Deposit Insurance Corporation","quality","W03",1
+"0000068564-5","National Credit Union Administration","quality","W03",1
+"0000058564-3","Federal Deposit Insurance Corporation","quality","W03",1
+"0000075633-9","Consumer Financial Protection Bureau","quality","W03",1
+"80-0312140-7","Department of Housing and Urban Development","quality","W01",1
+"0461607493-7","Department of Housing and Urban Development","quality","W05",1
+"0000023880-1","Office of the Comptroller of the Currency","quality","W03",1
+"0000210434-9","Consumer Financial Protection Bureau","quality","W03",1
+"0000066158-5","National Credit Union Administration","quality","W03",1
+"0000035095-3","Federal Deposit Insurance Corporation","quality","W03",1
+"0000125471-9","Consumer Financial Protection Bureau","quality","W03",1
+"0000024268-1","Office of the Comptroller of the Currency","quality","W05",1
+"23-2689725-7","Department of Housing and Urban Development","quality","W06",1
+"81-2156653-7","Department of Housing and Urban Development","quality","W03",1
+"0000015733-1","Office of the Comptroller of the Currency","quality","W03",1
+"0000035014-3","Federal Deposit Insurance Corporation","quality","W03",1
+"0003783948-9","Consumer Financial Protection Bureau","quality","W04",1
+"3000809992-7","Department of Housing and Urban Development","quality","W04",1
+"46-1046733-7","Department of Housing and Urban Development","quality","W06",1
+"7107600005-7","Department of Housing and Urban Development","quality","W04",1
+"0000934329-9","Consumer Financial Protection Bureau","quality","W04",1
+"0000023621-3","Federal Deposit Insurance Corporation","quality","W03",1
+"0000003291-5","National Credit Union Administration","quality","W03",1
+"1099800006-7","Department of Housing and Urban Development","quality","W03",1
+"0000713964-1","Office of the Comptroller of the Currency","quality","W03",1
+"0000030470-3","Federal Deposit Insurance Corporation","quality","W05",1
+"42-1586715-7","Department of Housing and Urban Development","quality","W03",1
+"47-4523507-7","Department of Housing and Urban Development","quality","W05",1
+"95-4623407-7","Department of Housing and Urban Development","quality","W04",1
+"39-2051009-7","Department of Housing and Urban Development","quality","W05",1
+"61-1306242-7","Department of Housing and Urban Development","quality","W03",1
+"0000028151-3","Federal Deposit Insurance Corporation","quality","W03",1
+"0000007238-5","National Credit Union Administration","quality","W05",1
+"26-0707492-7","Department of Housing and Urban Development","quality","W04",1
+"0000023279-5","National Credit Union Administration","quality","W06",1
+"0000592448-2","Federal Reserve System","quality","W03",1
+"26-4803398-7","Department of Housing and Urban Development","quality","W04",1
+"0000022444-3","Federal Deposit Insurance Corporation","quality","W03",1
+"2149009991-7","Department of Housing and Urban Development","quality","W03",1
+"52-2091594-7","Department of Housing and Urban Development","quality","W04",1
+"26-1193089-7","Department of Housing and Urban Development","quality","W04",1
+"20-8802502-7","Department of Housing and Urban Development","quality","W03",1
+"0000057919-3","Federal Deposit Insurance Corporation","quality","W04",1
+"0003150447-9","Consumer Financial Protection Bureau","quality","W04",1
+"81-0611149-7","Department of Housing and Urban Development","quality","W04",1
+"0000024671-1","Office of the Comptroller of the Currency","quality","W03",1
+"0000030367-3","Federal Deposit Insurance Corporation","quality","W03",1
+"22-3665409-7","Department of Housing and Urban Development","quality","W04",1
+"02-0594137-7","Department of Housing and Urban Development","quality","W04",1
+"22-3753355-7","Department of Housing and Urban Development","quality","W04",1
+"0000028836-3","Federal Deposit Insurance Corporation","quality","W03",1
+"47-3705377-7","Department of Housing and Urban Development","quality","W06",1
+"0000000082-5","National Credit Union Administration","quality","W04",1
+"20-5216358-7","Department of Housing and Urban Development","quality","W05",1
+"0000020068-5","National Credit Union Administration","quality","W06",1
+"11-3019327-7","Department of Housing and Urban Development","quality","W04",1
+"06-1728628-7","Department of Housing and Urban Development","quality","W03",1
+"56-2237729-7","Department of Housing and Urban Development","quality","W05",1
+"27-1190043-3","Federal Deposit Insurance Corporation","quality","W04",1
+"0004114567-9","Consumer Financial Protection Bureau","quality","W04",1
+"37-1572886-7","Department of Housing and Urban Development","quality","W03",1
+"11-3290207-7","Department of Housing and Urban Development","quality","W04",1
+"11-3412303-7","Department of Housing and Urban Development","quality","W05",1
+"73-1577221-7","Department of Housing and Urban Development","quality","W04",1
+"47-3705377-7","Department of Housing and Urban Development","quality","W04",1
+"0000057776-3","Federal Deposit Insurance Corporation","quality","W03",1
+"7516800003-7","Department of Housing and Urban Development","quality","W04",1
+"77-0605392-7","Department of Housing and Urban Development","quality","W04",1
+"95-4623407-7","Department of Housing and Urban Development","quality","W03",1
+"0000015697-3","Federal Deposit Insurance Corporation","quality","W04",1
+"26-0021318-7","Department of Housing and Urban Development","quality","W03",1
+"0000028818-3","Federal Deposit Insurance Corporation","quality","W04",1
+"22-2812732-7","Department of Housing and Urban Development","quality","W03",1
+"0000028866-3","Federal Deposit Insurance Corporation","quality","W05",1
+"7505400005-7","Department of Housing and Urban Development","quality","W04",1
+"46-3676810-7","Department of Housing and Urban Development","quality","W03",1
+"0000030052-3","Federal Deposit Insurance Corporation","quality","W05",1
+"04-3212636-7","Department of Housing and Urban Development","quality","W04",1
+"23-2470039-7","Department of Housing and Urban Development","quality","W06",1
+"1227300009-7","Department of Housing and Urban Development","quality","W05",1
+"20-2355296-7","Department of Housing and Urban Development","quality","W04",1
+"0000035456-3","Federal Deposit Insurance Corporation","quality","W04",1
+"33-0750812-7","Department of Housing and Urban Development","quality","W06",1
+"0000112837-9","Consumer Financial Protection Bureau","quality","W01",1
+"46-2749358-7","Department of Housing and Urban Development","quality","W04",1
+"0000716456-1","Office of the Comptroller of the Currency","quality","W04",1
+"38-3365241-7","Department of Housing and Urban Development","quality","W03",1
+"75-3170028-7","Department of Housing and Urban Development","quality","W04",1
+"0000413208-9","Consumer Financial Protection Bureau","quality","W04",1
+"38-2434249-7","Department of Housing and Urban Development","quality","W03",1
+"0000006665-5","National Credit Union Administration","quality","W04",1
+"0000146672-9","Consumer Financial Protection Bureau","quality","W04",1
+"13-4362989-7","Department of Housing and Urban Development","quality","W05",1
+"22-2812732-7","Department of Housing and Urban Development","quality","W04",1
+"0000852320-9","Consumer Financial Protection Bureau","quality","W04",1
+"0002590037-9","Consumer Financial Protection Bureau","quality","W04",1
+"54-1994393-7","Department of Housing and Urban Development","quality","W04",1
+"84-1564935-7","Department of Housing and Urban Development","quality","W03",1

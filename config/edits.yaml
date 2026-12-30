@@ -1,0 +1,421 @@
+# Edit checks run on every filing before it is published.
+#   severity: error   -> the row is quarantined (kept, never deleted, but not published)
+#   severity: quality -> the row is published with a flag for follow-up with the filer
+# Rule ids: V### and Q### are the official 2017 HMDA edit numbers (FIG2017). F, N, C and W rules
+# are this pipeline's own checks. D-<field> (code lists) and L-<field> (field lengths) are
+# generated from config/schema.yaml.
+# fail_sql is a DuckDB predicate that is TRUE when a row FAILS the check.
+# Helpers: blank(x) = missing or empty; num(x) = numeric value or NULL.
+
+sources:
+  FIG2017: "CFPB, Filing Instructions Guide for HMDA Data Collected in 2017 (August 2017), section 1.3 Edit Specifications"
+  CODES2017: "FFIEC/CFPB, 2017 HMDA Loan/Application Register Code Sheet (docs/source/lar_record_codes.pdf)"
+  FORMAT2017: "FFIEC/CFPB, 2017 HMDA Loan/Application Register Format (docs/source/lar_record_format.pdf)"
+  ABC2007: "Avery, Brevoort and Canner (2007), Opportunities and Issues in Using HMDA Data, Journal of Real Estate Research 29(4), 351-380"
+  REGC2017: "Regulation C (12 CFR 1003) as in force for 2017 data: rate spread reported when 1.5 points or more (first lien) or 3.5 points or more (subordinate lien)"
+  PLAUSIBILITY: "Plausibility check chosen for this pipeline (not an official edit); threshold set after profiling the file"
+  FILE: "Filing-level control: this file covers one year and one state"
+
+row_rules:
+- id: F01
+  category: syntactical
+  severity: error
+  fields:
+  - as_of_year
+  description: Activity year must be 2017 for this filing
+  source: FILE
+  fail_sql: coalesce(as_of_year, '') <> '2017'
+
+- id: F02
+  category: syntactical
+  severity: error
+  fields:
+  - state_code
+  description: State must be New Jersey (FIPS 34) for this filing
+  source: FILE
+  fail_sql: coalesce(state_code, '') <> '34'
+
+- id: N01
+  category: syntactical
+  severity: error
+  fields:
+  - loan_amount_000s
+  - applicant_income_000s
+  - rate_spread
+  - population
+  - minority_population
+  - hud_median_family_income
+  - tract_to_msamd_income
+  - number_of_owner_occupied_units
+  - number_of_1_to_4_family_units
+  description: Numeric fields must contain numbers when present
+  source: FORMAT2017
+  fail_sql: (not blank(loan_amount_000s) and num(loan_amount_000s) is null) or (not blank(applicant_income_000s) and num(applicant_income_000s) is null) or (not blank(rate_spread) and num(rate_spread) is
+    null) or (not blank(population) and num(population) is null) or (not blank(minority_population) and num(minority_population) is null) or (not blank(hud_median_family_income) and num(hud_median_family_income)
+    is null) or (not blank(tract_to_msamd_income) and num(tract_to_msamd_income) is null) or (not blank(number_of_owner_occupied_units) and num(number_of_owner_occupied_units) is null) or (not blank(number_of_1_to_4_family_units)
+    and num(number_of_1_to_4_family_units) is null)
+
+- id: C01
+  category: validity
+  severity: error
+  fields:
+  - loan_amount_000s
+  description: Loan amount must be reported and greater than zero
+  source: FORMAT2017
+  fail_sql: blank(loan_amount_000s) or num(loan_amount_000s) <= 0
+
+- id: V347
+  category: validity
+  severity: error
+  fields:
+  - purchaser_type
+  - action_taken
+  description: If type of purchaser = 1-9, then action taken type must be 1 or 6
+  source: FIG2017
+  fail_sql: purchaser_type in ('1','2','3','4','5','6','7','8','9') and action_taken not in ('1','6')
+
+- id: V425
+  category: validity
+  severity: error
+  fields:
+  - loan_purpose
+  - action_taken
+  - preapproval
+  description: If loan purpose = 1 and action taken type = 6, then preapproval must be 3
+  source: FIG2017
+  fail_sql: loan_purpose = '1' and action_taken = '6' and coalesce(preapproval, '') <> '3'
+
+- id: V430
+  category: validity
+  severity: error
+  fields:
+  - loan_purpose
+  - preapproval
+  description: If loan purpose = 2 or 3, then preapproval must be 3
+  source: FIG2017
+  fail_sql: loan_purpose in ('2','3') and coalesce(preapproval, '') <> '3'
+
+- id: V435
+  category: validity
+  severity: error
+  fields:
+  - action_taken
+  - preapproval
+  description: If action taken type = 7 or 8, then preapproval must be 1
+  source: FIG2017
+  fail_sql: action_taken in ('7','8') and coalesce(preapproval, '') <> '1'
+
+- id: V440
+  category: validity
+  severity: error
+  fields:
+  - preapproval
+  - action_taken
+  description: If preapproval = 1, then action taken type must be 1-5, 7 or 8
+  source: FIG2017
+  fail_sql: preapproval = '1' and action_taken not in ('1','2','3','4','5','7','8')
+
+- id: V445
+  category: validity
+  severity: error
+  fields:
+  - preapproval
+  - action_taken
+  description: If preapproval = 2, then action taken type must be 1-5
+  source: FIG2017
+  fail_sql: preapproval = '2' and action_taken not in ('1','2','3','4','5')
+
+- id: V447
+  category: validity
+  severity: error
+  fields:
+  - preapproval
+  - action_taken
+  description: If preapproval = 3, then action taken type must be 1-6
+  source: FIG2017
+  fail_sql: preapproval = '3' and action_taken not in ('1','2','3','4','5','6')
+
+- id: V260
+  category: validity
+  severity: error
+  fields:
+  - action_taken
+  - denial_reason_1
+  - denial_reason_2
+  - denial_reason_3
+  description: If reasons for denial are reported (1-9), then action taken type must be 3 or 7
+  source: FIG2017
+  fail_sql: action_taken not in ('3','7') and not (blank(denial_reason_1) and blank(denial_reason_2) and blank(denial_reason_3))
+
+- id: V385
+  category: validity
+  severity: error
+  fields:
+  - agency_code
+  - action_taken
+  - denial_reason_1
+  description: If agency code = 1 and action taken type = 3 or 7, then at least one reason for denial must be reported
+  source: FIG2017
+  fail_sql: agency_code = '1' and action_taken in ('3','7') and blank(denial_reason_1) and blank(denial_reason_2) and blank(denial_reason_3)
+
+- id: V463
+  category: validity
+  severity: error
+  fields:
+  - co_applicant_ethnicity
+  - co_applicant_race_1
+  - co_applicant_sex
+  description: Co-applicant ethnicity is not 5 (no co-applicant), but co-applicant race 1 = 8 and/or co-applicant sex = 5
+  source: FIG2017
+  fail_sql: co_applicant_ethnicity <> '5' and (co_applicant_race_1 = '8' or co_applicant_sex = '5')
+
+- id: V317
+  category: validity
+  severity: error
+  fields:
+  - co_applicant_race_1
+  - co_applicant_ethnicity
+  - co_applicant_sex
+  description: Co-applicant race 1 is not 8 (no co-applicant), but co-applicant ethnicity and/or sex = 5
+  source: FIG2017
+  fail_sql: co_applicant_race_1 <> '8' and (co_applicant_ethnicity = '5' or co_applicant_sex = '5')
+
+- id: V326
+  category: validity
+  severity: error
+  fields:
+  - co_applicant_sex
+  - co_applicant_ethnicity
+  - co_applicant_race_1
+  description: Co-applicant sex is not 5 (no co-applicant), but co-applicant ethnicity = 5 and/or race 1 = 8
+  source: FIG2017
+  fail_sql: co_applicant_sex <> '5' and (co_applicant_ethnicity = '5' or co_applicant_race_1 = '8')
+
+- id: V505
+  category: validity
+  severity: error
+  fields:
+  - action_taken
+  - rate_spread
+  description: If action taken type = 2-8, then rate spread must be NA
+  source: FIG2017
+  fail_sql: action_taken in ('2','3','4','5','6','7','8') and not blank(rate_spread)
+
+- id: V520
+  category: validity
+  severity: error
+  fields:
+  - lien_status
+  - rate_spread
+  description: If lien status = 3, then rate spread must be NA
+  source: FIG2017
+  fail_sql: lien_status = '3' and not blank(rate_spread)
+
+- id: V535
+  category: validity
+  severity: error
+  fields:
+  - applicant_ethnicity
+  - applicant_race_1
+  - applicant_sex
+  - action_taken
+  - hoepa_status
+  description: If applicant ethnicity, race and sex = 4, 7, 4 (not a natural person) and action taken type is not 6, then HOEPA status must not be 1
+  source: FIG2017
+  fail_sql: applicant_ethnicity = '4' and applicant_race_1 = '7' and applicant_sex = '4' and action_taken <> '6' and hoepa_status = '1'
+
+- id: V540
+  category: validity
+  severity: error
+  fields:
+  - action_taken
+  - hoepa_status
+  description: If action taken type = 2-5, 7 or 8, then HOEPA status must be 2
+  source: FIG2017
+  fail_sql: action_taken in ('2','3','4','5','7','8') and coalesce(hoepa_status, '') <> '2'
+
+- id: V560
+  category: validity
+  severity: error
+  fields:
+  - action_taken
+  - lien_status
+  description: If action taken type = 1-5, 7 or 8, then lien status must be 1, 2 or 3
+  source: FIG2017
+  fail_sql: action_taken in ('1','2','3','4','5','7','8') and coalesce(lien_status, '') not in ('1','2','3')
+
+- id: V565
+  category: validity
+  severity: error
+  fields:
+  - action_taken
+  - lien_status
+  description: If action taken type = 6, then lien status must be 4
+  source: FIG2017
+  fail_sql: action_taken = '6' and coalesce(lien_status, '') <> '4'
+
+- id: V570
+  category: validity
+  severity: error
+  fields:
+  - lien_status
+  - rate_spread
+  description: If lien status = 1, then rate spread must be NA or from 1.50 to 99.99 (Regulation C reports spreads of 1.5 points or more)
+  source: FIG2017
+  fail_sql: lien_status = '1' and not blank(rate_spread) and (num(rate_spread) < 1.5 or num(rate_spread) > 99.99)
+
+- id: V575
+  category: validity
+  severity: error
+  fields:
+  - lien_status
+  - rate_spread
+  description: If lien status = 2, then rate spread must be NA or from 3.50 to 99.99
+  source: FIG2017
+  fail_sql: lien_status = '2' and not blank(rate_spread) and (num(rate_spread) < 3.5 or num(rate_spread) > 99.99)
+
+- id: C02
+  category: validity
+  severity: error
+  fields:
+  - applicant_race_1
+  - applicant_race_2
+  - applicant_race_3
+  - applicant_race_4
+  - applicant_race_5
+  description: Additional races (2-5) need a race 1 of 1-5 and may not repeat a code already reported
+  source: CODES2017
+  fail_sql: (not blank(applicant_race_2) and (applicant_race_1 not in ('1','2','3','4','5') or applicant_race_2 = applicant_race_1)) or (not blank(applicant_race_3) and applicant_race_3 in (applicant_race_1,
+    applicant_race_2)) or (not blank(applicant_race_4) and applicant_race_4 in (applicant_race_1, applicant_race_2, applicant_race_3)) or (not blank(applicant_race_5) and applicant_race_5 in (applicant_race_1,
+    applicant_race_2, applicant_race_3, applicant_race_4))
+
+- id: C03
+  category: validity
+  severity: error
+  fields:
+  - minority_population
+  description: Tract minority population must be between 0 and 100 percent
+  source: CODES2017
+  fail_sql: num(minority_population) < 0 or num(minority_population) > 100
+
+- id: C04
+  category: validity
+  severity: error
+  fields:
+  - county_code
+  - census_tract_number
+  description: A census tract cannot be reported without its county
+  source: CODES2017
+  fail_sql: blank(county_code) and not blank(census_tract_number)
+
+- id: Q039
+  category: quality
+  severity: quality
+  fields:
+  - hoepa_status
+  - action_taken
+  - rate_spread
+  description: If HOEPA status = 1 and action taken type = 1, then rate spread should not be NA
+  source: FIG2017
+  fail_sql: hoepa_status = '1' and action_taken = '1' and blank(rate_spread)
+
+- id: Q066
+  category: quality
+  severity: quality
+  fields:
+  - rate_spread
+  description: Rate spread of 13 points or more should be verified
+  source: FIG2017
+  fail_sql: num(rate_spread) >= 13
+
+- id: W01
+  category: quality
+  severity: quality
+  fields:
+  - loan_amount_000s
+  description: Loan amount is longer than the 5 digits allowed by the record format (over $99.999 million); verify with the filer
+  source: FORMAT2017
+  fail_sql: length(trim(loan_amount_000s)) > 5
+
+- id: W02
+  category: quality
+  severity: quality
+  fields:
+  - applicant_income_000s
+  description: Applicant income is longer than the 4 digits allowed by the record format (over $9.999 million); verify with the filer
+  source: FORMAT2017
+  fail_sql: length(trim(applicant_income_000s)) > 4
+
+- id: W03
+  category: quality
+  severity: quality
+  fields:
+  - applicant_income_000s
+  description: Income missing on a 1-4 family application from a person (not a purchased loan); allowed if income was not relied on, so verify
+  source: ABC2007
+  fail_sql: blank(applicant_income_000s) and property_type in ('1','2') and action_taken <> '6' and applicant_sex <> '4'
+
+- id: W04
+  category: quality
+  severity: quality
+  fields:
+  - loan_amount_000s
+  - applicant_income_000s
+  description: Loan amount is more than 10 times income on an owner-occupied 1-4 family application from a person
+  source: PLAUSIBILITY
+  fail_sql: owner_occupancy = '1' and property_type in ('1','2') and applicant_sex <> '4' and num(applicant_income_000s) > 0 and num(loan_amount_000s) / num(applicant_income_000s) > 10
+
+- id: W05
+  category: quality
+  severity: quality
+  fields:
+  - applicant_sex
+  - applicant_race_1
+  - applicant_ethnicity
+  description: Applicant sex is 'not applicable' (not a natural person) but race or ethnicity is not
+  source: CODES2017
+  fail_sql: applicant_sex = '4' and (applicant_race_1 <> '7' or applicant_ethnicity <> '4')
+
+- id: W06
+  category: quality
+  severity: quality
+  fields:
+  - census_tract_number
+  description: Census tract missing (property location not reported)
+  source: ABC2007
+  fail_sql: blank(census_tract_number)
+
+- id: W07
+  category: quality
+  severity: quality
+  fields:
+  - msamd
+  - census_tract_number
+  description: Census tract reported but metropolitan area missing
+  source: CODES2017
+  fail_sql: blank(msamd) and not blank(census_tract_number)
+
+- id: W08
+  category: quality
+  severity: quality
+  fields:
+  - '*'
+  description: Exact copy of another row; possible duplicate, kept because the public file has no unique loan key (sequence number withheld)
+  source: FILE
+  special: duplicate_rows
+
+macro_rules:
+  - id: Q074
+    category: macro
+    severity: quality
+    description: "If a lender reports 250 or more FHA/VA refinance loans (purpose 3, action 1 or 6, property type 1 or 2, loan type 2 or 3), more than 20% of them should be sold (official macro edit Q074)"
+    source: FIG2017
+    sql: >-
+      select respondent_id, agency_code,
+             count(*) as loans_in_scope,
+             avg(case when purchaser_type in ('1','2','3','4','5','6','7','8','9') then 1.0 else 0.0 end) as share_sold
+      from bronze
+      where loan_purpose = '3' and action_taken in ('1','6') and property_type in ('1','2') and loan_type in ('2','3')
+      group by 1, 2
+      having count(*) >= 250
+    fail_sql: "share_sold <= 0.20"

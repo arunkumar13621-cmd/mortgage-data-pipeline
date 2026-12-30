@@ -1,0 +1,11 @@
+# Large or generated data (the pipeline re-creates all of it)
+data/raw/*.csv
+data/raw/*.zip
+lakehouse/
+logs/
+__pycache__/
+.pytest_cache/
+*.pyc
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/

@@ -1,0 +1,9 @@
+# The pipeline publishes silver to lakehouse/warehouse.duckdb; dbt builds its models on top of it.
+# The SQL avoids DuckDB-only syntax so a Snowflake target can be added here (not tested on Snowflake).
+mortgage_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('MORTGAGE_WAREHOUSE', 'lakehouse/warehouse.duckdb') }}"
+      threads: 2

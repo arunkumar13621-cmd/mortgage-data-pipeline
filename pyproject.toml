@@ -1,0 +1,10 @@
+[project]
+name = "mortgage-pipeline"
+version = "1.1.0"
+description = "Regulatory filing pipeline on real HMDA mortgage data: validate, quarantine, reconcile, govern and publish"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+filterwarnings = ["ignore:Arrow output on a DB-API result"]

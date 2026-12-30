@@ -1,0 +1,39 @@
+# Pipeline settings. Everything the pipeline needs to know about the source,
+# storage, monitoring thresholds and privacy lives here, not in the code.
+pipeline_name: mortgage-filing-pipeline
+pipeline_version: "1.0.0"
+
+source:
+  name: "HMDA Loan/Application Register 2017, New Jersey (all records, labels and codes)"
+  publisher: "Consumer Financial Protection Bureau / FFIEC (public U.S. government data)"
+  # Official page: https://www.consumerfinance.gov/data-research/hmda/historic-data/
+  # (2017, New Jersey, all records, labels). mirror_url points to a copy of that download on GitHub.
+  # Any source works: the checksum below decides whether the file is accepted.
+  mirror_url: "https://raw.githubusercontent.com/sonak11/CS336/main/data/hmda_2017_nj_all-records_labels.zip"
+  zip_path: "data/raw/hmda_2017_nj_all-records_labels.zip"
+  csv_name: "hmda_2017_nj_all-records_labels.csv"
+  # Checksum and row count of the unzipped CSV, recorded when the file was first received (control totals).
+  expected_csv_sha256: "8fae1ea53bc4af1bc1db107584cab3ae77e80b24db347f3e6bd549e265cf01b5"
+  expected_rows: 349563
+  as_of_year: "2017"
+  state_code: "34"
+
+lakehouse:
+  root: "lakehouse"            # Delta Lake tables: bronze, silver, gold, quarantine, _dq, _ops
+  warehouse_db: "lakehouse/warehouse.duckdb"
+
+monitoring:
+  # Circuit breaker: stop before publishing gold if too many rows fail error-level edits.
+  max_error_rate: 0.01
+  # Warn (but publish) if quality flags exceed this share of rows.
+  max_quality_flag_rate: 0.25
+
+privacy:
+  # Any reported cell with fewer records than this is suppressed in published marts.
+  min_cell_size: 10
+
+run:
+  retries: 2
+  backoff_seconds: 2
+  log_dir: "logs"
+  output_dir: "outputs"
